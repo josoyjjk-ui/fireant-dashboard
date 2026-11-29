@@ -285,6 +285,7 @@ html{background:#0a0c10;}
 .agmsg.ai{align-self:flex-start;background:#121722;border:1px solid var(--line);}
 .agtool{font-size:12px;color:var(--dim);border:1px dashed var(--line);border-radius:8px;padding:4px 8px;display:inline-block;margin:4px 4px 0 0;}
 .agtool.err{color:#f87171;}
+.agtool.warn{color:#fbbf24;}
 .agmedia{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,260px));gap:8px;margin-top:8px;}
 .agmedia img,.agmedia video,.agmedia .mimg{width:100%;border-radius:10px;cursor:zoom-in;display:block;}
 .agmedia .mimg:not(.loaded){aspect-ratio:1/1;min-height:120px;}
@@ -2873,6 +2874,9 @@ function friendlyErr(text) {
   if (alt) short += " (대체 모델 " + alt[1].trim() + " 도 실패)";
   return { short, raw };
 }
+const AG_SKIP_RE = /도구 호출 한도\((\d+)\)에 도달해 이 호출은 건너뛰었습니다/;
+function agSkipText(limit, count) { return "⚠ 도구 한도(" + (limit || "?") + ")로 " + (count || 1) + "개 요청은 건너뜀 — '이어서 만들어'라고 하면 계속합니다"; }
+function agIsSkipBlock(b) { return !!(b && b.t === "tool" && (b.skipped || AG_SKIP_RE.test(String(b.text || "")))); }
 function agToolChip(text, err) {
   const c = document.createElement("span");
   c.className = "agtool" + (err ? " err" : "");
@@ -2893,8 +2897,27 @@ function agToolChip(text, err) {
   return c;
 }
 function agRenderBlocks(host, blocks) {
+  let skipDrawn = false;
   for (const b of blocks || []) {
     if (!b || !b.t) continue;
+    if (agIsSkipBlock(b)) {
+      if (skipDrawn) continue;
+      skipDrawn = true;
+      const skips = (blocks || []).filter(agIsSkipBlock);
+      let counts = 0, limit = 0;
+      for (const s of skips) {
+        const n = parseInt(s.count, 10);
+        if (n > 0) counts = Math.max(counts, n);
+        if (!limit && s.limit) limit = parseInt(s.limit, 10) || 0;
+        if (!limit) { const m = AG_SKIP_RE.exec(String(s.text || "")); if (m) limit = parseInt(m[1], 10) || 0; }
+      }
+      const count = Math.max(counts, skips.length);
+      const c = document.createElement("span");
+      c.className = "agtool warn";
+      c.textContent = agSkipText(limit, count);
+      host.appendChild(c);
+      continue;
+    }
     if (b.t === "tool") host.appendChild(agToolChip(b.text, b.err));
     else if (b.t === "media" && b.items && b.items.length) host.appendChild(agMediaGrid(b.items));
     else if (b.t === "appr") host.appendChild(agApprCard(b));
@@ -3708,6 +3731,8 @@ async function agSend() {
     const dec = new TextDecoder();
     let buf = "";
     const toolChips = new Map(); /* id -> {b, el} */
+    let skipRec = null; /* {b, el} — 도구 한도로 건너뛴 요청 칩(배열당 1개) */
+    const agSkipChipEl = (limit, count) => { const c = document.createElement("span"); c.className = "agtool warn"; c.textContent = agSkipText(limit, count); return c; };
     const aiEl = (function () { const box = $("agLog"); const el = box.lastElementChild; return el && el.classList.contains("ai") ? el : null; })();
     let rafPending = false;
     const renderAI = () => {
@@ -3742,6 +3767,39 @@ async function agSend() {
       }
       if (name === "tool_result") {
         const rec = toolChips.get(j.id);
+        if (j.skipped || ((j.summary || j.message) && AG_SKIP_RE.test(String(j.summary || j.message || "")))) {
+          const lim = j.limit || ((AG_SKIP_RE.exec(String(j.summary || j.message || "")) || [])[1]) || 0;
+          if (j.skipped) {
+            const b = { t: "tool", skipped: true, limit: j.limit, count: 1, err: false, text: agSkipText(j.limit, 1) };
+            let el = null;
+            if (rec) { if (rec.b) { rec.b.skipped = b.skipped; rec.b.limit = b.limit; rec.b.count = b.count; rec.b.err = false; rec.b.text = b.text; } el = rec.el; }
+            else { agPushBlock(b); const host = aiEl || $("agLog").lastElementChild; if (host && host.classList && host.classList.contains("ai")) el = host.appendChild(agSkipChipEl(j.limit, 1)); }
+            if (el) { el.className = "agtool warn"; el.textContent = b.text; el.removeAttribute("title"); }
+            skipRec = rec ? { b: rec.b || b, el } : { b, el };
+          } else {
+            if (skipRec) {
+              skipRec.b.count = (parseInt(skipRec.b.count, 10) || 1) + 1;
+              if (!skipRec.b.limit && lim) skipRec.b.limit = parseInt(lim, 10) || 0;
+              skipRec.b.text = agSkipText(skipRec.b.limit, skipRec.b.count);
+              if (skipRec.el) skipRec.el.textContent = skipRec.b.text;
+              if (rec) {
+                if (rec.el && rec.el.parentNode) rec.el.parentNode.removeChild(rec.el);
+                const arr = ai.blocks || [];
+                const i = arr.indexOf(rec.b);
+                if (i >= 0) arr.splice(i, 1);
+              }
+            } else {
+              const b = { t: "tool", skipped: true, limit: parseInt(lim, 10) || 0, count: 1, err: false, text: agSkipText(lim, 1) };
+              let el = null;
+              if (rec) { if (rec.b) { rec.b.skipped = true; rec.b.limit = b.limit; rec.b.count = 1; rec.b.err = false; rec.b.text = b.text; } el = rec.el; }
+              else { agPushBlock(b); const host = aiEl || $("agLog").lastElementChild; if (host && host.classList && host.classList.contains("ai")) el = host.appendChild(agSkipChipEl(lim, 1)); }
+              if (el) { el.className = "agtool warn"; el.textContent = b.text; el.removeAttribute("title"); }
+              skipRec = rec ? { b: rec.b || b, el } : { b, el };
+            }
+          }
+          agSave();
+          return;
+        }
         const b = rec ? rec.b : { t: "tool", text: "", err: !j.ok };
         if (j.ok) {
           b.text = "✓ " + (j.summary || "완료") + (j.cost != null ? " " + fmt$(j.cost) : "");
@@ -3766,6 +3824,25 @@ async function agSend() {
           agMediaBlock(j.media.map((x) => ({ id: x.id, kind: x.kind })));
         }
         agSave();
+        return;
+      }
+      if (name === "tool_skipped") {
+        const lim = j.limit || 0;
+        const cnt = j.count || 1;
+        if (skipRec) {
+          skipRec.b.count = cnt; skipRec.b.limit = lim; skipRec.b.skipped = true; skipRec.b.err = false;
+          skipRec.b.text = agSkipText(lim, cnt);
+          if (skipRec.el) { skipRec.el.className = "agtool warn"; skipRec.el.textContent = skipRec.b.text; skipRec.el.removeAttribute("title"); }
+        } else {
+          const b = { t: "tool", skipped: true, limit: lim, count: cnt, err: false, text: agSkipText(lim, cnt) };
+          agPushBlock(b);
+          let el = null;
+          const host = aiEl || $("agLog").lastElementChild;
+          if (host && host.classList && host.classList.contains("ai")) el = host.appendChild(agSkipChipEl(lim, cnt));
+          skipRec = { b, el };
+        }
+        agSave();
+        agScroll();
         return;
       }
       if (name === "approval") {
