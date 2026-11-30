@@ -772,6 +772,7 @@ async function render(session) {
   bootModels();
   if (curTab === "Image") loadGallery("image");
   if (curTab === "Video") loadGallery("video");
+  syncNow();
 }
 function waitSb() {
   let n = 0;
@@ -983,7 +984,7 @@ function showTab(id) {
   fitAllTA(); /* 탭 전환으로 보이게 된 textarea 높이 동기화(프로그래밍 방식 값 반영 포함) */
   stopMic(); /* 탭을 벗어나면 음성 입력 자동 중지 */
 }
-for (const t of TABS) $("tab" + t.id).addEventListener("click", () => showTab(t.id));
+for (const t of TABS) $("tab" + t.id).addEventListener("click", () => { showTab(t.id); syncMarkCur(); });
 /* 초기 탭 표시는 스크립트 끝(GAL 등 선언 이후)에서 */
 
 /* ---------- 모델 피커 ---------- */
@@ -1305,7 +1306,7 @@ const SYS_PRESETS = {
 let chats = LS.json("direct.chats", []);
 if (!Array.isArray(chats)) chats = [];
 let curChatId = LS.get("direct.chat.cur", "");
-function saveChats() { LS.set("direct.chats", JSON.stringify(chats.slice(0, 50))); }
+function saveChats() { LS.set("direct.chats", JSON.stringify(chats.slice(0, 50))); if (typeof syncSoon === "function") syncSoon(); }
 function curChat() { return chats.find((c) => c.id === curChatId) || null; }
 function newChat() {
   const c = { id: "c" + Date.now().toString(36), title: "새 대화", model: "", messages: [], updated: Date.now() };
@@ -1330,20 +1331,20 @@ function renderChats() {
     b.type = "button"; b.className = "chat-item" + (c.id === curChatId ? " on" : "");
     b.textContent = c.title || "제목 없음";
     b.title = c.title || "";
-    b.addEventListener("click", () => { curChatId = c.id; LS.set("direct.chat.cur", c.id); renderChats(); renderMsgs(); });
+    b.addEventListener("click", () => { curChatId = c.id; LS.set("direct.chat.cur", c.id); renderChats(); renderMsgs(); syncMarkCur(); });
     list.appendChild(b);
     const o = document.createElement("option"); o.value = c.id; o.textContent = c.title || "제목 없음"; if (c.id === curChatId) o.selected = true; selc.appendChild(o);
   }
 }
-$("chatSelect").addEventListener("change", (e) => { curChatId = e.target.value; LS.set("direct.chat.cur", curChatId); renderChats(); renderMsgs(); });
-$("newChat").addEventListener("click", newChat);
+$("chatSelect").addEventListener("change", (e) => { curChatId = e.target.value; LS.set("direct.chat.cur", curChatId); renderChats(); renderMsgs(); syncMarkCur(); });
+$("newChat").addEventListener("click", () => { newChat(); syncMarkCur(); });
 $("delChat").addEventListener("click", () => {
   if (!curChatId || !curChat()) { toast("삭제할 대화가 없습니다"); return; }
   if (!confirm("현재 대화를 삭제할까요?")) return;
   chats = chats.filter((c) => c.id !== curChatId);
   curChatId = chats[0] ? chats[0].id : "";
   LS.set("direct.chat.cur", curChatId);
-  saveChats(); renderChats(); renderMsgs();
+  saveChats(); renderChats(); renderMsgs(); syncMarkCur();
 });
 let streamCtl = null;
 function setSending(on) {
@@ -1403,7 +1404,7 @@ async function sendMsg() {
     c.title = text.slice(0, 26).replace(/\s+/g, " ") || "새 대화";
   }
   c.model = model; c.updated = Date.now();
-  saveChats(); renderChats();
+  saveChats(); renderChats(); syncMarkCur();
   inp.value = "";
   fitTA(inp); /* 전송 후 초기 높이(2줄)로 복귀 */
   setErr($("tErr"), "");
@@ -1480,6 +1481,7 @@ async function sendMsg() {
   } finally {
     streamCtl = null; setSending(false); renderChats();
     if ($("app").style.display !== "none") refreshMe();
+    syncSoon();
   }
 }
 async function tok() {
@@ -2350,6 +2352,7 @@ function saveJobs() {
     return o;
   });
   LS.set("direct.jobs", JSON.stringify(clean.slice(0, 12)));
+  if (typeof syncSoon === "function") syncSoon();
 }
 function vDurValid() {
   let v = parseFloat($("vDur").value);
@@ -2757,7 +2760,7 @@ let agCur = LS.get(AG_K.cur, "");
 let agBusy = false; /* 턴 진행 중 */
 let agAbort = null; /* 이번 턴 AbortController */
 let agCfg = null; /* /api/agent/config 캐시 */
-function agSave() { LS.set(AG_K.proj, JSON.stringify(agProjects.slice(0, 50))); }
+function agSave() { LS.set(AG_K.proj, JSON.stringify(agProjects.slice(0, 50))); if (typeof syncSoon === "function") syncSoon(); }
 function agCurProj() { return agProjects.find((p) => p.id === agCur) || null; }
 function agEmitStop() { try { stopMic(); } catch (e) {} }
 function agProjTitle(p) { /* 첫 사용자 메시지 앞 24자 */
@@ -2787,6 +2790,7 @@ function agDelProject(id) {
   agRenderProjects(); agRenderLog(); agRenderGal();
   agSetCost((agCurProj() || {}).cost || 0);
   if (!agProjects.length) agNewProject();
+  syncMarkCur();
 }
 function agSelProject(id) {
   if (agBusy) { toast("진행 중에는 전환할 수 없습니다"); return; }
@@ -2814,7 +2818,7 @@ function agRenderProjects() {
     del.type = "button"; del.className = "ag-del"; del.textContent = "삭제"; del.title = "프로젝트 삭제";
     del.addEventListener("click", (e) => { e.stopPropagation(); agDelProject(p.id); });
     b.appendChild(del);
-    b.addEventListener("click", () => agSelProject(p.id));
+    b.addEventListener("click", () => { agSelProject(p.id); syncMarkCur(); });
     box.appendChild(b);
   }
 }
@@ -3697,6 +3701,7 @@ async function agSend() {
   p.messages.push(ai);
   agSave();
   inp.value = ""; fitTA(inp);
+  syncMarkCur();
   $("agYtSuggest").hidden = true;
   agAttClearOk(); /* 성공 첨부 칩 정리(오브젝트 URL 해제) — 오류 칩은 유지 */
   agRenderProjects(); agRenderLog();
@@ -3925,6 +3930,7 @@ async function agSend() {
     agRenderLog(); /* 최종 상태로 다시 그림(blocks·notes 반영) */
     if (mediaCount) agRenderGal();
     if (curTab === "Agent" && $("app").style.display !== "none") refreshMe();
+    syncSoon();
   }
 }
 /* --- 입력 이벤트 --- */
@@ -3934,7 +3940,7 @@ $("agInput").addEventListener("keydown", (e) => {
   if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); agSend(); }
 });
 $("agInput").addEventListener("input", () => fitTA($("agInput")));
-$("agNew").addEventListener("click", () => { if (agBusy) { toast("진행 중에는 전환할 수 없습니다"); return; } agNewProject(); });
+$("agNew").addEventListener("click", () => { if (agBusy) { toast("진행 중에는 전환할 수 없습니다"); return; } agNewProject(); syncMarkCur(); });
 $("agProjToggle").addEventListener("click", () => {
   const s = $("agSide");
   const open = s.classList.toggle("open");
@@ -3957,6 +3963,123 @@ window.agOnShow = function () {
   agSetCost((p || {}).cost || 0);
   fitTA($("agInput"));
 };
+
+/* ---------- 서버 상태 동기화 (다른 기기/브라우저 이어하기) ---------- */
+let syncTimer = null, syncInFlight = false, syncAgain = false, syncReady = false, syncApplying = false;
+let lastSynced = new Set((function () { const a = LS.json("direct.sync.ids", []); return Array.isArray(a) ? a.map(String) : []; })());
+function syncMarkCur() { LS.set("direct.sync.curts", String(Date.now())); syncSoon(); }
+function syncClone(x) { try { return JSON.parse(JSON.stringify(x)); } catch (e) { return null; } }
+function syncBuild() {
+  const lc = []; for (const c of chats) { if (c && c.id && c.messages && c.messages.length) { const o = syncClone(c); if (o) lc.push(o); } }
+  const lp = []; for (const p of agProjects) { if (p && p.id && p.messages && p.messages.length) { const o = syncClone(p); if (o) lp.push(o); } }
+  const ljobs = vJobs.map((j) => {
+    const o = { job_id: j.job_id, model: j.model, peer: j.peer, created: j.created, prompt: j.prompt || "", parent: j.parent || null };
+    if (j.status) o.status = j.status;
+    return o;
+  }).slice(0, 12);
+  const live = new Set();
+  for (const c of lc) live.add(c.id);
+  for (const p of lp) live.add(p.id);
+  for (const j of ljobs) live.add(j.job_id);
+  /* 로컬 목록이 보관 상한에 걸려 잘려 있을 수 있으면 삭제 판정을 건너뜀(서버 데이터 오삭제 방지) */
+  const capped = chats.length >= 50 || agProjects.length >= 50 || vJobs.length >= 12;
+  const deleted = {};
+  if (!capped) for (const id of lastSynced) { if (!live.has(id)) deleted[id] = Date.now(); }
+  return {
+    chats: lc,
+    projects: lp,
+    jobs: ljobs,
+    deleted,
+    cur: { chat: curChatId || "", project: agCur || "", tab: curTab, ts: Number(LS.get("direct.sync.curts", "0")) || 0 }
+  };
+}
+function syncSoon() {
+  if (syncApplying) return; /* 서버 병합 적용 중에는 다시 예약하지 않음(무한 루프 방지) */
+  clearTimeout(syncTimer);
+  syncTimer = setTimeout(syncNow, 1500);
+}
+async function syncNow() {
+  if (!sb || !$("app") || $("app").style.display === "none") return;
+  if (syncInFlight) { syncAgain = true; return; }
+  syncInFlight = true;
+  try {
+    const res = await api("/api/state", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ state: syncBuild() }) });
+    const j = await res.json();
+    const merged = j && j.state ? j.state : j;
+    if (merged) syncApply(merged);
+  } catch (e) {
+    console.warn("sync 실패", e); /* 자동 동기화: 사용자에게 알리지 않음 */
+  } finally {
+    syncInFlight = false;
+    if (syncAgain) { syncAgain = false; syncSoon(); }
+  }
+}
+function syncApply(m) {
+  if (!m) return;
+  if (streamCtl !== null || agBusy) return; /* 진행 중이면 다음 동기화에서 적용 */
+  syncApplying = true;
+  try {
+    if (Array.isArray(m.chats)) {
+      const ids = new Set(m.chats.filter((c) => c && c.id).map((c) => c.id));
+      const drafts = chats.filter((c) => c && c.id && (!c.messages || !c.messages.length) && !ids.has(c.id));
+      const merged = [];
+      for (const c of m.chats) { if (!c || !c.id) continue; const o = syncClone(c); if (o) merged.push(o); }
+      chats = merged.concat(drafts);
+      saveChats();
+    }
+    if (Array.isArray(m.projects)) {
+      const ids = new Set(m.projects.filter((p) => p && p.id).map((p) => p.id));
+      const drafts = agProjects.filter((p) => p && p.id && (!p.messages || !p.messages.length) && !ids.has(p.id));
+      const merged = [];
+      for (const p of m.projects) { if (!p || !p.id) continue; const o = syncClone(p); if (o) merged.push(o); }
+      agProjects = merged.concat(drafts);
+      agSave();
+    }
+    if (Array.isArray(m.jobs)) {
+      const have = new Set(vJobs.map((j) => j.job_id));
+      for (const j of m.jobs) {
+        if (!j || !j.job_id || have.has(j.job_id)) continue;
+        const copy = syncClone(j);
+        if (!copy) continue;
+        vJobs.push(copy);
+        have.add(copy.job_id);
+        if (!copy.done && !copy.error && modelsBooted) {
+          copy.card = null;
+          try { startJobCard(copy); } catch (e) {}
+          try { pollJob(copy); } catch (e) {}
+        }
+      }
+      saveJobs();
+    }
+    if (m.cur && m.cur.ts != null) {
+      const localTs = Number(LS.get("direct.sync.curts", "0")) || 0;
+      if (Number(m.cur.ts) > localTs) {
+        LS.set("direct.sync.curts", String(m.cur.ts));
+        if (m.cur.chat && chats.some((c) => c.id === m.cur.chat)) { curChatId = m.cur.chat; LS.set("direct.chat.cur", curChatId); }
+        if (m.cur.project && agProjects.some((p) => p.id === m.cur.project)) { agCur = m.cur.project; LS.set(AG_K.cur, agCur); }
+        if (["Agent", "Text", "Image", "Video"].includes(m.cur.tab) && m.cur.tab !== curTab) showTab(m.cur.tab);
+      }
+    }
+    const ids = new Set();
+    for (const c of (m.chats || [])) if (c && c.id) ids.add(c.id);
+    for (const p of (m.projects || [])) if (p && p.id) ids.add(p.id);
+    for (const j of (m.jobs || [])) if (j && j.job_id) ids.add(j.job_id);
+    lastSynced = ids;
+    LS.set("direct.sync.ids", JSON.stringify(Array.from(ids)));
+    try {
+      renderChats(); renderMsgs(); agRenderProjects(); agRenderLog(); agRenderGal();
+      const p = agCurProj();
+      $("agTitle").textContent = (p && p.title) || "새 프로젝트";
+      agSetCost((p || {}).cost || 0);
+    } catch (e) { console.warn("sync 렌더 실패", e); }
+    syncReady = true;
+  } finally {
+    syncApplying = false;
+  }
+}
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") syncNow(); });
+window.addEventListener("focus", () => syncNow());
+setInterval(() => { if (document.visibilityState === "visible") syncNow(); }, 20000);
 
 /* 초기 렌더 */
 fitAllTA();
