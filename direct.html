@@ -283,6 +283,7 @@ html{background:#0a0c10;}
 .agmsg{max-width:88%;padding:10px 12px;border-radius:12px;line-height:1.55;overflow-wrap:anywhere;}
 .agmsg.user{align-self:flex-end;background:#1b2230;}
 .agmsg.ai{align-self:flex-start;background:#121722;border:1px solid var(--line);}
+.agmsg .agmodel{font-size:11px;color:var(--dim);margin-top:6px;opacity:.8;text-align:right;}
 .agtool{font-size:12px;color:var(--dim);border:1px dashed var(--line);border-radius:8px;padding:4px 8px;display:inline-block;margin:4px 4px 0 0;}
 .agtool.err{color:#f87171;}
 .agtool.warn{color:#fbbf24;}
@@ -3550,6 +3551,12 @@ function agMsgEl(m) {
     attachCodeBtns(body);
     wrap.appendChild(body);
     agRenderBlocks(wrap, m.blocks);
+    if (typeof m.model === "string" && m.model) {
+      const tag = document.createElement("div");
+      tag.className = "agmodel";
+      tag.textContent = m.model;
+      wrap.appendChild(tag);
+    }
   }
   return wrap;
 }
@@ -3873,6 +3880,7 @@ async function agSend() {
         return;
       }
       if (name === "done") {
+        if (j.model && typeof j.model === "string") ai.model = j.model;
         if (j.notes) ai.notes = j.notes;
         if (j.cost != null) { p.cost = (p.cost || 0) + (j.cost || 0); agSetCost(p.cost); }
         return;
