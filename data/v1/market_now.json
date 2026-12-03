@@ -1,24 +1,27 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-03T11:42:15+09:00",
-  "run_id": "1796265735",
-  "status": "ok",
-  "failures": [],
+  "generated_at": "2026-12-03T11:44:41+09:00",
+  "run_id": "1796265881",
+  "status": "partial",
+  "failures": [
+    "coingecko/markets p2: HTTP Error 429: Too Many Requests",
+    "coingecko/global: HTTP Error 429: Too Many Requests"
+  ],
   "btc": {
     "id": "bitcoin",
     "name": "Bitcoin",
     "symbol": "btc",
     "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-    "price": 59256.0,
-    "chg": -1.06228
+    "price": 59309.0,
+    "chg": -1.11097
   },
   "eth": {
     "id": "ethereum",
     "name": "Ethereum",
     "symbol": "eth",
     "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-    "price": 1658.47,
-    "chg": -0.38806
+    "price": 1659.97,
+    "chg": -0.37911
   },
   "gainers": [
     {
@@ -26,40 +29,8 @@
       "name": "Ritual",
       "symbol": "ritual",
       "image": "https://coin-images.coingecko.com/coins/images/102179818/large/ritual.jpg?1793166091",
-      "price": 0.2749,
-      "chg": 1191.84721
-    },
-    {
-      "id": "memecoin-2",
-      "name": "Memecoin",
-      "symbol": "meme",
-      "image": "https://coin-images.coingecko.com/coins/images/32528/large/memecoin_%282%29.png?1698912168",
-      "price": 0.00061908,
-      "chg": 114.04589
-    },
-    {
-      "id": "stonk-3",
-      "name": "STONK",
-      "symbol": "stonk",
-      "image": "https://coin-images.coingecko.com/coins/images/102175239/large/tscmgapqpfx5j4hu8gbs3aj85s7a.?1785895603",
-      "price": 0.070007,
-      "chg": 69.82101
-    },
-    {
-      "id": "river",
-      "name": "River",
-      "symbol": "river",
-      "image": "https://coin-images.coingecko.com/coins/images/69318/large/river-token.png?1758523089",
-      "price": 1.041,
-      "chg": 34.97432
-    },
-    {
-      "id": "marscoin-4",
-      "name": "MarsCoin",
-      "symbol": "marscoin",
-      "image": "https://coin-images.coingecko.com/coins/images/102175246/large/1000299474.png?1785934648",
-      "price": 0.04641792,
-      "chg": 34.87832
+      "price": 0.277368,
+      "chg": 1169.85916
     },
     {
       "id": "ape-and-pepe",
@@ -67,97 +38,113 @@
       "symbol": "apepe",
       "image": "https://coin-images.coingecko.com/coins/images/39614/large/APEPE_200.png?1723142351",
       "price": 1.74e-06,
-      "chg": 15.78034
-    },
-    {
-      "id": "cash-cat",
-      "name": "Cash Cat",
-      "symbol": "cashcat",
-      "image": "https://coin-images.coingecko.com/coins/images/102174280/large/cashcat-logo.jpg?1782922765",
-      "price": 0.06061,
-      "chg": 13.37814
-    },
-    {
-      "id": "spacecoin-2",
-      "name": "Spacecoin",
-      "symbol": "space",
-      "image": "https://coin-images.coingecko.com/coins/images/68297/large/download.png?1755286383",
-      "price": 0.00663661,
-      "chg": 11.3326
-    },
-    {
-      "id": "unitas",
-      "name": "Unitas",
-      "symbol": "up",
-      "image": "https://coin-images.coingecko.com/coins/images/71531/large/Logo_Mark_200.png?1772722048",
-      "price": 0.262289,
-      "chg": 11.20638
+      "chg": 15.63533
     },
     {
       "id": "beldex",
       "name": "Beldex",
       "symbol": "bdx",
       "image": "https://coin-images.coingecko.com/coins/images/5111/large/Beldex.png?1696505631",
-      "price": 0.066297,
-      "chg": 10.09835
+      "price": 0.066429,
+      "chg": 10.15067
+    },
+    {
+      "id": "monad",
+      "name": "Monad",
+      "symbol": "mon",
+      "image": "https://coin-images.coingecko.com/coins/images/38927/large/mon.png?1766029057",
+      "price": 0.00913289,
+      "chg": 8.3603
+    },
+    {
+      "id": "useless-3",
+      "name": "Useless Coin",
+      "symbol": "useless",
+      "image": "https://coin-images.coingecko.com/coins/images/55684/large/coingeckoupdate.png?1755203747",
+      "price": 0.099338,
+      "chg": 7.95287
+    },
+    {
+      "id": "evaa-protocol",
+      "name": "EVAA Protocol",
+      "symbol": "evaa",
+      "image": "https://coin-images.coingecko.com/coins/images/69601/large/evaa.png?1759214696",
+      "price": 14.22,
+      "chg": 7.10015
+    },
+    {
+      "id": "bitway",
+      "name": "Bitway",
+      "symbol": "btw",
+      "image": "https://coin-images.coingecko.com/coins/images/71205/large/BTW_Token_200x200.png?1786291907",
+      "price": 2.46,
+      "chg": 6.52766
+    },
+    {
+      "id": "spacex-bstocks-tokenized-stock",
+      "name": "SpaceX (bStocks Tokenized Stock)",
+      "symbol": "spcxb",
+      "image": "https://coin-images.coingecko.com/coins/images/102173888/large/bstocks_spacex.png?1781280362",
+      "price": 140.06,
+      "chg": 3.28011
+    },
+    {
+      "id": "canton-network",
+      "name": "Canton",
+      "symbol": "cc",
+      "image": "https://coin-images.coingecko.com/coins/images/70468/large/Canton-Ticker_%281%29.png?1762826299",
+      "price": 0.075419,
+      "chg": 2.72515
+    },
+    {
+      "id": "arbitrum",
+      "name": "Arbitrum",
+      "symbol": "arb",
+      "image": "https://coin-images.coingecko.com/coins/images/16547/large/arb.jpg?1721358242",
+      "price": 0.117987,
+      "chg": 2.24705
     }
   ],
   "losers": [
-    {
-      "id": "apecoin",
-      "name": "ApeCoin",
-      "symbol": "ape",
-      "image": "https://coin-images.coingecko.com/coins/images/24383/large/APECOIN.png?1756551529",
-      "price": 0.05707,
-      "chg": -19.43469
-    },
     {
       "id": "world-liberty-financial",
       "name": "World Liberty Financial",
       "symbol": "wlfi",
       "image": "https://coin-images.coingecko.com/coins/images/50767/large/wlfi.png?1756438915",
-      "price": 0.01300649,
-      "chg": -13.16228
-    },
-    {
-      "id": "kinetiq",
-      "name": "Kinetiq",
-      "symbol": "kntq",
-      "image": "https://coin-images.coingecko.com/coins/images/70252/large/kntq.png?1761279547",
-      "price": 0.229325,
-      "chg": -12.26944
+      "price": 0.01310113,
+      "chg": -12.36484
     },
     {
       "id": "pearl-2",
       "name": "Pearl",
       "symbol": "pearl",
       "image": "https://coin-images.coingecko.com/coins/images/102173580/large/pearl.png?1780324634",
-      "price": 1.48,
-      "chg": -9.90244
+      "price": 1.49,
+      "chg": -10.41216
     },
     {
       "id": "midnight-3",
       "name": "Midnight",
       "symbol": "night",
       "image": "https://coin-images.coingecko.com/coins/images/71015/large/midnight.png?1765193080",
-      "price": 0.04758609,
-      "chg": -8.6378
+      "price": 0.04758315,
+      "chg": -8.61084
     },
     {
       "id": "starknet",
       "name": "Starknet",
       "symbol": "strk",
       "image": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
-      "price": 0.02476207,
-      "chg": -8.34253
+      "price": 0.02475127,
+      "chg": -8.50017
     },
     {
       "id": "falcon-finance-ff",
       "name": "Falcon Finance",
       "symbol": "ff",
       "image": "https://coin-images.coingecko.com/coins/images/69121/large/ff.png?1757573403",
-      "price": 0.081983,
-      "chg": -8.23453
+      "price": 0.08185,
+      "chg": -8.4068
     },
     {
       "id": "lighter",
@@ -165,23 +152,39 @@
       "symbol": "lit",
       "image": "https://coin-images.coingecko.com/coins/images/71121/large/lighter.png?1765888098",
       "price": 2.65,
-      "chg": -7.89563
+      "chg": -7.80034
     },
     {
       "id": "terra-luna",
       "name": "Terra Luna Classic",
       "symbol": "lunc",
       "image": "https://coin-images.coingecko.com/coins/images/8284/large/01_LunaClassic_color.png?1696508486",
-      "price": 4.205e-05,
-      "chg": -7.83769
+      "price": 4.21e-05,
+      "chg": -7.76137
     },
     {
-      "id": "meet48",
-      "name": "MEET48",
-      "symbol": "idol",
-      "image": "https://coin-images.coingecko.com/coins/images/66490/large/meet48.jpg?1749563372",
-      "price": 0.02034672,
-      "chg": -7.0584
+      "id": "sosovalue",
+      "name": "SoSoValue",
+      "symbol": "soso",
+      "image": "https://coin-images.coingecko.com/coins/images/53919/large/soso.jpg?1737717378",
+      "price": 0.270828,
+      "chg": -6.88135
+    },
+    {
+      "id": "layerzero",
+      "name": "LayerZero",
+      "symbol": "zro",
+      "image": "https://coin-images.coingecko.com/coins/images/28206/large/ftxG9_TJ_400x400.jpeg?1696527208",
+      "price": 1.044,
+      "chg": -5.82168
+    },
+    {
+      "id": "venice-token",
+      "name": "Venice Token",
+      "symbol": "vvv",
+      "image": "https://coin-images.coingecko.com/coins/images/54023/large/VVV_Token_Transparent.png?1741856877",
+      "price": 23.42,
+      "chg": -5.27987
     }
   ],
   "markets": [
@@ -191,12 +194,12 @@
       "name": "Bitcoin",
       "symbol": "btc",
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "price": 59256.0,
-      "chg24h": -1.06228,
+      "price": 59309.0,
+      "chg24h": -1.11097,
       "chg7d": -1.6035,
-      "mcap": 1192217105783.0,
-      "fdv": 1192217105783.0,
-      "athChg": -53.00159
+      "mcap": 1192716815602.0,
+      "fdv": 1192716815602.0,
+      "athChg": -52.95951
     },
     {
       "rank": 2,
@@ -204,12 +207,12 @@
       "name": "Ethereum",
       "symbol": "eth",
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "price": 1658.47,
-      "chg24h": -0.38806,
+      "price": 1659.97,
+      "chg24h": -0.37911,
       "chg7d": -1.7052,
-      "mcap": 202783355828.0,
-      "fdv": 202783355828.0,
-      "athChg": -66.4688
+      "mcap": 202876100052.0,
+      "fdv": 202876100052.0,
+      "athChg": -66.43843
     },
     {
       "rank": 3,
@@ -217,12 +220,12 @@
       "name": "Tether",
       "symbol": "usdt",
       "image": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
-      "price": 0.999032,
-      "chg24h": -0.01283,
+      "price": 0.99894,
+      "chg24h": -0.00733,
       "chg7d": 0.005,
-      "mcap": 173108854674.0,
-      "fdv": 178570510751.0,
-      "athChg": -24.49283
+      "mcap": 173113641246.0,
+      "fdv": 178575448342.0,
+      "athChg": -24.49975
     },
     {
       "rank": 4,
@@ -230,12 +233,12 @@
       "name": "BNB",
       "symbol": "bnb",
       "image": "https://coin-images.coingecko.com/coins/images/825/large/bnb-icon2_2x.png?1696501970",
-      "price": 560.64,
-      "chg24h": -1.03706,
+      "price": 561.1,
+      "chg24h": -1.07768,
       "chg7d": 1.5222,
-      "mcap": 73729434792.0,
-      "fdv": 73729434792.0,
-      "athChg": -59.07715
+      "mcap": 73763210962.0,
+      "fdv": 73763210962.0,
+      "athChg": -59.04322
     },
     {
       "rank": 5,
@@ -243,12 +246,12 @@
       "name": "USDC",
       "symbol": "usdc",
       "image": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-      "price": 0.999419,
-      "chg24h": -0.01447,
+      "price": 0.999443,
+      "chg24h": -0.01472,
       "chg7d": 0.0015,
-      "mcap": 68600839796.0,
-      "fdv": 68602032696.0,
-      "athChg": -4.22109
+      "mcap": 68602555988.0,
+      "fdv": 68603748918.0,
+      "athChg": -4.21876
     },
     {
       "rank": 6,
@@ -256,12 +259,12 @@
       "name": "XRP",
       "symbol": "xrp",
       "image": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442",
-      "price": 0.927941,
-      "chg24h": -1.86507,
+      "price": 0.928817,
+      "chg24h": -1.87551,
       "chg7d": -0.7458,
-      "mcap": 58939677963.0,
-      "fdv": 92780744455.0,
-      "athChg": -74.5517
+      "mcap": 58975833883.0,
+      "fdv": 92837659817.0,
+      "athChg": -74.52769
     },
     {
       "rank": 7,
@@ -269,12 +272,12 @@
       "name": "Solana",
       "symbol": "sol",
       "image": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "price": 70.98,
-      "chg24h": -1.98514,
+      "price": 71.07,
+      "chg24h": -1.96886,
       "chg7d": 0.7222,
-      "mcap": 42081401117.0,
-      "fdv": 45324914889.0,
-      "athChg": -75.80164
+      "mcap": 42122524352.0,
+      "fdv": 45369207785.0,
+      "athChg": -75.76986
     },
     {
       "rank": 8,
@@ -283,11 +286,11 @@
       "symbol": "figr_heloc",
       "image": "https://coin-images.coingecko.com/coins/images/68480/large/figure.png?1755863954",
       "price": 1.055,
-      "chg24h": 0.51666,
+      "chg24h": 0.51909,
       "chg7d": -0.1592,
-      "mcap": 29086539811.0,
-      "fdv": 29086539811.0,
-      "athChg": -1.98523
+      "mcap": 29085697512.0,
+      "fdv": 29085697512.0,
+      "athChg": -1.98746
     },
     {
       "rank": 9,
@@ -295,12 +298,12 @@
       "name": "TRON",
       "symbol": "trx",
       "image": "https://coin-images.coingecko.com/coins/images/1094/large/photo_2026-04-13_09-59-16.png?1776048311",
-      "price": 0.290744,
-      "chg24h": 0.44578,
+      "price": 0.290713,
+      "chg24h": 0.40034,
       "chg7d": -4.0555,
-      "mcap": 27640870888.0,
-      "fdv": 27640854604.0,
-      "athChg": -32.58705
+      "mcap": 27639624587.0,
+      "fdv": 27639608304.0,
+      "athChg": -32.59433
     },
     {
       "rank": 10,
@@ -308,12 +311,12 @@
       "name": "Hyperliquid",
       "symbol": "hype",
       "image": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
-      "price": 63.7,
-      "chg24h": -5.15682,
+      "price": 63.83,
+      "chg24h": -5.03923,
       "chg7d": 3.5067,
-      "mcap": 15136250256.0,
-      "fdv": 60496523812.0,
-      "athChg": -34.97896
+      "mcap": 15162525720.0,
+      "fdv": 60601541515.0,
+      "athChg": -34.83921
     },
     {
       "rank": 11,
@@ -321,12 +324,12 @@
       "name": "Zcash",
       "symbol": "zec",
       "image": "https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png?1785810558",
-      "price": 778.33,
-      "chg24h": -4.25423,
+      "price": 780.08,
+      "chg24h": -4.30069,
       "chg7d": 1.5063,
-      "mcap": 13289637504.0,
-      "fdv": 13289612785.0,
-      "athChg": -75.61563
+      "mcap": 13302830665.0,
+      "fdv": 13302805922.0,
+      "athChg": -75.561
     },
     {
       "rank": 12,
@@ -334,12 +337,12 @@
       "name": "Dogecoin",
       "symbol": "doge",
       "image": "https://coin-images.coingecko.com/coins/images/5/large/dogecoin.png?1696501409",
-      "price": 0.057931,
-      "chg24h": -1.57375,
+      "price": 0.058002,
+      "chg24h": -1.5993,
       "chg7d": 3.2401,
-      "mcap": 9094946262.0,
-      "fdv": 9094931780.0,
-      "athChg": -92.08143
+      "mcap": 9101895230.0,
+      "fdv": 9101880736.0,
+      "athChg": -92.07165
     },
     {
       "rank": 13,
@@ -348,11 +351,11 @@
       "symbol": "leo",
       "image": "https://coin-images.coingecko.com/coins/images/8418/large/leo-token.png?1696508607",
       "price": 9.31,
-      "chg24h": -0.40562,
+      "chg24h": -0.42351,
       "chg7d": 3.2235,
-      "mcap": 8567802508.0,
-      "fdv": 9176784735.0,
-      "athChg": -12.23886
+      "mcap": 8567941908.0,
+      "fdv": 9176934043.0,
+      "athChg": -12.23774
     },
     {
       "rank": 14,
@@ -360,12 +363,12 @@
       "name": "Monero",
       "symbol": "xmr",
       "image": "https://coin-images.coingecko.com/coins/images/69/large/monero_logo.png?1696501460",
-      "price": 391.3,
-      "chg24h": 0.23972,
+      "price": 391.37,
+      "chg24h": 0.21005,
       "chg7d": -23.9458,
-      "mcap": 7371691423.0,
-      "fdv": 7371691423.0,
-      "athChg": -50.94825
+      "mcap": 7372842135.0,
+      "fdv": 7372842135.0,
+      "athChg": -50.93997
     },
     {
       "rank": 15,
@@ -373,12 +376,12 @@
       "name": "WhiteBIT Coin",
       "symbol": "wbt",
       "image": "https://coin-images.coingecko.com/coins/images/27045/large/wbt_token.png?1696526096",
-      "price": 59.92,
-      "chg24h": -0.99718,
+      "price": 60.0,
+      "chg24h": -0.98268,
       "chg7d": 2.6461,
-      "mcap": 7104749438.0,
-      "fdv": 17565747742.0,
-      "athChg": -31.83672
+      "mcap": 7108368246.0,
+      "fdv": 17574694864.0,
+      "athChg": -31.75005
     },
     {
       "rank": 16,
@@ -386,12 +389,12 @@
       "name": "USDS",
       "symbol": "usds",
       "image": "https://coin-images.coingecko.com/coins/images/39926/large/usds.webp?1726666683",
-      "price": 0.999949,
-      "chg24h": -0.00972,
+      "price": 0.99997,
+      "chg24h": -0.0046,
       "chg7d": 0.0035,
-      "mcap": 6994013502.0,
-      "fdv": 6994013502.0,
-      "athChg": -5.42629
+      "mcap": 6994205503.0,
+      "fdv": 6994205503.0,
+      "athChg": -5.42427
     },
     {
       "rank": 17,
@@ -399,12 +402,12 @@
       "name": "Chainlink",
       "symbol": "link",
       "image": "https://coin-images.coingecko.com/coins/images/877/large/Chainlink_Logo_500.png?1760023405",
-      "price": 8.87,
-      "chg24h": -0.71745,
+      "price": 8.88,
+      "chg24h": -0.62533,
       "chg7d": -1.9846,
-      "mcap": 6802858989.0,
-      "fdv": 8871173308.0,
-      "athChg": -83.1655
+      "mcap": 6806117026.0,
+      "fdv": 8875421906.0,
+      "athChg": -83.14866
     },
     {
       "rank": 18,
@@ -412,12 +415,12 @@
       "name": "Cardano",
       "symbol": "ada",
       "image": "https://coin-images.coingecko.com/coins/images/975/large/cardano.png?1696502090",
-      "price": 0.144673,
-      "chg24h": -2.03556,
+      "price": 0.144806,
+      "chg24h": -2.07416,
       "chg7d": -1.574,
-      "mcap": 5438417886.0,
-      "fdv": 6510263325.0,
-      "athChg": -95.31336
+      "mcap": 5439800872.0,
+      "fdv": 6511918880.0,
+      "athChg": -95.30904
     },
     {
       "rank": 19,
@@ -425,12 +428,12 @@
       "name": "Ethena USDe",
       "symbol": "usde",
       "image": "https://coin-images.coingecko.com/coins/images/33613/large/usde.png?1733810059",
-      "price": 0.999216,
-      "chg24h": -0.02251,
+      "price": 0.999238,
+      "chg24h": -0.02345,
       "chg7d": -0.0665,
-      "mcap": 4813421772.0,
-      "fdv": 4827718506.0,
-      "athChg": -3.36626
+      "mcap": 4813579587.0,
+      "fdv": 4827876790.0,
+      "athChg": -3.36416
     },
     {
       "rank": 20,
@@ -438,12 +441,12 @@
       "name": "Bitcoin Cash",
       "symbol": "bch",
       "image": "https://coin-images.coingecko.com/coins/images/780/large/bitcoin-cash-circle.png?1696501932",
-      "price": 214.45,
-      "chg24h": 0.31386,
+      "price": 214.54,
+      "chg24h": 0.2063,
       "chg7d": 4.851,
-      "mcap": 4315779545.0,
-      "fdv": 4315780885.0,
-      "athChg": -94.33551
+      "mcap": 4316971351.0,
+      "fdv": 4316972692.0,
+      "athChg": -94.33314
     },
     {
       "rank": 21,
@@ -451,12 +454,12 @@
       "name": "Dai",
       "symbol": "dai",
       "image": "https://coin-images.coingecko.com/coins/images/9956/large/Badge_Dai.png?1696509996",
-      "price": 0.999815,
-      "chg24h": 0.02124,
+      "price": 0.999906,
+      "chg24h": -0.01673,
       "chg7d": -0.0229,
-      "mcap": 4313701725.0,
-      "fdv": 4313701725.0,
-      "athChg": -17.97608
+      "mcap": 4314389035.0,
+      "fdv": 4314389035.0,
+      "athChg": -17.96856
     },
     {
       "rank": 22,
@@ -464,12 +467,12 @@
       "name": "Stellar",
       "symbol": "xlm",
       "image": "https://coin-images.coingecko.com/coins/images/100/large/fmpFRHHQ_400x400.jpg?1735231350",
-      "price": 0.120604,
-      "chg24h": -2.1918,
+      "price": 0.120719,
+      "chg24h": -2.28321,
       "chg7d": -5.7093,
-      "mcap": 4284525755.0,
-      "fdv": 6030436187.0,
-      "athChg": -86.2255
+      "mcap": 4287231605.0,
+      "fdv": 6034244650.0,
+      "athChg": -86.21244
     },
     {
       "rank": 23,
@@ -477,12 +480,12 @@
       "name": "NEAR Protocol",
       "symbol": "near",
       "image": "https://coin-images.coingecko.com/coins/images/10365/large/near.jpg?1696510367",
-      "price": 3.15,
-      "chg24h": 1.0137,
+      "price": 3.17,
+      "chg24h": 1.23403,
       "chg7d": 2.4598,
-      "mcap": 4139268481.0,
-      "fdv": 4139268478.0,
-      "athChg": -84.57893
+      "mcap": 4151322120.0,
+      "fdv": 4151322117.0,
+      "athChg": -84.51298
     },
     {
       "rank": 24,
@@ -490,12 +493,12 @@
       "name": "Litecoin",
       "symbol": "ltc",
       "image": "https://coin-images.coingecko.com/coins/images/2/large/litecoin.png?1696501400",
-      "price": 41.64,
-      "chg24h": -3.10567,
+      "price": 41.68,
+      "chg24h": -3.19008,
       "chg7d": -2.9307,
-      "mcap": 3243360869.0,
-      "fdv": 3243356965.0,
-      "athChg": -89.85091
+      "mcap": 3244939354.0,
+      "fdv": 3244935449.0,
+      "athChg": -89.84043
     },
     {
       "rank": 25,
@@ -503,12 +506,12 @@
       "name": "Canton",
       "symbol": "cc",
       "image": "https://coin-images.coingecko.com/coins/images/70468/large/Canton-Ticker_%281%29.png?1762826299",
-      "price": 0.075341,
-      "chg24h": 2.79301,
+      "price": 0.075419,
+      "chg24h": 2.72515,
       "chg7d": -2.2218,
-      "mcap": 3025489729.0,
-      "fdv": 3025489729.0,
-      "athChg": -61.19463
+      "mcap": 3026640322.0,
+      "fdv": 3026640322.0,
+      "athChg": -61.15434
     },
     {
       "rank": 26,
@@ -516,12 +519,12 @@
       "name": "Tether Gold",
       "symbol": "xaut",
       "image": "https://coin-images.coingecko.com/coins/images/10481/large/logo.png?1774627372",
-      "price": 3653.73,
-      "chg24h": 2.3036,
+      "price": 3653.76,
+      "chg24h": 2.23931,
       "chg7d": 2.7069,
-      "mcap": 2955847687.0,
-      "fdv": 3023160348.0,
-      "athChg": -33.62425
+      "mcap": 2955536648.0,
+      "fdv": 3022842227.0,
+      "athChg": -33.62367
     },
     {
       "rank": 27,
@@ -529,12 +532,12 @@
       "name": "Uniswap",
       "symbol": "uni",
       "image": "https://coin-images.coingecko.com/coins/images/12504/large/uniswap-logo.png?1720676669",
-      "price": 4.79,
-      "chg24h": -0.09602,
+      "price": 4.8,
+      "chg24h": -0.11867,
       "chg7d": 2.1523,
-      "mcap": 2906206730.0,
-      "fdv": 4238801948.0,
-      "athChg": -89.33797
+      "mcap": 2910564043.0,
+      "fdv": 4245157239.0,
+      "athChg": -89.31671
     },
     {
       "rank": 28,
@@ -542,12 +545,12 @@
       "name": "Ripple USD",
       "symbol": "rlusd",
       "image": "https://coin-images.coingecko.com/coins/images/39651/large/RLUSD_200x200_%281%29.png?1727376633",
-      "price": 0.999851,
-      "chg24h": -0.0026,
+      "price": 0.999823,
+      "chg24h": -0.0136,
       "chg7d": 0.0023,
-      "mcap": 2870285204.0,
-      "fdv": 2870285204.0,
-      "athChg": -6.8014
+      "mcap": 2870363075.0,
+      "fdv": 2870363075.0,
+      "athChg": -6.804
     },
     {
       "rank": 29,
@@ -555,12 +558,12 @@
       "name": "Avalanche",
       "symbol": "avax",
       "image": "https://coin-images.coingecko.com/coins/images/12559/large/Avalanche_Circle_RedWhite_Trans.png?1696512369",
-      "price": 6.4,
-      "chg24h": -1.20417,
+      "price": 6.41,
+      "chg24h": -1.19529,
       "chg7d": -3.1085,
-      "mcap": 2860349504.0,
-      "fdv": 3020374425.0,
-      "athChg": -95.58471
+      "mcap": 2862956502.0,
+      "fdv": 3023127274.0,
+      "athChg": -95.57881
     },
     {
       "rank": 30,
@@ -568,12 +571,12 @@
       "name": "Sui",
       "symbol": "sui",
       "image": "https://coin-images.coingecko.com/coins/images/26375/large/sui-ocean-square.png?1727791290",
-      "price": 0.6636,
-      "chg24h": -0.44574,
+      "price": 0.664914,
+      "chg24h": -0.40781,
       "chg7d": -0.8977,
-      "mcap": 2760338466.0,
-      "fdv": 6636002320.0,
-      "athChg": -87.58829
+      "mcap": 2764001747.0,
+      "fdv": 6644809044.0,
+      "athChg": -87.56372
     },
     {
       "rank": 31,
@@ -581,12 +584,12 @@
       "name": "Gram (prev. Toncoin)",
       "symbol": "gram",
       "image": "https://coin-images.coingecko.com/coins/images/17980/large/Gram_Circular_Badge.png?1781524778",
-      "price": 0.927352,
-      "chg24h": -5.01214,
+      "price": 0.927584,
+      "chg24h": -5.15236,
       "chg7d": -3.1606,
-      "mcap": 2691927047.0,
-      "fdv": 4909659527.0,
-      "athChg": -88.76429
+      "mcap": 2692344940.0,
+      "fdv": 4910421700.0,
+      "athChg": -88.76148
     },
     {
       "rank": 32,
@@ -594,12 +597,12 @@
       "name": "Global Dollar",
       "symbol": "usdg",
       "image": "https://coin-images.coingecko.com/coins/images/51281/large/GDN_USDG_Token_200x200.png?1730484111",
-      "price": 0.999927,
-      "chg24h": -0.01316,
+      "price": 0.999912,
+      "chg24h": -0.0165,
       "chg7d": -0.0086,
-      "mcap": 2629262871.0,
-      "fdv": 2629262871.0,
-      "athChg": -39.56375
+      "mcap": 2629259300.0,
+      "fdv": 2629259300.0,
+      "athChg": -39.56465
     },
     {
       "rank": 33,
@@ -607,12 +610,12 @@
       "name": "Bitway",
       "symbol": "btw",
       "image": "https://coin-images.coingecko.com/coins/images/71205/large/BTW_Token_200x200.png?1786291907",
-      "price": 2.45,
-      "chg24h": 6.19166,
+      "price": 2.46,
+      "chg24h": 6.52766,
       "chg7d": 170.3313,
-      "mcap": 2445275953.0,
-      "fdv": 24510475976.0,
-      "athChg": -11.3737
+      "mcap": 2451895827.0,
+      "fdv": 24576830968.0,
+      "athChg": -11.13197
     },
     {
       "rank": 34,
@@ -620,12 +623,12 @@
       "name": "USD1",
       "symbol": "usd1",
       "image": "https://coin-images.coingecko.com/coins/images/54977/large/USD1_1000x1000_transparent.png?1749297002",
-      "price": 0.998678,
-      "chg24h": -0.01423,
+      "price": 0.998692,
+      "chg24h": -0.01855,
       "chg7d": -0.1158,
-      "mcap": 2407527804.0,
-      "fdv": 2407527804.0,
-      "athChg": -4.70014
+      "mcap": 2407595612.0,
+      "fdv": 2407595612.0,
+      "athChg": -4.69878
     },
     {
       "rank": 35,
@@ -633,12 +636,12 @@
       "name": "Ondo US Dollar Yield",
       "symbol": "usdy",
       "image": "https://coin-images.coingecko.com/coins/images/31700/large/usdy_%281%29.png?1696530524",
-      "price": 1.15,
-      "chg24h": -0.00483,
+      "price": 1.16,
+      "chg24h": 0.01734,
       "chg7d": 0.0221,
-      "mcap": 2375858627.0,
-      "fdv": 2375858627.0,
-      "athChg": -8.60624
+      "mcap": 2376136648.0,
+      "fdv": 2376136648.0,
+      "athChg": -8.55287
     },
     {
       "rank": 36,
@@ -646,12 +649,12 @@
       "name": "PayPal USD",
       "symbol": "pyusd",
       "image": "https://coin-images.coingecko.com/coins/images/31212/large/PYUSD_Token_Logo_2x.png?1765987788",
-      "price": 0.999823,
-      "chg24h": -0.01239,
+      "price": 0.999849,
+      "chg24h": -0.00894,
       "chg7d": 0.0091,
-      "mcap": 2325943369.0,
-      "fdv": 2316794985.0,
-      "athChg": -2.0489
+      "mcap": 2326017746.0,
+      "fdv": 2316869069.0,
+      "athChg": -2.0464
     },
     {
       "rank": 37,
@@ -672,12 +675,12 @@
       "name": "Hedera",
       "symbol": "hbar",
       "image": "https://coin-images.coingecko.com/coins/images/3688/large/hbar.png?1696504364",
-      "price": 0.04998441,
-      "chg24h": -2.31684,
+      "price": 0.050065,
+      "chg24h": -2.25012,
       "chg7d": -5.0381,
-      "mcap": 2215687313.0,
-      "fdv": 2499220259.0,
-      "athChg": -91.21893
+      "mcap": 2217736553.0,
+      "fdv": 2501531732.0,
+      "athChg": -91.20471
     },
     {
       "rank": 39,
@@ -685,12 +688,12 @@
       "name": "Bittensor",
       "symbol": "tao",
       "image": "https://coin-images.coingecko.com/coins/images/28452/large/ARUsPeNQ_400x400.jpeg?1696527447",
-      "price": 182.87,
-      "chg24h": 0.831,
+      "price": 183.15,
+      "chg24h": 0.70244,
       "chg7d": -0.1302,
-      "mcap": 2145672730.0,
-      "fdv": 2145672730.0,
-      "athChg": -75.86159
+      "mcap": 2147335218.0,
+      "fdv": 2147335218.0,
+      "athChg": -75.82487
     },
     {
       "rank": 40,
@@ -699,11 +702,11 @@
       "symbol": "shib",
       "image": "https://coin-images.coingecko.com/coins/images/11939/large/shiba.png?1696511800",
       "price": 3.61e-06,
-      "chg24h": -0.05104,
+      "chg24h": -0.13874,
       "chg7d": 0.7417,
-      "mcap": 2129116413.0,
-      "fdv": 2130047294.0,
-      "athChg": -95.80619
+      "mcap": 2129350106.0,
+      "fdv": 2130281090.0,
+      "athChg": -95.80464
     },
     {
       "rank": 41,
@@ -714,9 +717,9 @@
       "price": 1.1,
       "chg24h": -0.21826,
       "chg7d": -1.2539,
-      "mcap": 2128757289.0,
-      "fdv": 2128757289.0,
-      "athChg": -6.82746
+      "mcap": 2129160717.0,
+      "fdv": 2129160717.0,
+      "athChg": -6.80981
     },
     {
       "rank": 42,
@@ -725,11 +728,11 @@
       "symbol": "qnt",
       "image": "https://coin-images.coingecko.com/coins/images/3370/large/5ZOu7brX_400x400.jpg?1696504070",
       "price": 142.83,
-      "chg24h": -0.06363,
+      "chg24h": -0.09799,
       "chg7d": -0.6835,
-      "mcap": 2079001650.0,
-      "fdv": 2087044876.0,
-      "athChg": -66.58433
+      "mcap": 2078465233.0,
+      "fdv": 2086506384.0,
+      "athChg": -66.58325
     },
     {
       "rank": 43,
@@ -737,12 +740,12 @@
       "name": "Cronos",
       "symbol": "cro",
       "image": "https://coin-images.coingecko.com/coins/images/7310/large/CRO.png?1794186148",
-      "price": 0.0379298,
-      "chg24h": 0.27471,
+      "price": 0.03795911,
+      "chg24h": 0.03387,
       "chg7d": -5.0583,
-      "mcap": 1971398369.0,
-      "fdv": 3757684647.0,
-      "athChg": -95.74561
+      "mcap": 1972909570.0,
+      "fdv": 3760565149.0,
+      "athChg": -95.74232
     },
     {
       "rank": 44,
@@ -750,12 +753,12 @@
       "name": "OKB",
       "symbol": "okb",
       "image": "https://coin-images.coingecko.com/coins/images/4463/large/WeChat_Image_20220118095654.png?1696505053",
-      "price": 87.07,
-      "chg24h": 0.61051,
+      "price": 87.16,
+      "chg24h": 0.62653,
       "chg7d": 6.3706,
-      "mcap": 1828420261.0,
-      "fdv": 1828420261.0,
-      "athChg": -61.93589
+      "mcap": 1829567520.0,
+      "fdv": 1829567520.0,
+      "athChg": -61.89696
     },
     {
       "rank": 45,
@@ -763,12 +766,12 @@
       "name": "Falcon USD",
       "symbol": "usdf",
       "image": "https://coin-images.coingecko.com/coins/images/54558/large/ff_200_X_200.png?1740741076",
-      "price": 0.995546,
-      "chg24h": -0.00684,
+      "price": 0.995569,
+      "chg24h": -0.0092,
       "chg7d": -0.0055,
-      "mcap": 1712084240.0,
-      "fdv": 1712084240.0,
-      "athChg": -7.3551
+      "mcap": 1712133959.0,
+      "fdv": 1712133959.0,
+      "athChg": -7.35295
     },
     {
       "rank": 46,
@@ -776,12 +779,12 @@
       "name": "MemeCore",
       "symbol": "m",
       "image": "https://coin-images.coingecko.com/coins/images/53247/large/square-bg-transparent.png?1752637478",
-      "price": 0.729379,
-      "chg24h": 0.0752,
+      "price": 0.727437,
+      "chg24h": -0.18575,
       "chg7d": -13.458,
-      "mcap": 1680886048.0,
-      "fdv": 3970387949.0,
-      "athChg": -87.07553
+      "mcap": 1676528339.0,
+      "fdv": 3960094691.0,
+      "athChg": -87.10993
     },
     {
       "rank": 47,
@@ -789,12 +792,12 @@
       "name": "PAX Gold",
       "symbol": "paxg",
       "image": "https://coin-images.coingecko.com/coins/images/9519/large/asset-paxg.png?1785284785",
-      "price": 3652.9,
-      "chg24h": 2.31485,
+      "price": 3653.07,
+      "chg24h": 2.24702,
       "chg7d": 2.6998,
-      "mcap": 1633954918.0,
-      "fdv": 1633954918.0,
-      "athChg": -34.99134
+      "mcap": 1633898922.0,
+      "fdv": 1633898922.0,
+      "athChg": -34.98822
     },
     {
       "rank": 48,
@@ -802,12 +805,12 @@
       "name": "United Stables",
       "symbol": "u",
       "image": "https://coin-images.coingecko.com/coins/images/71157/large/united-stables-logo.jpg?1766061640",
-      "price": 0.9986,
-      "chg24h": -0.03175,
+      "price": 0.998849,
+      "chg24h": -0.02447,
       "chg7d": -0.0057,
-      "mcap": 1605893549.0,
-      "fdv": 1605893549.0,
-      "athChg": -0.91081
+      "mcap": 1605862427.0,
+      "fdv": 1605862427.0,
+      "athChg": -0.88611
     },
     {
       "rank": 49,
@@ -828,12 +831,12 @@
       "name": "Rain",
       "symbol": "rain",
       "image": "https://coin-images.coingecko.com/coins/images/69134/large/Rain_logo_1_.png?1762952191",
-      "price": 0.00210048,
-      "chg24h": -1.0998,
+      "price": 0.00210032,
+      "chg24h": -1.50665,
       "chg7d": -23.6827,
-      "mcap": 1500599709.0,
-      "fdv": 2399592530.0,
-      "athChg": -89.20842
+      "mcap": 1500147028.0,
+      "fdv": 2398868653.0,
+      "athChg": -89.20924
     },
     {
       "rank": 51,
@@ -841,12 +844,12 @@
       "name": "Aave",
       "symbol": "aave",
       "image": "https://coin-images.coingecko.com/coins/images/12645/large/aave-token-round.png?1720472354",
-      "price": 95.34,
-      "chg24h": -1.42476,
+      "price": 95.59,
+      "chg24h": -1.25077,
       "chg7d": -0.3243,
-      "mcap": 1472528741.0,
-      "fdv": 1525431673.0,
-      "athChg": -85.59146
+      "mcap": 1475642177.0,
+      "fdv": 1528656964.0,
+      "athChg": -85.55336
     },
     {
       "rank": 52,
@@ -854,12 +857,12 @@
       "name": "USDD",
       "symbol": "usdd",
       "image": "https://coin-images.coingecko.com/coins/images/25380/large/UUSD.jpg?1696524513",
-      "price": 0.99796,
-      "chg24h": 0.03574,
+      "price": 0.998288,
+      "chg24h": -0.06346,
       "chg7d": -0.1025,
-      "mcap": 1469070091.0,
-      "fdv": 1467694350.0,
-      "athChg": -19.66242
+      "mcap": 1469561523.0,
+      "fdv": 1468185322.0,
+      "athChg": -19.63604
     },
     {
       "rank": 53,
@@ -867,12 +870,12 @@
       "name": "Ethena",
       "symbol": "ena",
       "image": "https://coin-images.coingecko.com/coins/images/36530/large/ethena.png?1711701436",
-      "price": 0.106552,
-      "chg24h": 1.66112,
+      "price": 0.106984,
+      "chg24h": 1.87362,
       "chg7d": 6.1218,
-      "mcap": 1438457108.0,
-      "fdv": 1598285675.0,
-      "athChg": -92.97936
+      "mcap": 1443017773.0,
+      "fdv": 1603353081.0,
+      "athChg": -92.95095
     },
     {
       "rank": 54,
@@ -880,12 +883,12 @@
       "name": "Pepe",
       "symbol": "pepe",
       "image": "https://coin-images.coingecko.com/coins/images/29850/large/pepe-token.jpeg?1696528776",
-      "price": 3.37e-06,
-      "chg24h": -2.10878,
+      "price": 3.38e-06,
+      "chg24h": -2.21296,
       "chg7d": -3.0241,
-      "mcap": 1417833083.0,
-      "fdv": 1417833083.0,
-      "athChg": -87.97547
+      "mcap": 1418400098.0,
+      "fdv": 1418400098.0,
+      "athChg": -87.95436
     },
     {
       "rank": 55,
@@ -893,12 +896,12 @@
       "name": "Ondo",
       "symbol": "ondo",
       "image": "https://coin-images.coingecko.com/coins/images/26580/large/ONDO.png?1696525656",
-      "price": 0.277953,
-      "chg24h": -0.72973,
+      "price": 0.277825,
+      "chg24h": -0.63843,
       "chg7d": -1.8131,
-      "mcap": 1353446306.0,
-      "fdv": 2779532557.0,
-      "athChg": -87.01248
+      "mcap": 1352335180.0,
+      "fdv": 2777250669.0,
+      "athChg": -87.01845
     },
     {
       "rank": 56,
@@ -906,12 +909,12 @@
       "name": "BFUSD",
       "symbol": "bfusd",
       "image": "https://coin-images.coingecko.com/coins/images/68227/large/bfusd.png?1755132827",
-      "price": 0.998747,
-      "chg24h": 0.02709,
+      "price": 0.99877,
+      "chg24h": 0.02467,
       "chg7d": 0.0423,
-      "mcap": 1318346308.0,
-      "fdv": 1318346308.0,
-      "athChg": -0.8121
+      "mcap": 1318384486.0,
+      "fdv": 1318384486.0,
+      "athChg": -0.80985
     },
     {
       "rank": 57,
@@ -919,12 +922,12 @@
       "name": "Mantle",
       "symbol": "mnt",
       "image": "https://coin-images.coingecko.com/coins/images/30980/large/MNT_Token_Logo.png?1765516974",
-      "price": 0.379961,
-      "chg24h": -1.86847,
+      "price": 0.380135,
+      "chg24h": -2.00078,
       "chg7d": 0.4974,
-      "mcap": 1258432728.0,
-      "fdv": 2363098975.0,
-      "athChg": -86.69164
+      "mcap": 1258904820.0,
+      "fdv": 2363985476.0,
+      "athChg": -86.68555
     },
     {
       "rank": 58,
@@ -933,11 +936,11 @@
       "symbol": "htx",
       "image": "https://coin-images.coingecko.com/coins/images/35491/large/Frame_1321318576.png?1708908626",
       "price": 1.4e-06,
-      "chg24h": 0.45651,
+      "chg24h": 0.43726,
       "chg7d": -3.6134,
-      "mcap": 1241877037.0,
-      "fdv": 1241877037.0,
-      "athChg": -62.75677
+      "mcap": 1241957707.0,
+      "fdv": 1241957707.0,
+      "athChg": -62.75458
     },
     {
       "rank": 59,
@@ -945,12 +948,12 @@
       "name": "JUST",
       "symbol": "jst",
       "image": "https://coin-images.coingecko.com/coins/images/11095/large/JUST.jpg?1696511035",
-      "price": 0.15328,
-      "chg24h": -3.48299,
+      "price": 0.15352,
+      "chg24h": -3.39944,
       "chg7d": 2.9826,
-      "mcap": 1229000912.0,
-      "fdv": 1229000912.0,
-      "athChg": -20.68484
+      "mcap": 1230727756.0,
+      "fdv": 1230727756.0,
+      "athChg": -20.56038
     },
     {
       "rank": 60,
@@ -958,12 +961,12 @@
       "name": "Aster",
       "symbol": "aster",
       "image": "https://coin-images.coingecko.com/coins/images/69040/large/_ASTER.png?1757326782",
-      "price": 0.472293,
-      "chg24h": -2.22541,
+      "price": 0.472295,
+      "chg24h": -2.42198,
       "chg7d": -4.6614,
-      "mcap": 1214670327.0,
-      "fdv": 3673934070.0,
-      "athChg": -80.3925
+      "mcap": 1214653154.0,
+      "fdv": 3673882128.0,
+      "athChg": -80.39241
     },
     {
       "rank": 61,
@@ -971,12 +974,12 @@
       "name": "Sky",
       "symbol": "sky",
       "image": "https://coin-images.coingecko.com/coins/images/39925/large/sky.jpg?1724827980",
-      "price": 0.051182,
-      "chg24h": -1.51036,
+      "price": 0.051161,
+      "chg24h": -1.77768,
       "chg7d": 20.9814,
-      "mcap": 1191071449.0,
-      "fdv": 1199938594.0,
-      "athChg": -49.25981
+      "mcap": 1190547508.0,
+      "fdv": 1199410753.0,
+      "athChg": -49.28059
     },
     {
       "rank": 62,
@@ -984,12 +987,12 @@
       "name": "Venice Token",
       "symbol": "vvv",
       "image": "https://coin-images.coingecko.com/coins/images/54023/large/VVV_Token_Transparent.png?1741856877",
-      "price": 23.4,
-      "chg24h": -5.21892,
+      "price": 23.42,
+      "chg24h": -5.27987,
       "chg7d": -22.567,
-      "mcap": 1154996606.0,
-      "fdv": 1902652617.0,
-      "athChg": -32.24138
+      "mcap": 1155817105.0,
+      "fdv": 1904004243.0,
+      "athChg": -32.17709
     },
     {
       "rank": 63,
@@ -997,12 +1000,12 @@
       "name": "Polkadot",
       "symbol": "dot",
       "image": "https://coin-images.coingecko.com/coins/images/12171/large/polkadot.jpg?1766533446",
-      "price": 0.659554,
-      "chg24h": -0.81832,
+      "price": 0.660169,
+      "chg24h": -0.87662,
       "chg7d": 0.4666,
-      "mcap": 1131067732.0,
-      "fdv": 1131067732.0,
-      "athChg": -98.80035
+      "mcap": 1131534470.0,
+      "fdv": 1131534470.0,
+      "athChg": -98.79923
     },
     {
       "rank": 64,
@@ -1011,11 +1014,11 @@
       "symbol": "morpho",
       "image": "https://coin-images.coingecko.com/coins/images/29837/large/Morpho-token-icon.png?1726771230",
       "price": 1.56,
-      "chg24h": -0.34683,
+      "chg24h": -0.51153,
       "chg7d": -2.2258,
-      "mcap": 1098810872.0,
-      "fdv": 1556309413.0,
-      "athChg": -62.68383
+      "mcap": 1099075010.0,
+      "fdv": 1556683527.0,
+      "athChg": -62.66193
     },
     {
       "rank": 65,
@@ -1024,11 +1027,11 @@
       "symbol": "icp",
       "image": "https://coin-images.coingecko.com/coins/images/14495/large/Internet_Computer_logo.png?1696514180",
       "price": 1.96,
-      "chg24h": 0.58636,
+      "chg24h": 0.45546,
       "chg7d": -2.3243,
-      "mcap": 1094369352.0,
-      "fdv": 1094369352.0,
-      "athChg": -99.72068
+      "mcap": 1094863155.0,
+      "fdv": 1094863155.0,
+      "athChg": -99.72041
     },
     {
       "rank": 66,
@@ -1036,12 +1039,12 @@
       "name": "Bitget Token",
       "symbol": "bgb",
       "image": "https://coin-images.coingecko.com/coins/images/11610/large/Bitget_logo.png?1736925727",
-      "price": 1.5,
-      "chg24h": -0.2448,
+      "price": 1.51,
+      "chg24h": -0.27655,
       "chg7d": -2.1965,
-      "mcap": 1053118097.0,
-      "fdv": 1365873577.0,
-      "athChg": -82.19629
+      "mcap": 1053439707.0,
+      "fdv": 1366290699.0,
+      "athChg": -82.18956
     },
     {
       "rank": 67,
@@ -1049,12 +1052,12 @@
       "name": "Open USD",
       "symbol": "ousd",
       "image": "https://coin-images.coingecko.com/coins/images/102174264/large/open_standard.png?1782864430",
-      "price": 0.997978,
-      "chg24h": -0.12136,
+      "price": 0.998176,
+      "chg24h": -0.08214,
       "chg7d": -0.0776,
-      "mcap": 1051649889.0,
-      "fdv": 1051649889.0,
-      "athChg": -4.571
+      "mcap": 1051803202.0,
+      "fdv": 1051803202.0,
+      "athChg": -4.5521
     },
     {
       "rank": 68,
@@ -1062,12 +1065,12 @@
       "name": "Pump.fun",
       "symbol": "pump",
       "image": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
-      "price": 0.00284965,
-      "chg24h": -1.08327,
+      "price": 0.0028551,
+      "chg24h": -1.21372,
       "chg7d": 9.523,
-      "mcap": 1001020261.0,
-      "fdv": 2334256169.0,
-      "athChg": -67.68769
+      "mcap": 1002463222.0,
+      "fdv": 2337620976.0,
+      "athChg": -67.62592
     },
     {
       "rank": 69,
@@ -1075,12 +1078,12 @@
       "name": "USDGO",
       "symbol": "usdgo",
       "image": "https://coin-images.coingecko.com/coins/images/102172077/large/USDGO_Primary_Icon.png?1789694084",
-      "price": 0.999787,
-      "chg24h": 0.01077,
+      "price": 0.999811,
+      "chg24h": 0.00957,
       "chg7d": -0.0151,
-      "mcap": 957677473.0,
-      "fdv": 957677473.0,
-      "athChg": -0.26164
+      "mcap": 957713335.0,
+      "fdv": 957713335.0,
+      "athChg": -0.25919
     },
     {
       "rank": 70,
@@ -1088,12 +1091,12 @@
       "name": "Worldcoin",
       "symbol": "wld",
       "image": "https://coin-images.coingecko.com/coins/images/31069/large/worldcoin.jpeg?1696529903",
-      "price": 0.241817,
-      "chg24h": -0.10837,
+      "price": 0.242578,
+      "chg24h": -0.05971,
       "chg7d": 0.8058,
-      "mcap": 922904434.0,
-      "fdv": 2418165460.0,
-      "athChg": -97.94034
+      "mcap": 924911397.0,
+      "fdv": 2423424041.0,
+      "athChg": -97.93386
     },
     {
       "rank": 71,
@@ -1101,12 +1104,12 @@
       "name": "Ethereum Classic",
       "symbol": "etc",
       "image": "https://coin-images.coingecko.com/coins/images/453/large/ethereum-classic-logo.png?1696501717",
-      "price": 5.51,
-      "chg24h": -2.91033,
+      "price": 5.52,
+      "chg24h": -3.02577,
       "chg7d": -6.4649,
-      "mcap": 877429666.0,
-      "fdv": 877429666.0,
-      "athChg": -96.70148
+      "mcap": 878095964.0,
+      "fdv": 878095964.0,
+      "athChg": -96.69833
     },
     {
       "rank": 72,
@@ -1114,12 +1117,12 @@
       "name": "Arbitrum",
       "symbol": "arb",
       "image": "https://coin-images.coingecko.com/coins/images/16547/large/arb.jpg?1721358242",
-      "price": 0.117755,
-      "chg24h": 2.20641,
+      "price": 0.117987,
+      "chg24h": 2.24705,
       "chg7d": 4.0289,
-      "mcap": 824013338.0,
-      "fdv": 1177553804.0,
-      "athChg": -95.07358
+      "mcap": 824753319.0,
+      "fdv": 1178611271.0,
+      "athChg": -95.0639
     },
     {
       "rank": 73,
@@ -1127,12 +1130,12 @@
       "name": "KuCoin",
       "symbol": "kcs",
       "image": "https://coin-images.coingecko.com/coins/images/1047/large/sa9z79.png?1696502152",
-      "price": 5.76,
-      "chg24h": -4.09901,
+      "price": 5.77,
+      "chg24h": -3.81564,
       "chg7d": -3.3449,
-      "mcap": 804451256.0,
-      "fdv": 818851942.0,
-      "athChg": -80.01978
+      "mcap": 805191139.0,
+      "fdv": 819605070.0,
+      "athChg": -79.99115
     },
     {
       "rank": 74,
@@ -1140,12 +1143,12 @@
       "name": "POL (ex-MATIC)",
       "symbol": "pol",
       "image": "https://coin-images.coingecko.com/coins/images/32440/large/pol.png?1759114181",
-      "price": 0.074516,
-      "chg24h": -0.34058,
+      "price": 0.074523,
+      "chg24h": -0.38558,
       "chg7d": -2.3735,
-      "mcap": 794393007.0,
-      "fdv": 794393007.0,
-      "athChg": -94.21262
+      "mcap": 794448457.0,
+      "fdv": 794448457.0,
+      "athChg": -94.21205
     },
     {
       "rank": 75,
@@ -1153,12 +1156,12 @@
       "name": "Midnight",
       "symbol": "night",
       "image": "https://coin-images.coingecko.com/coins/images/71015/large/midnight.png?1765193080",
-      "price": 0.04758609,
-      "chg24h": -8.6378,
+      "price": 0.04758315,
+      "chg24h": -8.61084,
       "chg7d": -2.0384,
-      "mcap": 790281243.0,
-      "fdv": 1142066218.0,
-      "athChg": -59.85279
+      "mcap": 790131166.0,
+      "fdv": 1141849337.0,
+      "athChg": -59.85527
     },
     {
       "rank": 76,
@@ -1167,11 +1170,11 @@
       "symbol": "pieverse",
       "image": "https://coin-images.coingecko.com/coins/images/68773/large/pieverse.png?1756546685",
       "price": 2.83,
-      "chg24h": -0.72379,
+      "chg24h": -1.07538,
       "chg7d": -22.4165,
-      "mcap": 777503794.0,
-      "fdv": 2829859122.0,
-      "athChg": -46.8708
+      "mcap": 777499157.0,
+      "fdv": 2829842247.0,
+      "athChg": -46.81806
     },
     {
       "rank": 77,
@@ -1179,12 +1182,12 @@
       "name": "Jupiter",
       "symbol": "jup",
       "image": "https://coin-images.coingecko.com/coins/images/34188/large/jup.png?1704266489",
-      "price": 0.231437,
-      "chg24h": -2.76036,
+      "price": 0.231936,
+      "chg24h": -2.71812,
       "chg7d": 0.7996,
-      "mcap": 768225495.0,
-      "fdv": 1588002948.0,
-      "athChg": -88.42822
+      "mcap": 769467004.0,
+      "fdv": 1590569279.0,
+      "athChg": -88.40329
     },
     {
       "rank": 78,
@@ -1193,11 +1196,11 @@
       "symbol": "gt",
       "image": "https://coin-images.coingecko.com/coins/images/8183/large/200X200.png?1735246724",
       "price": 7.18,
-      "chg24h": -1.04024,
+      "chg24h": -1.3743,
       "chg7d": 5.2125,
-      "mcap": 752310397.0,
-      "fdv": 840313996.0,
-      "athChg": -71.69912
+      "mcap": 752404340.0,
+      "fdv": 840418929.0,
+      "athChg": -71.6981
     },
     {
       "rank": 79,
@@ -1205,12 +1208,12 @@
       "name": "Algorand",
       "symbol": "algo",
       "image": "https://coin-images.coingecko.com/coins/images/4380/large/download.png?1696504978",
-      "price": 0.079473,
-      "chg24h": -0.61102,
+      "price": 0.07966,
+      "chg24h": -0.29836,
       "chg7d": 1.6796,
-      "mcap": 721951360.0,
-      "fdv": 721951132.0,
-      "athChg": -97.76835
+      "mcap": 723406145.0,
+      "fdv": 723405918.0,
+      "athChg": -97.76309
     },
     {
       "rank": 80,
@@ -1218,12 +1221,12 @@
       "name": "Kaspa",
       "symbol": "kas",
       "image": "https://coin-images.coingecko.com/coins/images/25751/large/kaspa-icon-exchanges.png?1696524837",
-      "price": 0.02566051,
-      "chg24h": -1.40671,
+      "price": 0.02570967,
+      "chg24h": -1.31985,
       "chg7d": -3.1931,
-      "mcap": 714364005.0,
-      "fdv": 714405371.0,
-      "athChg": -87.62819
+      "mcap": 715151489.0,
+      "fdv": 715192900.0,
+      "athChg": -87.60448
     },
     {
       "rank": 81,
@@ -1232,11 +1235,11 @@
       "symbol": "render",
       "image": "https://coin-images.coingecko.com/coins/images/11636/large/rndr.png?1696511529",
       "price": 1.27,
-      "chg24h": -0.9842,
+      "chg24h": -0.9847,
       "chg7d": -3.7416,
-      "mcap": 705199403.0,
-      "fdv": 712640889.0,
-      "athChg": -90.64301
+      "mcap": 705843316.0,
+      "fdv": 713291597.0,
+      "athChg": -90.62859
     },
     {
       "rank": 82,
@@ -1244,12 +1247,12 @@
       "name": "GHO",
       "symbol": "gho",
       "image": "https://coin-images.coingecko.com/coins/images/30663/large/gho-token-logo.png?1720517092",
-      "price": 0.998917,
-      "chg24h": -0.00466,
+      "price": 0.99894,
+      "chg24h": -0.00456,
       "chg7d": 0.0983,
-      "mcap": 698243242.0,
-      "fdv": 698243242.0,
-      "athChg": -3.00289
+      "mcap": 698263488.0,
+      "fdv": 698263488.0,
+      "athChg": -3.00068
     },
     {
       "rank": 83,
@@ -1258,11 +1261,11 @@
       "symbol": "lit",
       "image": "https://coin-images.coingecko.com/coins/images/71121/large/lighter.png?1765888098",
       "price": 2.65,
-      "chg24h": -7.89563,
+      "chg24h": -7.80034,
       "chg7d": 9.9019,
-      "mcap": 661693135.0,
-      "fdv": 2598890519.0,
-      "athChg": -66.3252
+      "mcap": 663136951.0,
+      "fdv": 2604561306.0,
+      "athChg": -66.23415
     },
     {
       "rank": 84,
@@ -1284,11 +1287,11 @@
       "symbol": "atom",
       "image": "https://coin-images.coingecko.com/coins/images/1481/large/cosmos_hub.png?1696502525",
       "price": 1.16,
-      "chg24h": -2.02633,
+      "chg24h": -2.11153,
       "chg7d": -5.6189,
-      "mcap": 631707421.0,
-      "fdv": 631707421.0,
-      "athChg": -97.35761
+      "mcap": 632121747.0,
+      "fdv": 632121747.0,
+      "athChg": -97.35538
     },
     {
       "rank": 86,
@@ -1305,29 +1308,29 @@
     },
     {
       "rank": 87,
-      "id": "nexo",
-      "name": "NEXO",
-      "symbol": "nexo",
-      "image": "https://coin-images.coingecko.com/coins/images/3695/large/CG-nexo-token-200x200_2x.png?1730414360",
-      "price": 0.611914,
-      "chg24h": 0.04089,
-      "chg7d": -2.9477,
-      "mcap": 611913749.0,
-      "fdv": 611913749.0,
-      "athChg": -84.95776
-    },
-    {
-      "rank": 88,
       "id": "injective-protocol",
       "name": "Injective",
       "symbol": "inj",
       "image": "https://coin-images.coingecko.com/coins/images/12882/large/Other_200x200.png?1738782212",
-      "price": 6.11,
-      "chg24h": 1.9317,
+      "price": 6.13,
+      "chg24h": 1.88709,
       "chg7d": 1.9802,
-      "mcap": 611262175.0,
-      "fdv": 611262175.0,
-      "athChg": -88.38361
+      "mcap": 612245257.0,
+      "fdv": 612245257.0,
+      "athChg": -88.35793
+    },
+    {
+      "rank": 88,
+      "id": "nexo",
+      "name": "NEXO",
+      "symbol": "nexo",
+      "image": "https://coin-images.coingecko.com/coins/images/3695/large/CG-nexo-token-200x200_2x.png?1730414360",
+      "price": 0.612089,
+      "chg24h": -0.13097,
+      "chg7d": -2.9477,
+      "mcap": 612067081.0,
+      "fdv": 612067081.0,
+      "athChg": -84.95345
     },
     {
       "rank": 89,
@@ -1335,12 +1338,12 @@
       "name": "Pearl",
       "symbol": "pearl",
       "image": "https://coin-images.coingecko.com/coins/images/102173580/large/pearl.png?1780324634",
-      "price": 1.48,
-      "chg24h": -9.90244,
+      "price": 1.49,
+      "chg24h": -10.41216,
       "chg7d": -25.4539,
-      "mcap": 590024268.0,
-      "fdv": 3117973237.0,
-      "athChg": -40.19494
+      "mcap": 590464615.0,
+      "fdv": 3120300246.0,
+      "athChg": -40.15188
     },
     {
       "rank": 90,
@@ -1348,12 +1351,12 @@
       "name": "Pi Network",
       "symbol": "pi",
       "image": "https://coin-images.coingecko.com/coins/images/54342/large/pi_network.jpg?1739347576",
-      "price": 0.04933331,
-      "chg24h": 1.89067,
+      "price": 0.04925681,
+      "chg24h": 1.64737,
       "chg7d": -11.5628,
-      "mcap": 562669011.0,
-      "fdv": 865618910.0,
-      "athChg": -98.34874
+      "mcap": 561884869.0,
+      "fdv": 864412573.0,
+      "athChg": -98.3513
     },
     {
       "rank": 91,
@@ -1361,12 +1364,12 @@
       "name": "Usual USD",
       "symbol": "usd0",
       "image": "https://coin-images.coingecko.com/coins/images/38272/large/USD0LOGO.png?1716962811",
-      "price": 0.99877,
-      "chg24h": 0.01884,
+      "price": 0.998792,
+      "chg24h": 0.01787,
       "chg7d": 0.0435,
-      "mcap": 537085716.0,
-      "fdv": 537085716.0,
-      "athChg": -24.66096
+      "mcap": 537101270.0,
+      "fdv": 537101270.0,
+      "athChg": -24.65925
     },
     {
       "rank": 92,
@@ -1374,12 +1377,12 @@
       "name": "Beldex",
       "symbol": "bdx",
       "image": "https://coin-images.coingecko.com/coins/images/5111/large/Beldex.png?1696505631",
-      "price": 0.066297,
-      "chg24h": 10.09835,
+      "price": 0.066429,
+      "chg24h": 10.15067,
       "chg7d": -1.2538,
-      "mcap": 521906742.0,
-      "fdv": 658974763.0,
-      "athChg": -85.29297
+      "mcap": 521965045.0,
+      "fdv": 659048379.0,
+      "athChg": -85.26363
     },
     {
       "rank": 93,
@@ -1387,38 +1390,38 @@
       "name": "XDC Network",
       "symbol": "xdc",
       "image": "https://coin-images.coingecko.com/coins/images/2912/large/xdc-icon.png?1696503661",
-      "price": 0.02529273,
-      "chg24h": -1.68172,
+      "price": 0.02529579,
+      "chg24h": -1.70397,
       "chg7d": -2.4883,
-      "mcap": 504506213.0,
-      "fdv": 962785143.0,
-      "athChg": -86.87824
+      "mcap": 504550844.0,
+      "fdv": 962870316.0,
+      "athChg": -86.87666
     },
     {
       "rank": 94,
+      "id": "ritual",
+      "name": "Ritual",
+      "symbol": "ritual",
+      "image": "https://coin-images.coingecko.com/coins/images/102179818/large/ritual.jpg?1793166091",
+      "price": 0.277368,
+      "chg24h": 1169.85916,
+      "chg7d": 860.3968,
+      "mcap": 498397299.0,
+      "fdv": 2768873885.0,
+      "athChg": -33.93379
+    },
+    {
+      "rank": 95,
       "id": "euro-coin",
       "name": "EURC",
       "symbol": "eurc",
       "image": "https://coin-images.coingecko.com/coins/images/26045/large/EURC.png?1769615705",
       "price": 1.082,
-      "chg24h": -0.25416,
+      "chg24h": -0.26318,
       "chg7d": -1.2859,
-      "mcap": 497317822.0,
-      "fdv": 497317822.0,
-      "athChg": -19.95814
-    },
-    {
-      "rank": 95,
-      "id": "ritual",
-      "name": "Ritual",
-      "symbol": "ritual",
-      "image": "https://coin-images.coingecko.com/coins/images/102179818/large/ritual.jpg?1793166091",
-      "price": 0.2749,
-      "chg24h": 1191.84721,
-      "chg7d": 860.3968,
-      "mcap": 494819231.0,
-      "fdv": 2748995729.0,
-      "athChg": -34.52176
+      "mcap": 497311485.0,
+      "fdv": 497311485.0,
+      "athChg": -19.96037
     },
     {
       "rank": 96,
@@ -1426,38 +1429,38 @@
       "name": "TrueUSD",
       "symbol": "tusd",
       "image": "https://coin-images.coingecko.com/coins/images/3449/large/tusd.png?1696504140",
-      "price": 0.998354,
-      "chg24h": 0.16428,
+      "price": 0.999401,
+      "chg24h": 0.03085,
       "chg7d": 0.0581,
-      "mcap": 493701010.0,
-      "fdv": 493701010.0,
-      "athChg": -38.31659
+      "mcap": 494219878.0,
+      "fdv": 494219878.0,
+      "athChg": -38.25188
     },
     {
       "rank": 97,
-      "id": "blockstack",
-      "name": "Stacks",
-      "symbol": "stx",
-      "image": "https://coin-images.coingecko.com/coins/images/2069/large/Stacks_Logo_png.png?1709979332",
-      "price": 0.257554,
-      "chg24h": -3.34427,
-      "chg7d": -0.6336,
-      "mcap": 486099307.0,
-      "fdv": 486099307.0,
-      "athChg": -93.33509
-    },
-    {
-      "rank": 98,
       "id": "pancakeswap-token",
       "name": "PancakeSwap",
       "symbol": "cake",
       "image": "https://coin-images.coingecko.com/coins/images/12632/large/pancakeswap-cake-logo_%281%29.png?1696512440",
-      "price": 1.53,
-      "chg24h": -1.63267,
+      "price": 1.54,
+      "chg24h": -1.72349,
       "chg7d": -1.3341,
-      "mcap": 485895176.0,
-      "fdv": 503548503.0,
-      "athChg": -96.51166
+      "mcap": 486364608.0,
+      "fdv": 504034991.0,
+      "athChg": -96.50727
+    },
+    {
+      "rank": 98,
+      "id": "blockstack",
+      "name": "Stacks",
+      "symbol": "stx",
+      "image": "https://coin-images.coingecko.com/coins/images/2069/large/Stacks_Logo_png.png?1709979332",
+      "price": 0.257566,
+      "chg24h": -3.45998,
+      "chg7d": -0.6336,
+      "mcap": 485957848.0,
+      "fdv": 485957848.0,
+      "athChg": -93.33477
     },
     {
       "rank": 99,
@@ -1478,12 +1481,12 @@
       "name": "币安人生 (BinanceLife)",
       "symbol": "币安人生",
       "image": "https://coin-images.coingecko.com/coins/images/69848/large/%E5%B8%81%E5%AE%89%E4%BA%BA%E7%94%9F.png?1759839225",
-      "price": 0.470019,
-      "chg24h": 3.41119,
+      "price": 0.470172,
+      "chg24h": 3.43785,
       "chg7d": 4.4897,
-      "mcap": 470018989.0,
-      "fdv": 470018989.0,
-      "athChg": -47.43706
+      "mcap": 470203384.0,
+      "fdv": 470203384.0,
+      "athChg": -47.41994
     },
     {
       "rank": 101,
@@ -1491,12 +1494,12 @@
       "name": "Ether.fi",
       "symbol": "ethfi",
       "image": "https://coin-images.coingecko.com/coins/images/35958/large/etherfi.jpeg?1710254562",
-      "price": 0.466451,
-      "chg24h": 2.18302,
+      "price": 0.466805,
+      "chg24h": 2.04194,
       "chg7d": 4.3613,
-      "mcap": 465768016.0,
-      "fdv": 465768016.0,
-      "athChg": -94.53094
+      "mcap": 465878674.0,
+      "fdv": 465878674.0,
+      "athChg": -94.52679
     },
     {
       "rank": 102,
@@ -1504,12 +1507,12 @@
       "name": "Dash",
       "symbol": "dash",
       "image": "https://coin-images.coingecko.com/coins/images/19/large/dash-logo.png?1696501423",
-      "price": 34.91,
-      "chg24h": -2.14962,
+      "price": 34.98,
+      "chg24h": -2.14507,
       "chg7d": -2.5436,
-      "mcap": 449186024.0,
-      "fdv": 449186024.0,
-      "athChg": -97.66299
+      "mcap": 449800147.0,
+      "fdv": 449800147.0,
+      "athChg": -97.65814
     },
     {
       "rank": 103,
@@ -1517,38 +1520,38 @@
       "name": "Filecoin",
       "symbol": "fil",
       "image": "https://coin-images.coingecko.com/coins/images/12817/large/filecoin.png?1696512609",
-      "price": 0.514249,
-      "chg24h": -0.42156,
+      "price": 0.515041,
+      "chg24h": -0.41256,
       "chg7d": -4.9733,
-      "mcap": 439473591.0,
-      "fdv": 1006291050.0,
-      "athChg": -99.78287
+      "mcap": 439716115.0,
+      "fdv": 1006846373.0,
+      "athChg": -99.78253
     },
     {
       "rank": 104,
-      "id": "flare-networks",
-      "name": "Flare",
-      "symbol": "flr",
-      "image": "https://coin-images.coingecko.com/coins/images/28624/large/FLR-icon200x200.png?1696527609",
-      "price": 0.00479552,
-      "chg24h": -1.2884,
-      "chg7d": -4.8104,
-      "mcap": 421942406.0,
-      "fdv": 513464899.0,
-      "athChg": -96.80454
-    },
-    {
-      "rank": 105,
       "id": "derive",
       "name": "Derive",
       "symbol": "drv",
       "image": "https://coin-images.coingecko.com/coins/images/52889/large/Token_Logo.png?1734601695",
-      "price": 0.396731,
-      "chg24h": -4.89763,
+      "price": 0.396786,
+      "chg24h": -5.17371,
       "chg7d": 10.3152,
-      "mcap": 421834869.0,
-      "fdv": 595097199.0,
-      "athChg": -30.31225
+      "mcap": 422289370.0,
+      "fdv": 595738380.0,
+      "athChg": -30.30269
+    },
+    {
+      "rank": 105,
+      "id": "flare-networks",
+      "name": "Flare",
+      "symbol": "flr",
+      "image": "https://coin-images.coingecko.com/coins/images/28624/large/FLR-icon200x200.png?1696527609",
+      "price": 0.00479691,
+      "chg24h": -1.21883,
+      "chg7d": -4.8104,
+      "mcap": 421996932.0,
+      "fdv": 513531252.0,
+      "athChg": -96.80362
     },
     {
       "rank": 106,
@@ -1556,12 +1559,12 @@
       "name": "LayerZero",
       "symbol": "zro",
       "image": "https://coin-images.coingecko.com/coins/images/28206/large/ftxG9_TJ_400x400.jpeg?1696527208",
-      "price": 1.041,
-      "chg24h": -5.70756,
+      "price": 1.044,
+      "chg24h": -5.82168,
       "chg7d": 1.2203,
-      "mcap": 416208105.0,
-      "fdv": 1040582366.0,
-      "athChg": -86.07832
+      "mcap": 417246692.0,
+      "fdv": 1043178987.0,
+      "athChg": -86.03635
     },
     {
       "rank": 107,
@@ -1569,12 +1572,12 @@
       "name": "​​Stable",
       "symbol": "stable",
       "image": "https://coin-images.coingecko.com/coins/images/69242/large/stable-logotype-framed-square-light.png?1762753913",
-      "price": 0.02280572,
-      "chg24h": -4.10558,
+      "price": 0.02282891,
+      "chg24h": -4.10375,
       "chg7d": -7.2753,
-      "mcap": 410477817.0,
-      "fdv": 2280571686.0,
-      "athChg": -47.25472
+      "mcap": 410845762.0,
+      "fdv": 2282615948.0,
+      "athChg": -47.20107
     },
     {
       "rank": 108,
@@ -1582,12 +1585,12 @@
       "name": "SoFiUSD",
       "symbol": "sofid",
       "image": "https://coin-images.coingecko.com/coins/images/71688/large/CRY25-3266080_StableCoinLogo.png?1768922282",
-      "price": 0.999301,
-      "chg24h": 0.00349,
+      "price": 0.999106,
+      "chg24h": -0.01971,
       "chg7d": 0.0485,
-      "mcap": 398723400.0,
-      "fdv": 398723400.0,
-      "athChg": -0.23567
+      "mcap": 398705427.0,
+      "fdv": 398705427.0,
+      "athChg": -0.25515
     },
     {
       "rank": 109,
@@ -1595,12 +1598,12 @@
       "name": "VeChain",
       "symbol": "vet",
       "image": "https://coin-images.coingecko.com/coins/images/1167/large/VET.png?1742383283",
-      "price": 0.00462627,
-      "chg24h": 0.55862,
+      "price": 0.00462826,
+      "chg24h": 0.47696,
       "chg7d": -4.6461,
-      "mcap": 397790284.0,
-      "fdv": 397790284.0,
-      "athChg": -98.35359
+      "mcap": 397984465.0,
+      "fdv": 397984465.0,
+      "athChg": -98.35288
     },
     {
       "rank": 110,
@@ -1608,12 +1611,12 @@
       "name": "Pyth Network",
       "symbol": "pyth",
       "image": "https://coin-images.coingecko.com/coins/images/31924/large/pyth.png?1701245725",
-      "price": 0.04858309,
-      "chg24h": -1.25827,
+      "price": 0.0487443,
+      "chg24h": -1.13336,
       "chg7d": 1.2421,
-      "mcap": 382589793.0,
-      "fdv": 485830916.0,
-      "athChg": -95.93912
+      "mcap": 383364805.0,
+      "fdv": 486815063.0,
+      "athChg": -95.92564
     },
     {
       "rank": 111,
@@ -1622,11 +1625,11 @@
       "symbol": "apepe",
       "image": "https://coin-images.coingecko.com/coins/images/39614/large/APEPE_200.png?1723142351",
       "price": 1.74e-06,
-      "chg24h": 15.78034,
+      "chg24h": 15.63533,
       "chg7d": 27.2225,
-      "mcap": 366347099.0,
-      "fdv": 366347099.0,
-      "athChg": -74.67355
+      "mcap": 366368208.0,
+      "fdv": 366368208.0,
+      "athChg": -74.67101
     },
     {
       "rank": 112,
@@ -1635,11 +1638,11 @@
       "symbol": "ray",
       "image": "https://coin-images.coingecko.com/coins/images/13928/large/PSigc4ie_400x400.jpg?1696513668",
       "price": 1.33,
-      "chg24h": 0.65303,
+      "chg24h": 0.57162,
       "chg7d": -0.1955,
-      "mcap": 359211468.0,
-      "fdv": 738475322.0,
-      "athChg": -92.09525
+      "mcap": 359491903.0,
+      "fdv": 739051845.0,
+      "athChg": -92.08258
     },
     {
       "rank": 113,
@@ -1647,12 +1650,12 @@
       "name": "YLDS",
       "symbol": "ylds",
       "image": "https://coin-images.coingecko.com/coins/images/66486/large/YLDS.png?1772560579",
-      "price": 0.999312,
-      "chg24h": 0.00979,
+      "price": 0.999326,
+      "chg24h": 0.00786,
       "chg7d": 0.0379,
-      "mcap": 358081678.0,
-      "fdv": 358081678.0,
-      "athChg": -0.25019
+      "mcap": 358087882.0,
+      "fdv": 358087882.0,
+      "athChg": -0.24883
     },
     {
       "rank": 114,
@@ -1660,12 +1663,12 @@
       "name": "World Liberty Financial",
       "symbol": "wlfi",
       "image": "https://coin-images.coingecko.com/coins/images/50767/large/wlfi.png?1756438915",
-      "price": 0.01300649,
-      "chg24h": -13.16228,
+      "price": 0.01310113,
+      "chg24h": -12.36484,
       "chg7d": -69.7712,
-      "mcap": 346922720.0,
-      "fdv": 1256723897.0,
-      "athChg": -96.07453
+      "mcap": 347496752.0,
+      "fdv": 1258803321.0,
+      "athChg": -96.04597
     },
     {
       "rank": 115,
@@ -1673,12 +1676,12 @@
       "name": "Aptos",
       "symbol": "apt",
       "image": "https://coin-images.coingecko.com/coins/images/26455/large/Aptos-Network-Profile-Picture_%281%29.png?1788259511",
-      "price": 0.37851,
-      "chg24h": -0.51448,
+      "price": 0.379256,
+      "chg24h": -0.53028,
       "chg7d": 1.6595,
-      "mcap": 336827799.0,
-      "fdv": 458928544.0,
-      "athChg": -98.09991
+      "mcap": 337223662.0,
+      "fdv": 459467908.0,
+      "athChg": -98.09617
     },
     {
       "rank": 116,
@@ -1687,11 +1690,11 @@
       "symbol": "reusd",
       "image": "https://coin-images.coingecko.com/coins/images/66291/large/Points_Program_Group_91.png?1749676055",
       "price": 1.12,
-      "chg24h": -0.04905,
+      "chg24h": -0.05146,
       "chg7d": 0.0828,
-      "mcap": 329175295.0,
-      "fdv": 329175295.0,
-      "athChg": -0.05972
+      "mcap": 329184827.0,
+      "fdv": 329184827.0,
+      "athChg": -0.05744
     },
     {
       "rank": 117,
@@ -1699,12 +1702,12 @@
       "name": "Celestia",
       "symbol": "tia",
       "image": "https://coin-images.coingecko.com/coins/images/31967/large/tia.jpg?1696530772",
-      "price": 0.328771,
-      "chg24h": -0.33577,
+      "price": 0.329333,
+      "chg24h": -0.32685,
       "chg7d": -2.5842,
-      "mcap": 327531857.0,
-      "fdv": 388909836.0,
-      "athChg": -98.42325
+      "mcap": 327846527.0,
+      "fdv": 389283474.0,
+      "athChg": -98.42055
     },
     {
       "rank": 118,
@@ -1712,12 +1715,12 @@
       "name": "Provenance Blockchain",
       "symbol": "hash",
       "image": "https://coin-images.coingecko.com/coins/images/66154/large/Hastra_Icon.png?1748497203",
-      "price": 0.00536163,
-      "chg24h": -2.86865,
+      "price": 0.00536267,
+      "chg24h": -2.85382,
       "chg7d": -11.3723,
-      "mcap": 326482704.0,
-      "fdv": 509239647.0,
-      "athChg": -91.08578
+      "mcap": 326478516.0,
+      "fdv": 509233116.0,
+      "athChg": -91.08406
     },
     {
       "rank": 119,
@@ -1739,11 +1742,11 @@
       "symbol": "kau",
       "image": "https://coin-images.coingecko.com/coins/images/29788/large/kau-currency-ticker.png?1696528718",
       "price": 117.26,
-      "chg24h": 1.59699,
+      "chg24h": 1.56528,
       "chg7d": 1.2144,
-      "mcap": 317950127.0,
-      "fdv": 317950127.0,
-      "athChg": -43.34646
+      "mcap": 317959335.0,
+      "fdv": 317959335.0,
+      "athChg": -43.34518
     },
     {
       "rank": 121,
@@ -1751,12 +1754,12 @@
       "name": "Falcon Finance",
       "symbol": "ff",
       "image": "https://coin-images.coingecko.com/coins/images/69121/large/ff.png?1757573403",
-      "price": 0.081983,
-      "chg24h": -8.23453,
+      "price": 0.08185,
+      "chg24h": -8.4068,
       "chg7d": -21.3662,
-      "mcap": 307368978.0,
-      "fdv": 819832794.0,
-      "athChg": -89.36407
+      "mcap": 307099039.0,
+      "fdv": 819112796.0,
+      "athChg": -89.38136
     },
     {
       "rank": 122,
@@ -1764,12 +1767,12 @@
       "name": "Aero",
       "symbol": "aero",
       "image": "https://coin-images.coingecko.com/coins/images/102179737/large/aero-token.png?1792751076",
-      "price": 0.383622,
-      "chg24h": -1.79958,
+      "price": 0.384339,
+      "chg24h": -1.90591,
       "chg7d": -4.5905,
-      "mcap": 305075430.0,
-      "fdv": 819251096.0,
-      "athChg": -51.10277
+      "mcap": 305578514.0,
+      "fdv": 820602081.0,
+      "athChg": -51.01137
     },
     {
       "rank": 123,
@@ -1777,12 +1780,12 @@
       "name": "BitTorrent",
       "symbol": "btt",
       "image": "https://coin-images.coingecko.com/coins/images/22457/large/btt_logo.png?1696521780",
-      "price": 3.02677e-07,
-      "chg24h": -0.98664,
+      "price": 3.02823e-07,
+      "chg24h": -0.86644,
       "chg7d": 1.3962,
-      "mcap": 293103193.0,
-      "fdv": 293103193.0,
-      "athChg": -91.17905
+      "mcap": 293178067.0,
+      "fdv": 293178067.0,
+      "athChg": -91.17479
     },
     {
       "rank": 124,
@@ -1790,12 +1793,12 @@
       "name": "Pudgy Penguins",
       "symbol": "pengu",
       "image": "https://coin-images.coingecko.com/coins/images/52622/large/PUDGY_PENGUINS_PENGU_PFP.png?1733809110",
-      "price": 0.00445403,
-      "chg24h": 0.99839,
+      "price": 0.00446863,
+      "chg24h": 1.1262,
       "chg7d": 2.3214,
-      "mcap": 279981944.0,
-      "fdv": 341725336.0,
-      "athChg": -93.49271
+      "mcap": 280359475.0,
+      "fdv": 342186122.0,
+      "athChg": -93.47137
     },
     {
       "rank": 125,
@@ -1803,12 +1806,12 @@
       "name": "Artificial Superintelligence Alliance",
       "symbol": "fet",
       "image": "https://coin-images.coingecko.com/coins/images/5681/large/ASI.png?1719827289",
-      "price": 0.120409,
-      "chg24h": 0.62853,
+      "price": 0.120483,
+      "chg24h": 0.45502,
       "chg7d": 9.8376,
-      "mcap": 278326988.0,
-      "fdv": 326837004.0,
-      "athChg": -96.51407
+      "mcap": 278516274.0,
+      "fdv": 327059281.0,
+      "athChg": -96.51193
     },
     {
       "rank": 126,
@@ -1816,12 +1819,12 @@
       "name": "Bitcoin SV",
       "symbol": "bsv",
       "image": "https://coin-images.coingecko.com/coins/images/6799/large/BSV.png?1696507128",
-      "price": 13.76,
-      "chg24h": -2.38795,
+      "price": 13.77,
+      "chg24h": -2.65341,
       "chg7d": -3.3066,
-      "mcap": 276906920.0,
-      "fdv": 276912555.0,
-      "athChg": -97.18965
+      "mcap": 276986335.0,
+      "fdv": 276991971.0,
+      "athChg": -97.18805
     },
     {
       "rank": 127,
@@ -1829,12 +1832,12 @@
       "name": "First Digital USD",
       "symbol": "fdusd",
       "image": "https://coin-images.coingecko.com/coins/images/31079/large/FDUSD_icon_black.png?1731097953",
-      "price": 0.993469,
-      "chg24h": -0.11211,
+      "price": 0.993739,
+      "chg24h": -0.10047,
       "chg7d": -0.4169,
-      "mcap": 276512741.0,
-      "fdv": 276512741.0,
-      "athChg": -13.7114
+      "mcap": 276609767.0,
+      "fdv": 276609767.0,
+      "athChg": -13.68794
     },
     {
       "rank": 128,
@@ -1842,12 +1845,12 @@
       "name": "Curve DAO",
       "symbol": "crv",
       "image": "https://coin-images.coingecko.com/coins/images/12124/large/Curve.png?1696511967",
-      "price": 0.173186,
-      "chg24h": 0.43854,
+      "price": 0.173547,
+      "chg24h": 0.48284,
       "chg7d": 0.9012,
-      "mcap": 275652529.0,
-      "fdv": 422434415.0,
-      "athChg": -98.87337
+      "mcap": 276013706.0,
+      "fdv": 422987915.0,
+      "athChg": -98.87103
     },
     {
       "rank": 129,
@@ -1855,12 +1858,12 @@
       "name": "apxUSD",
       "symbol": "apxusd",
       "image": "https://coin-images.coingecko.com/coins/images/102172243/large/apxUSD.png?1772448502",
-      "price": 0.979649,
-      "chg24h": -0.11483,
+      "price": 0.979671,
+      "chg24h": -0.11674,
       "chg7d": 0.4723,
-      "mcap": 272641123.0,
-      "fdv": 272641123.0,
-      "athChg": -3.17518
+      "mcap": 272649019.0,
+      "fdv": 272649019.0,
+      "athChg": -3.17298
     },
     {
       "rank": 130,
@@ -1868,11 +1871,11 @@
       "name": "Sun Token",
       "symbol": "sun",
       "image": "https://coin-images.coingecko.com/coins/images/12424/large/RSFOmQ.png?1696512245",
-      "price": 0.01395849,
-      "chg24h": 0.49339,
+      "price": 0.01396058,
+      "chg24h": 0.48132,
       "chg7d": -3.8934,
-      "mcap": 268211761.0,
-      "fdv": 277784232.0,
+      "mcap": 268165099.0,
+      "fdv": 277735903.0,
       "athChg": -99.97899
     },
     {
@@ -1895,11 +1898,11 @@
       "symbol": "onyc",
       "image": "https://coin-images.coingecko.com/coins/images/67072/large/3D_ONYC.png?1779524172",
       "price": 1.17,
-      "chg24h": 0.03013,
+      "chg24h": 0.05025,
       "chg7d": 0.1505,
-      "mcap": 266332863.0,
-      "fdv": 295582767.0,
-      "athChg": -0.08517
+      "mcap": 266293709.0,
+      "fdv": 295539313.0,
+      "athChg": -0.1003
     },
     {
       "rank": 133,
@@ -1907,12 +1910,12 @@
       "name": "Grass",
       "symbol": "grass",
       "image": "https://coin-images.coingecko.com/coins/images/40094/large/Grass.jpg?1725697048",
-      "price": 0.360532,
-      "chg24h": -2.67035,
+      "price": 0.361432,
+      "chg24h": -2.62081,
       "chg7d": -3.4023,
-      "mcap": 264602289.0,
-      "fdv": 360532151.0,
-      "athChg": -90.73718
+      "mcap": 265146196.0,
+      "fdv": 361273249.0,
+      "athChg": -90.71405
     },
     {
       "rank": 134,
@@ -1920,12 +1923,12 @@
       "name": "Kite",
       "symbol": "kite",
       "image": "https://coin-images.coingecko.com/coins/images/70426/large/KITE-ICON.png?1762328605",
-      "price": 0.109976,
-      "chg24h": -3.46118,
+      "price": 0.110041,
+      "chg24h": -3.36955,
       "chg7d": -22.2977,
-      "mcap": 262974820.0,
-      "fdv": 1099762707.0,
-      "athChg": -65.60524
+      "mcap": 263147940.0,
+      "fdv": 1100486698.0,
+      "athChg": -65.58513
     },
     {
       "rank": 135,
@@ -1933,12 +1936,12 @@
       "name": "SPX6900",
       "symbol": "spx",
       "image": "https://coin-images.coingecko.com/coins/images/31401/large/centeredcoin_%281%29.png?1737048493",
-      "price": 0.276236,
-      "chg24h": 0.21003,
+      "price": 0.276553,
+      "chg24h": 0.20187,
       "chg7d": 1.8146,
-      "mcap": 257172277.0,
-      "fdv": 257172277.0,
-      "athChg": -87.83455
+      "mcap": 257283317.0,
+      "fdv": 257283317.0,
+      "athChg": -87.82059
     },
     {
       "rank": 136,
@@ -1946,12 +1949,12 @@
       "name": "Unibase",
       "symbol": "ub",
       "image": "https://coin-images.coingecko.com/coins/images/69108/large/unibase.png?1757501820",
-      "price": 0.099859,
-      "chg24h": -1.06739,
+      "price": 0.099931,
+      "chg24h": -1.09508,
       "chg7d": -5.8026,
-      "mcap": 249647291.0,
-      "fdv": 998589165.0,
-      "athChg": -58.9997
+      "mcap": 249703767.0,
+      "fdv": 998815068.0,
+      "athChg": -58.96993
     },
     {
       "rank": 137,
@@ -1959,12 +1962,12 @@
       "name": "Tezos",
       "symbol": "xtz",
       "image": "https://coin-images.coingecko.com/coins/images/976/large/Tezos-logo.png?1696502091",
-      "price": 0.224669,
-      "chg24h": -0.45553,
+      "price": 0.224817,
+      "chg24h": -0.44545,
       "chg7d": 5.5303,
-      "mcap": 247791119.0,
-      "fdv": 252270832.0,
-      "athChg": -97.53546
+      "mcap": 247884490.0,
+      "fdv": 252365892.0,
+      "athChg": -97.53384
     },
     {
       "rank": 138,
@@ -1985,12 +1988,12 @@
       "name": "Sei",
       "symbol": "sei",
       "image": "https://coin-images.coingecko.com/coins/images/28205/large/SEI_2x.png?1794394439",
-      "price": 0.03569008,
-      "chg24h": -2.11186,
+      "price": 0.03576694,
+      "chg24h": -2.29338,
       "chg7d": 5.9997,
-      "mcap": 240313193.0,
-      "fdv": 356900782.0,
-      "athChg": -96.86852
+      "mcap": 240699266.0,
+      "fdv": 357474157.0,
+      "athChg": -96.86178
     },
     {
       "rank": 140,
@@ -1998,12 +2001,12 @@
       "name": "Virtuals Protocol",
       "symbol": "virtual",
       "image": "https://coin-images.coingecko.com/coins/images/34057/large/LOGOMARK.png?1708356054",
-      "price": 0.359994,
-      "chg24h": 1.81223,
+      "price": 0.360549,
+      "chg24h": 1.80487,
       "chg7d": 0.7097,
-      "mcap": 237015113.0,
-      "fdv": 359994244.0,
-      "athChg": -92.89252
+      "mcap": 237191593.0,
+      "fdv": 360262293.0,
+      "athChg": -92.88158
     },
     {
       "rank": 141,
@@ -2011,12 +2014,12 @@
       "name": "Monad",
       "symbol": "mon",
       "image": "https://coin-images.coingecko.com/coins/images/38927/large/mon.png?1766029057",
-      "price": 0.00913831,
-      "chg24h": 8.27799,
+      "price": 0.00913289,
+      "chg24h": 8.3603,
       "chg7d": -18.3786,
-      "mcap": 236268050.0,
-      "fdv": 931167842.0,
-      "athChg": -81.28509
+      "mcap": 236054278.0,
+      "fdv": 930325331.0,
+      "athChg": -81.29619
     },
     {
       "rank": 142,
@@ -2025,11 +2028,11 @@
       "symbol": "gno",
       "image": "https://coin-images.coingecko.com/coins/images/662/large/logo_square_simple_300px.png?1696501854",
       "price": 88.47,
-      "chg24h": 1.31973,
+      "chg24h": 1.30005,
       "chg7d": 0.2796,
-      "mcap": 233525218.0,
-      "fdv": 265410885.0,
-      "athChg": -86.26668
+      "mcap": 233519870.0,
+      "fdv": 265404807.0,
+      "athChg": -86.26703
     },
     {
       "rank": 143,
@@ -2037,11 +2040,11 @@
       "name": "Terra Luna Classic",
       "symbol": "lunc",
       "image": "https://coin-images.coingecko.com/coins/images/8284/large/01_LunaClassic_color.png?1696508486",
-      "price": 4.205e-05,
-      "chg24h": -7.83769,
+      "price": 4.21e-05,
+      "chg24h": -7.76137,
       "chg7d": -8.6107,
-      "mcap": 231864771.0,
-      "fdv": 270827826.0,
+      "mcap": 232057520.0,
+      "fdv": 271052966.0,
       "athChg": -99.99996
     },
     {
@@ -2063,12 +2066,12 @@
       "name": "Plasma",
       "symbol": "xpl",
       "image": "https://coin-images.coingecko.com/coins/images/66489/large/Plasma-symbol-green-1.png?1755142558",
-      "price": 0.04550345,
-      "chg24h": -3.59882,
+      "price": 0.04553461,
+      "chg24h": -3.62371,
       "chg7d": -3.9565,
-      "mcap": 227011657.0,
-      "fdv": 455034502.0,
-      "athChg": -97.29568
+      "mcap": 227029051.0,
+      "fdv": 455069368.0,
+      "athChg": -97.29383
     },
     {
       "rank": 146,
@@ -2077,11 +2080,11 @@
       "symbol": "ohm",
       "image": "https://coin-images.coingecko.com/coins/images/14483/large/token_OHM_%281%29.png?1696514169",
       "price": 15.24,
-      "chg24h": -0.14958,
+      "chg24h": -0.27036,
       "chg7d": 2.0384,
-      "mcap": 226805938.0,
-      "fdv": 301269536.0,
-      "athChg": -98.92351
+      "mcap": 226846852.0,
+      "fdv": 301323883.0,
+      "athChg": -98.92332
     },
     {
       "rank": 147,
@@ -2089,12 +2092,12 @@
       "name": "Official Trump",
       "symbol": "trump",
       "image": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
-      "price": 0.771141,
-      "chg24h": -4.10457,
+      "price": 0.771938,
+      "chg24h": -4.27565,
       "chg7d": -14.0868,
-      "mcap": 226613666.0,
-      "fdv": 771140914.0,
-      "athChg": -98.94983
+      "mcap": 226697195.0,
+      "fdv": 771425155.0,
+      "athChg": -98.94875
     },
     {
       "rank": 148,
@@ -2102,12 +2105,12 @@
       "name": "Legacy Frax Dollar",
       "symbol": "frax",
       "image": "https://coin-images.coingecko.com/coins/images/13422/large/LFRAX.png?1751911193",
-      "price": 0.994267,
-      "chg24h": -0.00622,
+      "price": 0.994284,
+      "chg24h": -0.00553,
       "chg7d": 0.0402,
-      "mcap": 217815762.0,
-      "fdv": 217815762.0,
-      "athChg": -40.21988
+      "mcap": 217820752.0,
+      "fdv": 217820752.0,
+      "athChg": -40.21889
     },
     {
       "rank": 149,
@@ -2116,11 +2119,11 @@
       "symbol": "pendle",
       "image": "https://coin-images.coingecko.com/coins/images/15069/large/Pendle_Logo_Normal-03.png?1696514728",
       "price": 1.19,
-      "chg24h": -0.30347,
+      "chg24h": -0.25333,
       "chg7d": -4.5917,
-      "mcap": 207453668.0,
-      "fdv": 335263954.0,
-      "athChg": -84.12902
+      "mcap": 207655408.0,
+      "fdv": 335589983.0,
+      "athChg": -84.08767
     },
     {
       "rank": 150,
@@ -2128,12 +2131,12 @@
       "name": "Ozone Chain",
       "symbol": "ozo",
       "image": "https://coin-images.coingecko.com/coins/images/31385/large/ozonechain-momogram-200x200.png?1696530201",
-      "price": 0.21028,
-      "chg24h": -3.68208,
+      "price": 0.210243,
+      "chg24h": -3.64024,
       "chg7d": -9.7904,
-      "mcap": 202064688.0,
-      "fdv": 210279616.0,
-      "athChg": -56.65028
+      "mcap": 202031023.0,
+      "fdv": 210244582.0,
+      "athChg": -56.65778
     },
     {
       "rank": 151,
@@ -2141,12 +2144,12 @@
       "name": "NVIDIA (bStocks Tokenized Stock)",
       "symbol": "nvdab",
       "image": "https://coin-images.coingecko.com/coins/images/102173743/large/nvidia-tokenized-bStocks-nvdab.png?1781196662",
-      "price": 151.62,
-      "chg24h": -2.60529,
+      "price": 151.83,
+      "chg24h": -2.4023,
       "chg7d": 0.3769,
-      "mcap": 199768498.0,
-      "fdv": 199768498.0,
-      "athChg": -37.54961
+      "mcap": 199961492.0,
+      "fdv": 199961492.0,
+      "athChg": -37.46419
     },
     {
       "rank": 152,
@@ -2154,12 +2157,12 @@
       "name": "Starknet",
       "symbol": "strk",
       "image": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
-      "price": 0.02476207,
-      "chg24h": -8.34253,
+      "price": 0.02475127,
+      "chg24h": -8.50017,
       "chg7d": -18.9409,
-      "mcap": 195765141.0,
-      "fdv": 252545889.0,
-      "athChg": -99.43897
+      "mcap": 195512652.0,
+      "fdv": 252220166.0,
+      "athChg": -99.43921
     },
     {
       "rank": 153,
@@ -2167,12 +2170,12 @@
       "name": "Beam",
       "symbol": "beam",
       "image": "https://coin-images.coingecko.com/coins/images/32417/large/cgicon.png?1747892021",
-      "price": 0.00339648,
-      "chg24h": -0.17153,
+      "price": 0.00339618,
+      "chg24h": -0.45243,
       "chg7d": 5.5548,
-      "mcap": 195250063.0,
-      "fdv": 195250063.0,
-      "athChg": -92.30922
+      "mcap": 195206081.0,
+      "fdv": 195206081.0,
+      "athChg": -92.30991
     },
     {
       "rank": 154,
@@ -2181,11 +2184,11 @@
       "symbol": "btse",
       "image": "https://coin-images.coingecko.com/coins/images/10807/large/BTSE_logo_Square.jpeg?1696510765",
       "price": 1.2,
-      "chg24h": 1.76782,
+      "chg24h": 1.79953,
       "chg7d": 6.2168,
-      "mcap": 194639198.0,
-      "fdv": 240204116.0,
-      "athChg": -86.96611
+      "mcap": 194644834.0,
+      "fdv": 240211072.0,
+      "athChg": -86.96582
     },
     {
       "rank": 155,
@@ -2193,12 +2196,12 @@
       "name": "Lido DAO",
       "symbol": "ldo",
       "image": "https://coin-images.coingecko.com/coins/images/13573/large/Lido_DAO.png?1696513326",
-      "price": 0.236288,
-      "chg24h": -0.48762,
+      "price": 0.236548,
+      "chg24h": -0.52816,
       "chg7d": 1.3087,
-      "mcap": 194460431.0,
-      "fdv": 236288407.0,
-      "athChg": -96.76445
+      "mcap": 194606310.0,
+      "fdv": 236465664.0,
+      "athChg": -96.76089
     },
     {
       "rank": 156,
@@ -2206,38 +2209,38 @@
       "name": "Sentient",
       "symbol": "sent",
       "image": "https://coin-images.coingecko.com/coins/images/70508/large/SENTIENT-Icon-BlushForce-L.png?1762267532",
-      "price": 0.02622152,
-      "chg24h": 2.10389,
+      "price": 0.02621739,
+      "chg24h": 2.03583,
       "chg7d": 26.7946,
-      "mcap": 189788299.0,
-      "fdv": 900964707.0,
-      "athChg": -45.43224
+      "mcap": 189697520.0,
+      "fdv": 900533760.0,
+      "athChg": -45.44085
     },
     {
       "rank": 157,
-      "id": "backpack",
-      "name": "Backpack",
-      "symbol": "bp",
-      "image": "https://coin-images.coingecko.com/coins/images/102171961/large/image_%285%29.png?1774269858",
-      "price": 0.754252,
-      "chg24h": -1.44008,
-      "chg7d": -12.9728,
-      "mcap": 188561708.0,
-      "fdv": 754250433.0,
-      "athChg": -54.22878
-    },
-    {
-      "rank": 158,
       "id": "usa",
       "name": "USAT",
       "symbol": "usat",
       "image": "https://coin-images.coingecko.com/coins/images/71792/large/usat_logo_200x200.png?1769440161",
-      "price": 0.998451,
-      "chg24h": -0.00293,
+      "price": 0.998474,
+      "chg24h": -0.01172,
       "chg7d": -0.0001,
-      "mcap": 188175585.0,
-      "fdv": 188175585.0,
-      "athChg": -0.39608
+      "mcap": 188181099.0,
+      "fdv": 188181099.0,
+      "athChg": -0.39378
+    },
+    {
+      "rank": 158,
+      "id": "backpack",
+      "name": "Backpack",
+      "symbol": "bp",
+      "image": "https://coin-images.coingecko.com/coins/images/102171961/large/image_%285%29.png?1774269858",
+      "price": 0.75281,
+      "chg24h": -1.65815,
+      "chg7d": -12.9728,
+      "mcap": 188154713.0,
+      "fdv": 752622448.0,
+      "athChg": -54.31629
     },
     {
       "rank": 159,
@@ -2245,12 +2248,12 @@
       "name": "USX",
       "symbol": "usx",
       "image": "https://coin-images.coingecko.com/coins/images/68429/large/Solstice_Icons_for_DEX_512x512_USX.png?1755718377",
-      "price": 0.999093,
-      "chg24h": 0.02719,
+      "price": 0.999116,
+      "chg24h": 0.02521,
       "chg7d": 0.0014,
-      "mcap": 187469775.0,
-      "fdv": 187469775.0,
-      "athChg": -17.42124
+      "mcap": 187475204.0,
+      "fdv": 187475204.0,
+      "athChg": -17.41936
     },
     {
       "rank": 160,
@@ -2259,11 +2262,11 @@
       "symbol": "bonk",
       "image": "https://coin-images.coingecko.com/coins/images/28600/large/bonk.jpg?1696527587",
       "price": 2.13e-06,
-      "chg24h": -0.16065,
+      "chg24h": -0.22078,
       "chg7d": -1.2112,
-      "mcap": 187126175.0,
-      "fdv": 187126175.0,
-      "athChg": -96.34924
+      "mcap": 187108835.0,
+      "fdv": 187108835.0,
+      "athChg": -96.34811
     },
     {
       "rank": 161,
@@ -2271,12 +2274,12 @@
       "name": "THORChain",
       "symbol": "rune",
       "image": "https://coin-images.coingecko.com/coins/images/6595/large/THORChain_RUNE_Token.png?1782452363",
-      "price": 0.565358,
-      "chg24h": -1.75457,
+      "price": 0.566365,
+      "chg24h": -1.41333,
       "chg7d": 3.2735,
-      "mcap": 185998536.0,
-      "fdv": 200010328.0,
-      "athChg": -97.29073
+      "mcap": 186004450.0,
+      "fdv": 200016688.0,
+      "athChg": -97.28591
     },
     {
       "rank": 162,
@@ -2285,11 +2288,11 @@
       "symbol": "eurcv",
       "image": "https://coin-images.coingecko.com/coins/images/33415/large/eurcv_%281%29.png?1701752017",
       "price": 1.082,
-      "chg24h": -0.27047,
+      "chg24h": -0.29087,
       "chg7d": -1.2786,
-      "mcap": 184998077.0,
-      "fdv": 184998077.0,
-      "athChg": -11.15625
+      "mcap": 184991073.0,
+      "fdv": 184991073.0,
+      "athChg": -11.17714
     },
     {
       "rank": 163,
@@ -2297,12 +2300,12 @@
       "name": "Compound",
       "symbol": "comp",
       "image": "https://coin-images.coingecko.com/coins/images/10775/large/COMP.png?1696510737",
-      "price": 17.99,
-      "chg24h": -0.9997,
+      "price": 18.01,
+      "chg24h": -1.02614,
       "chg7d": 0.2486,
-      "mcap": 179913014.0,
-      "fdv": 179913014.0,
-      "athChg": -97.8944
+      "mcap": 179928405.0,
+      "fdv": 179928405.0,
+      "athChg": -97.89173
     },
     {
       "rank": 164,
@@ -2310,12 +2313,12 @@
       "name": "AINFT",
       "symbol": "nft",
       "image": "https://coin-images.coingecko.com/coins/images/15687/large/AINFT.png?1761099340",
-      "price": 1.81534e-07,
-      "chg24h": -0.02937,
+      "price": 1.81512e-07,
+      "chg24h": -0.0525,
       "chg7d": 0.4178,
-      "mcap": 179738241.0,
-      "fdv": 179738241.0,
-      "athChg": -97.58919
+      "mcap": 179716870.0,
+      "fdv": 179716870.0,
+      "athChg": -97.5895
     },
     {
       "rank": 165,
@@ -2336,12 +2339,12 @@
       "name": "Kaia",
       "symbol": "kaia",
       "image": "https://coin-images.coingecko.com/coins/images/39901/large/KAIA.png?1724734368",
-      "price": 0.02770571,
-      "chg24h": -1.26687,
+      "price": 0.02767331,
+      "chg24h": -1.3704,
       "chg7d": -3.3571,
-      "mcap": 179523852.0,
-      "fdv": 179535104.0,
-      "athChg": -93.18765
+      "mcap": 179522969.0,
+      "fdv": 179534221.0,
+      "athChg": -93.19561
     },
     {
       "rank": 167,
@@ -2350,11 +2353,11 @@
       "symbol": "dcr",
       "image": "https://coin-images.coingecko.com/coins/images/329/large/dcr.png?1762890696",
       "price": 10.11,
-      "chg24h": -0.67704,
+      "chg24h": -0.64533,
       "chg7d": -4.0308,
-      "mcap": 179057363.0,
-      "fdv": 179057263.0,
-      "athChg": -95.9142
+      "mcap": 179151686.0,
+      "fdv": 179151586.0,
+      "athChg": -95.91142
     },
     {
       "rank": 168,
@@ -2362,12 +2365,12 @@
       "name": "Shuffle",
       "symbol": "shfl",
       "image": "https://coin-images.coingecko.com/coins/images/35148/large/shuffle_token_200x200.png?1707552712",
-      "price": 0.347819,
-      "chg24h": 5.80488,
+      "price": 0.347874,
+      "chg24h": 5.83652,
       "chg7d": 1.4742,
-      "mcap": 178156648.0,
-      "fdv": 318920148.0,
-      "athChg": -55.83386
+      "mcap": 178089497.0,
+      "fdv": 318799941.0,
+      "athChg": -55.82691
     },
     {
       "rank": 169,
@@ -2375,12 +2378,12 @@
       "name": "KOGE",
       "symbol": "koge",
       "image": "https://coin-images.coingecko.com/coins/images/13827/large/bnb48.png?1696513570",
-      "price": 52.56,
-      "chg24h": 1.23511,
+      "price": 52.57,
+      "chg24h": 1.23688,
       "chg7d": 2.8915,
-      "mcap": 177653187.0,
-      "fdv": 177653187.0,
-      "athChg": -62.84093
+      "mcap": 177660547.0,
+      "fdv": 177660547.0,
+      "athChg": -62.83694
     },
     {
       "rank": 170,
@@ -2388,12 +2391,12 @@
       "name": "The Graph",
       "symbol": "grt",
       "image": "https://coin-images.coingecko.com/coins/images/13397/large/Graph_Token.png?1696513159",
-      "price": 0.01591197,
-      "chg24h": -2.0856,
+      "price": 0.01592206,
+      "chg24h": -2.14193,
       "chg7d": -3.7888,
-      "mcap": 174097979.0,
-      "fdv": 184785652.0,
-      "athChg": -99.44001
+      "mcap": 174203671.0,
+      "fdv": 184897833.0,
+      "athChg": -99.43966
     },
     {
       "rank": 171,
@@ -2401,12 +2404,12 @@
       "name": "Conflux",
       "symbol": "cfx",
       "image": "https://coin-images.coingecko.com/coins/images/13079/large/3vuYMbjN.png?1696512867",
-      "price": 0.03260793,
-      "chg24h": -1.84921,
+      "price": 0.03262754,
+      "chg24h": -1.7873,
       "chg7d": 0.4697,
-      "mcap": 171497803.0,
-      "fdv": 171497516.0,
-      "athChg": -98.08284
+      "mcap": 171589888.0,
+      "fdv": 171589601.0,
+      "athChg": -98.08169
     },
     {
       "rank": 172,
@@ -2414,12 +2417,12 @@
       "name": "SOON",
       "symbol": "soon",
       "image": "https://coin-images.coingecko.com/coins/images/55124/large/red_2.PNG?1743843131",
-      "price": 0.259837,
-      "chg24h": -1.87726,
+      "price": 0.259713,
+      "chg24h": -1.91617,
       "chg7d": 7.1029,
-      "mcap": 168909689.0,
-      "fdv": 263825403.0,
-      "athChg": -93.95829
+      "mcap": 168908278.0,
+      "fdv": 263823200.0,
+      "athChg": -93.96116
     },
     {
       "rank": 173,
@@ -2427,12 +2430,12 @@
       "name": "Optimism",
       "symbol": "op",
       "image": "https://coin-images.coingecko.com/coins/images/25244/large/Token.png?1774456081",
-      "price": 0.073065,
-      "chg24h": 0.8944,
+      "price": 0.073076,
+      "chg24h": 0.68682,
       "chg7d": 5.8281,
-      "mcap": 167374319.0,
-      "fdv": 313810152.0,
-      "athChg": -98.49174
+      "mcap": 167294279.0,
+      "fdv": 313660086.0,
+      "athChg": -98.4915
     },
     {
       "rank": 174,
@@ -2441,11 +2444,11 @@
       "symbol": "kag",
       "image": "https://coin-images.coingecko.com/coins/images/29789/large/kag-currency-ticker.png?1696528719",
       "price": 45.15,
-      "chg24h": 6.20387,
+      "chg24h": 6.2013,
       "chg7d": 8.3926,
-      "mcap": 164544661.0,
-      "fdv": 164544661.0,
-      "athChg": -65.26962
+      "mcap": 164549426.0,
+      "fdv": 164549426.0,
+      "athChg": -65.26883
     },
     {
       "rank": 175,
@@ -2453,12 +2456,12 @@
       "name": "AUSD",
       "symbol": "ausd",
       "image": "https://coin-images.coingecko.com/coins/images/39284/large/AUSD_1024px.png?1764684132",
-      "price": 0.998573,
-      "chg24h": -0.03628,
+      "price": 0.998594,
+      "chg24h": -0.03659,
       "chg7d": -0.0097,
-      "mcap": 164046948.0,
-      "fdv": 164046948.0,
-      "athChg": -2.25852
+      "mcap": 164051457.0,
+      "fdv": 164051457.0,
+      "athChg": -2.25642
     },
     {
       "rank": 176,
@@ -2479,12 +2482,12 @@
       "name": "Zebec Network",
       "symbol": "zbcn",
       "image": "https://coin-images.coingecko.com/coins/images/37052/large/zbcn.jpeg?1713168241",
-      "price": 0.00158366,
-      "chg24h": -0.46585,
+      "price": 0.00158354,
+      "chg24h": -0.50327,
       "chg7d": -5.9368,
-      "mcap": 158364346.0,
-      "fdv": 158364346.0,
-      "athChg": -77.38467
+      "mcap": 158397800.0,
+      "fdv": 158397800.0,
+      "athChg": -77.38645
     },
     {
       "rank": 178,
@@ -2492,12 +2495,12 @@
       "name": "FLOKI",
       "symbol": "floki",
       "image": "https://coin-images.coingecko.com/coins/images/16746/large/PNG_image.png?1696516318",
-      "price": 1.594e-05,
-      "chg24h": -2.32765,
+      "price": 1.596e-05,
+      "chg24h": -2.4541,
       "chg7d": -3.9228,
-      "mcap": 153733783.0,
-      "fdv": 153733783.0,
-      "athChg": -95.37786
+      "mcap": 153884145.0,
+      "fdv": 153884145.0,
+      "athChg": -95.37325
     },
     {
       "rank": 179,
@@ -2505,12 +2508,12 @@
       "name": "GoMining Token",
       "symbol": "gomining",
       "image": "https://coin-images.coingecko.com/coins/images/15662/large/GoMining_Logo.webp?1769225542",
-      "price": 0.373555,
-      "chg24h": -0.36595,
+      "price": 0.373691,
+      "chg24h": -0.38337,
       "chg7d": 1.8655,
-      "mcap": 150272405.0,
-      "fdv": 150272405.0,
-      "athChg": -33.84933
+      "mcap": 150307081.0,
+      "fdv": 150307081.0,
+      "athChg": -33.82524
     },
     {
       "rank": 180,
@@ -2518,12 +2521,12 @@
       "name": "GUSD",
       "symbol": "gusd",
       "image": "https://coin-images.coingecko.com/coins/images/68725/large/gusd-logo.jpeg?1757681286",
-      "price": 0.998853,
-      "chg24h": -0.01832,
+      "price": 0.998875,
+      "chg24h": -0.03074,
       "chg7d": 0.0021,
-      "mcap": 149618158.0,
-      "fdv": 319632889.0,
-      "athChg": -2.252
+      "mcap": 149622490.0,
+      "fdv": 319642145.0,
+      "athChg": -2.24977
     },
     {
       "rank": 181,
@@ -2531,12 +2534,12 @@
       "name": "JasmyCoin",
       "symbol": "jasmy",
       "image": "https://coin-images.coingecko.com/coins/images/13876/large/JASMY200x200.jpg?1696513620",
-      "price": 0.00300733,
-      "chg24h": -1.04754,
+      "price": 0.00301533,
+      "chg24h": -1.1231,
       "chg7d": -3.3806,
-      "mcap": 148697349.0,
-      "fdv": 150366417.0,
-      "athChg": -99.93722
+      "mcap": 149080931.0,
+      "fdv": 150754305.0,
+      "athChg": -99.93705
     },
     {
       "rank": 182,
@@ -2544,15 +2547,28 @@
       "name": "Collector Crypt",
       "symbol": "cards",
       "image": "https://coin-images.coingecko.com/coins/images/68728/large/cards-logo.jpeg?1756534539",
-      "price": 0.166662,
-      "chg24h": -0.44182,
+      "price": 0.166669,
+      "chg24h": -0.458,
       "chg7d": 5.1244,
-      "mcap": 148409199.0,
-      "fdv": 328686082.0,
-      "athChg": -56.42842
+      "mcap": 148427654.0,
+      "fdv": 328726954.0,
+      "athChg": -56.42642
     },
     {
       "rank": 183,
+      "id": "arweave",
+      "name": "Arweave",
+      "symbol": "ar",
+      "image": "https://coin-images.coingecko.com/coins/images/4343/large/oRt6SiEN_400x400.jpg?1696504946",
+      "price": 2.25,
+      "chg24h": -0.08982,
+      "chg7d": -2.4169,
+      "mcap": 147722556.0,
+      "fdv": 147722556.0,
+      "athChg": -97.47738
+    },
+    {
+      "rank": 184,
       "id": "nest-blackopal-liquidstone-ii-vault",
       "name": "Nest BlackOpal LiquidStone II Vault",
       "symbol": "nopal",
@@ -2565,30 +2581,17 @@
       "athChg": -9.98904
     },
     {
-      "rank": 184,
-      "id": "arweave",
-      "name": "Arweave",
-      "symbol": "ar",
-      "image": "https://coin-images.coingecko.com/coins/images/4343/large/oRt6SiEN_400x400.jpg?1696504946",
-      "price": 2.25,
-      "chg24h": -0.05973,
-      "chg7d": -2.4169,
-      "mcap": 147528022.0,
-      "fdv": 147528022.0,
-      "athChg": -97.48181
-    },
-    {
       "rank": 185,
       "id": "cap-4",
       "name": "Cap",
       "symbol": "cap",
       "image": "https://coin-images.coingecko.com/coins/images/102174107/large/cap.jpg?1782391237",
-      "price": 0.092789,
-      "chg24h": 0.3274,
+      "price": 0.09281,
+      "chg24h": 0.22451,
       "chg7d": -0.6754,
-      "mcap": 144750648.0,
-      "fdv": 927888767.0,
-      "athChg": -28.9247
+      "mcap": 144779517.0,
+      "fdv": 928073827.0,
+      "athChg": -28.90818
     },
     {
       "rank": 186,
@@ -2596,12 +2599,12 @@
       "name": "Vision",
       "symbol": "vsn",
       "image": "https://coin-images.coingecko.com/coins/images/67399/large/Logo-Vision-Symbol-BG-Green.png?1752676915",
-      "price": 0.03771298,
-      "chg24h": 3.10149,
+      "price": 0.03769877,
+      "chg24h": 3.03604,
       "chg7d": 17.6752,
-      "mcap": 144531703.0,
-      "fdv": 158394517.0,
-      "athChg": -83.15436
+      "mcap": 144446202.0,
+      "fdv": 158300816.0,
+      "athChg": -83.16071
     },
     {
       "rank": 187,
@@ -2609,12 +2612,12 @@
       "name": "IOTA",
       "symbol": "iota",
       "image": "https://coin-images.coingecko.com/coins/images/692/large/IOTA_Thumbnail_%281%29.png?1743772896",
-      "price": 0.03024905,
-      "chg24h": -1.88151,
+      "price": 0.03024648,
+      "chg24h": -1.92514,
       "chg7d": -4.8502,
-      "mcap": 144272757.0,
-      "fdv": 152505007.0,
-      "athChg": -99.42369
+      "mcap": 144258530.0,
+      "fdv": 152489969.0,
+      "athChg": -99.42374
     },
     {
       "rank": 188,
@@ -2622,38 +2625,38 @@
       "name": "Geodnet",
       "symbol": "geod",
       "image": "https://coin-images.coingecko.com/coins/images/31608/large/Circular_White.png?1696530424",
-      "price": 0.190897,
-      "chg24h": -4.02073,
+      "price": 0.192086,
+      "chg24h": -3.44361,
       "chg7d": 5.9814,
-      "mcap": 144075465.0,
-      "fdv": 176532299.0,
-      "athChg": -49.00462
+      "mcap": 143877931.0,
+      "fdv": 176290266.0,
+      "athChg": -48.68702
     },
     {
       "rank": 189,
+      "id": "semicon-bull-3x-etf-bstocks-tokenized-stock",
+      "name": "Semicon Bull 3X ETF (bStocks Tokenized ETF)",
+      "symbol": "soxlb",
+      "image": "https://coin-images.coingecko.com/coins/images/102174369/large/soxlb-bstocks.png?1783453750",
+      "price": 43.35,
+      "chg24h": 1.52338,
+      "chg7d": 30.0831,
+      "mcap": 142265409.0,
+      "fdv": 142265409.0,
+      "athChg": -78.77923
+    },
+    {
+      "rank": 190,
       "id": "ethereum-name-service",
       "name": "Ethereum Name Service",
       "symbol": "ens",
       "image": "https://coin-images.coingecko.com/coins/images/19785/large/ENS.jpg?1727872989",
       "price": 3.36,
-      "chg24h": -1.02187,
+      "chg24h": -0.99172,
       "chg7d": -3.4936,
-      "mcap": 141954228.0,
-      "fdv": 336035544.0,
-      "athChg": -95.971
-    },
-    {
-      "rank": 190,
-      "id": "semicon-bull-3x-etf-bstocks-tokenized-stock",
-      "name": "Semicon Bull 3X ETF (bStocks Tokenized ETF)",
-      "symbol": "soxlb",
-      "image": "https://coin-images.coingecko.com/coins/images/102174369/large/soxlb-bstocks.png?1783453750",
-      "price": 43.17,
-      "chg24h": 0.8501,
-      "chg7d": 30.0831,
-      "mcap": 141767185.0,
-      "fdv": 141767185.0,
-      "athChg": -78.87062
+      "mcap": 141874569.0,
+      "fdv": 335846974.0,
+      "athChg": -95.96785
     },
     {
       "rank": 191,
@@ -2661,12 +2664,12 @@
       "name": "Akash Network",
       "symbol": "akt",
       "image": "https://coin-images.coingecko.com/coins/images/12785/large/akash-logo.png?1696512580",
-      "price": 0.466311,
-      "chg24h": -2.80383,
+      "price": 0.468032,
+      "chg24h": -2.83002,
       "chg7d": -3.5173,
-      "mcap": 140105657.0,
-      "fdv": 140105406.0,
-      "athChg": -94.22523
+      "mcap": 140565862.0,
+      "fdv": 140565611.0,
+      "athChg": -94.20392
     },
     {
       "rank": 192,
@@ -2674,12 +2677,12 @@
       "name": "dogwifhat",
       "symbol": "wif",
       "image": "https://coin-images.coingecko.com/coins/images/33566/large/dogwifhat.jpg?1702499428",
-      "price": 0.138465,
-      "chg24h": 1.72019,
+      "price": 0.138788,
+      "chg24h": 1.79641,
       "chg7d": 8.0216,
-      "mcap": 138316343.0,
-      "fdv": 138316343.0,
-      "athChg": -97.13053
+      "mcap": 138514706.0,
+      "fdv": 138514706.0,
+      "athChg": -97.12384
     },
     {
       "rank": 193,
@@ -2687,12 +2690,12 @@
       "name": "crvUSD",
       "symbol": "crvusd",
       "image": "https://coin-images.coingecko.com/coins/images/30118/large/crvusd.jpg?1746670973",
-      "price": 0.996806,
-      "chg24h": -0.17813,
+      "price": 0.99688,
+      "chg24h": -0.11705,
       "chg7d": 0.0753,
-      "mcap": 138113546.0,
-      "fdv": 138113546.0,
-      "athChg": -9.88718
+      "mcap": 138122070.0,
+      "fdv": 138122070.0,
+      "athChg": -9.88053
     },
     {
       "rank": 194,
@@ -2700,12 +2703,12 @@
       "name": "NVIDIA xStock",
       "symbol": "nvdax",
       "image": "https://coin-images.coingecko.com/coins/images/55633/large/Ticker_NVDA__Company_Name_NVIDIA_Corp__size_200x200_2x.png?1746862704",
-      "price": 151.63,
-      "chg24h": -2.72759,
+      "price": 151.68,
+      "chg24h": -2.64105,
       "chg7d": 0.4614,
-      "mcap": 137300406.0,
-      "fdv": 280695278.0,
-      "athChg": -37.74501
+      "mcap": 137355294.0,
+      "fdv": 280807489.0,
+      "athChg": -37.72518
     },
     {
       "rank": 195,
@@ -2713,12 +2716,12 @@
       "name": "Kamino",
       "symbol": "kmno",
       "image": "https://coin-images.coingecko.com/coins/images/35801/large/Kamino_200x200.png?1767944671",
-      "price": 0.02225119,
-      "chg24h": -3.51433,
+      "price": 0.02226515,
+      "chg24h": -3.51166,
       "chg7d": -4.7088,
-      "mcap": 136341905.0,
-      "fdv": 222510908.0,
-      "athChg": -91.02204
+      "mcap": 136423794.0,
+      "fdv": 222644551.0,
+      "athChg": -91.01641
     },
     {
       "rank": 196,
@@ -2739,12 +2742,12 @@
       "name": "CASH",
       "symbol": "cash",
       "image": "https://coin-images.coingecko.com/coins/images/69679/large/cash.jpg?1759283906",
-      "price": 0.999152,
-      "chg24h": 0.02252,
+      "price": 0.999174,
+      "chg24h": 0.03507,
       "chg7d": 0.0318,
-      "mcap": 133789193.0,
-      "fdv": 133789193.0,
-      "athChg": -5.59133
+      "mcap": 133792909.0,
+      "fdv": 133792909.0,
+      "athChg": -5.58929
     },
     {
       "rank": 198,
@@ -2753,10 +2756,10 @@
       "symbol": "apyusd",
       "image": "https://coin-images.coingecko.com/coins/images/102172527/large/apyUSD.png?1773763322",
       "price": 1.42,
-      "chg24h": -0.30652,
+      "chg24h": -0.30694,
       "chg7d": 0.845,
-      "mcap": 131775834.0,
-      "fdv": 131775834.0,
+      "mcap": 131779650.0,
+      "fdv": 131779650.0,
       "athChg": -99.97048
     },
     {
@@ -2765,12 +2768,12 @@
       "name": "Zama",
       "symbol": "zama",
       "image": "https://coin-images.coingecko.com/coins/images/70921/large/zama.png?1764591992",
-      "price": 0.051683,
-      "chg24h": -4.17911,
+      "price": 0.05173,
+      "chg24h": -4.17964,
       "chg7d": -9.4745,
-      "mcap": 130832011.0,
-      "fdv": 588907940.0,
-      "athChg": -51.86322
+      "mcap": 130945564.0,
+      "fdv": 589419074.0,
+      "athChg": -51.81955
     },
     {
       "rank": 200,
@@ -2778,12 +2781,12 @@
       "name": "DGrid AI",
       "symbol": "dgai",
       "image": "https://coin-images.coingecko.com/coins/images/102175792/large/dgrid.png?1787573447",
-      "price": 0.859351,
-      "chg24h": -3.26289,
+      "price": 0.860359,
+      "chg24h": -3.20898,
       "chg7d": -14.4438,
-      "mcap": 128902709.0,
-      "fdv": 859351392.0,
-      "athChg": -24.4633
+      "mcap": 128926597.0,
+      "fdv": 859510645.0,
+      "athChg": -24.3747
     },
     {
       "rank": 201,
@@ -2792,11 +2795,11 @@
       "symbol": "mx",
       "image": "https://coin-images.coingecko.com/coins/images/8545/large/mexc.jpg?1747142259",
       "price": 1.4,
-      "chg24h": -0.02095,
+      "chg24h": -0.05381,
       "chg7d": -0.7023,
-      "mcap": 128400314.0,
-      "fdv": 571868922.0,
-      "athChg": -76.11925
+      "mcap": 128378343.0,
+      "fdv": 571771065.0,
+      "athChg": -76.11791
     },
     {
       "rank": 202,
@@ -2804,12 +2807,12 @@
       "name": "Theta Network",
       "symbol": "theta",
       "image": "https://coin-images.coingecko.com/coins/images/2538/large/theta-token-logo.png?1696503349",
-      "price": 0.128183,
-      "chg24h": -3.36,
+      "price": 0.128261,
+      "chg24h": -3.50203,
       "chg7d": -1.7509,
-      "mcap": 128182919.0,
-      "fdv": 128182919.0,
-      "athChg": -99.18457
+      "mcap": 128341341.0,
+      "fdv": 128341341.0,
+      "athChg": -99.18407
     },
     {
       "rank": 203,
@@ -2817,12 +2820,12 @@
       "name": "JPYSC",
       "symbol": "jpysc",
       "image": "https://coin-images.coingecko.com/coins/images/102174247/large/jpysc_200.png?1782808870",
-      "price": 0.00621751,
+      "price": 0.006219,
       "chg24h": -0.03244,
       "chg7d": -1.1641,
-      "mcap": 125854291.0,
-      "fdv": 125854291.0,
-      "athChg": -5.39742
+      "mcap": 125884294.0,
+      "fdv": 125884294.0,
+      "athChg": -5.37487
     },
     {
       "rank": 204,
@@ -2830,12 +2833,12 @@
       "name": "coco",
       "symbol": "coco",
       "image": "https://coin-images.coingecko.com/coins/images/71124/large/%E6%9C%AA%E5%91%BD%E5%90%8D%E7%9A%84%E8%AE%BE%E8%AE%A1_%2821%29.png?1765893957",
-      "price": 0.125765,
-      "chg24h": -0.29047,
+      "price": 0.125826,
+      "chg24h": -0.30615,
       "chg7d": 0.5795,
-      "mcap": 125764990.0,
-      "fdv": 125764990.0,
-      "athChg": -64.56421
+      "mcap": 125801602.0,
+      "fdv": 125801602.0,
+      "athChg": -64.54688
     },
     {
       "rank": 205,
@@ -2843,12 +2846,12 @@
       "name": "USDai",
       "symbol": "usdai",
       "image": "https://coin-images.coingecko.com/coins/images/55857/large/USDai_Token_Full_Glyph.png?1755229050",
-      "price": 0.998794,
-      "chg24h": 0.01253,
+      "price": 0.998841,
+      "chg24h": -0.00255,
       "chg7d": -0.0002,
-      "mcap": 125552723.0,
-      "fdv": 125552723.0,
-      "athChg": -15.9191
+      "mcap": 125558095.0,
+      "fdv": 125558095.0,
+      "athChg": -15.91518
     },
     {
       "rank": 206,
@@ -2856,12 +2859,12 @@
       "name": "Jito",
       "symbol": "jto",
       "image": "https://coin-images.coingecko.com/coins/images/33228/large/jto.png?1701137022",
-      "price": 0.227064,
-      "chg24h": -1.42089,
+      "price": 0.227391,
+      "chg24h": -1.42108,
       "chg7d": -0.5835,
-      "mcap": 125073824.0,
-      "fdv": 227063587.0,
-      "athChg": -96.22413
+      "mcap": 125209631.0,
+      "fdv": 227310134.0,
+      "athChg": -96.21869
     },
     {
       "rank": 207,
@@ -2870,11 +2873,11 @@
       "symbol": "fluid",
       "image": "https://coin-images.coingecko.com/coins/images/14688/large/Frame_1686566116_%281%29_%281%29.png?1784708239",
       "price": 1.48,
-      "chg24h": -1.96984,
+      "chg24h": -2.24119,
       "chg7d": 0.941,
-      "mcap": 124131520.0,
-      "fdv": 148310602.0,
-      "athChg": -93.9219
+      "mcap": 124243426.0,
+      "fdv": 148444306.0,
+      "athChg": -93.91463
     },
     {
       "rank": 208,
@@ -2882,12 +2885,12 @@
       "name": "SwissBorg",
       "symbol": "borg",
       "image": "https://coin-images.coingecko.com/coins/images/2117/large/YJUrRy7r_400x400.png?1696503083",
-      "price": 0.12445,
-      "chg24h": -1.741,
+      "price": 0.124509,
+      "chg24h": -1.70902,
       "chg7d": -5.3089,
-      "mcap": 122091723.0,
-      "fdv": 122091723.0,
-      "athChg": -92.41104
+      "mcap": 122150484.0,
+      "fdv": 122150484.0,
+      "athChg": -92.40744
     },
     {
       "rank": 209,
@@ -2895,12 +2898,12 @@
       "name": "Aster USDF",
       "symbol": "usdf",
       "image": "https://coin-images.coingecko.com/coins/images/54133/large/USDF_LOGO.png?1738393978",
-      "price": 0.998553,
-      "chg24h": -0.02272,
+      "price": 0.99858,
+      "chg24h": -0.02566,
       "chg7d": 0.1514,
-      "mcap": 120418292.0,
-      "fdv": 120418292.0,
-      "athChg": -4.56195
+      "mcap": 120420405.0,
+      "fdv": 120420405.0,
+      "athChg": -4.5594
     },
     {
       "rank": 210,
@@ -2908,12 +2911,12 @@
       "name": "Trust Wallet",
       "symbol": "twt",
       "image": "https://coin-images.coingecko.com/coins/images/11085/large/Trust.png?1696511026",
-      "price": 0.287987,
-      "chg24h": -3.08833,
+      "price": 0.288351,
+      "chg24h": -3.15114,
       "chg7d": -6.3725,
-      "mcap": 119989567.0,
-      "fdv": 287986549.0,
-      "athChg": -89.41579
+      "mcap": 120129715.0,
+      "fdv": 288322917.0,
+      "athChg": -89.40239
     },
     {
       "rank": 211,
@@ -2921,12 +2924,12 @@
       "name": "Sonic",
       "symbol": "s",
       "image": "https://coin-images.coingecko.com/coins/images/38108/large/200x200_Sonic_Logo.png?1734679256",
-      "price": 0.027277,
-      "chg24h": -0.75358,
+      "price": 0.02736242,
+      "chg24h": -0.73374,
       "chg7d": -1.3641,
-      "mcap": 119425936.0,
-      "fdv": 128307845.0,
-      "athChg": -97.35039
+      "mcap": 119778107.0,
+      "fdv": 128686208.0,
+      "athChg": -97.34209
     },
     {
       "rank": 212,
@@ -2934,12 +2937,12 @@
       "name": "Circle Internet Group (bStocks Tokenized Stock)",
       "symbol": "crclb",
       "image": "https://coin-images.coingecko.com/coins/images/102173742/large/circle-internet-group-tokenized-bStocks-crclb.png?1781196448",
-      "price": 50.14,
-      "chg24h": 2.0255,
+      "price": 50.16,
+      "chg24h": 2.01755,
       "chg7d": 2.9546,
-      "mcap": 119047760.0,
-      "fdv": 119047760.0,
-      "athChg": -52.53773
+      "mcap": 119083004.0,
+      "fdv": 119083004.0,
+      "athChg": -52.51858
     },
     {
       "rank": 213,
@@ -2948,11 +2951,11 @@
       "symbol": "thbill",
       "image": "https://coin-images.coingecko.com/coins/images/67650/large/thBILL.png?1753401034",
       "price": 1.015,
-      "chg24h": -0.03826,
+      "chg24h": -0.04067,
       "chg7d": -0.0604,
-      "mcap": 117631277.0,
-      "fdv": 117631277.0,
-      "athChg": -8.64692
+      "mcap": 117634683.0,
+      "fdv": 117634683.0,
+      "athChg": -8.64485
     },
     {
       "rank": 214,
@@ -2960,12 +2963,12 @@
       "name": "Quack AI",
       "symbol": "q",
       "image": "https://coin-images.coingecko.com/coins/images/68793/large/quack_ai.png?1756615808",
-      "price": 0.02381696,
-      "chg24h": -0.87049,
+      "price": 0.02384597,
+      "chg24h": -0.71878,
       "chg7d": -6.8737,
-      "mcap": 117478503.0,
-      "fdv": 238169650.0,
-      "athChg": -89.56834
+      "mcap": 117550862.0,
+      "fdv": 238316347.0,
+      "athChg": -89.55564
     },
     {
       "rank": 215,
@@ -2974,11 +2977,11 @@
       "symbol": "auto",
       "image": "https://coin-images.coingecko.com/coins/images/102174221/large/AUTO_200x200_%281%29.png?1782569824",
       "price": 1.04,
-      "chg24h": 0.72625,
+      "chg24h": 0.72583,
       "chg7d": 0.2137,
-      "mcap": 115022183.0,
-      "fdv": 115022183.0,
-      "athChg": -1.59588
+      "mcap": 115025514.0,
+      "fdv": 115025514.0,
+      "athChg": -1.59364
     },
     {
       "rank": 216,
@@ -2986,12 +2989,12 @@
       "name": "Onyxcoin",
       "symbol": "xcn",
       "image": "https://coin-images.coingecko.com/coins/images/24210/large/onyxlogo.jpg?1696523397",
-      "price": 0.00290335,
-      "chg24h": -1.07205,
+      "price": 0.00290307,
+      "chg24h": -0.97012,
       "chg7d": -2.9918,
-      "mcap": 114921996.0,
-      "fdv": 155045988.0,
-      "athChg": -98.42329
+      "mcap": 114913497.0,
+      "fdv": 155034521.0,
+      "athChg": -98.42344
     },
     {
       "rank": 217,
@@ -3025,12 +3028,12 @@
       "name": "SpaceX (bStocks Tokenized Stock)",
       "symbol": "spcxb",
       "image": "https://coin-images.coingecko.com/coins/images/102173888/large/bstocks_spacex.png?1781280362",
-      "price": 139.97,
-      "chg24h": 3.22738,
+      "price": 140.06,
+      "chg24h": 3.28011,
       "chg7d": 8.6845,
-      "mcap": 113432538.0,
-      "fdv": 113432538.0,
-      "athChg": -39.0572
+      "mcap": 113496527.0,
+      "fdv": 113496527.0,
+      "athChg": -39.01804
     },
     {
       "rank": 220,
@@ -3038,12 +3041,12 @@
       "name": "EigenCloud (prev. EigenLayer)",
       "symbol": "eigen",
       "image": "https://coin-images.coingecko.com/coins/images/37441/large/eigencloud.jpg?1751003565",
-      "price": 0.105751,
-      "chg24h": 1.23518,
+      "price": 0.105769,
+      "chg24h": 1.15804,
       "chg7d": -1.9781,
-      "mcap": 112610207.0,
-      "fdv": 197584447.0,
-      "athChg": -98.12688
+      "mcap": 112555658.0,
+      "fdv": 197488736.0,
+      "athChg": -98.12656
     },
     {
       "rank": 221,
@@ -3064,12 +3067,12 @@
       "name": "Axie Infinity",
       "symbol": "axs",
       "image": "https://coin-images.coingecko.com/coins/images/13029/large/axie_infinity_logo.png?1696512817",
-      "price": 0.63134,
-      "chg24h": -2.04728,
+      "price": 0.63183,
+      "chg24h": -1.82933,
       "chg7d": -0.5953,
-      "mcap": 110861711.0,
-      "fdv": 170461681.0,
-      "athChg": -99.61713
+      "mcap": 110791112.0,
+      "fdv": 170353127.0,
+      "athChg": -99.61684
     },
     {
       "rank": 223,
@@ -3078,11 +3081,11 @@
       "symbol": "usd3",
       "image": "https://coin-images.coingecko.com/coins/images/102176550/large/20.png?1788098498",
       "price": 1.19,
-      "chg24h": 0.70958,
+      "chg24h": 0.70909,
       "chg7d": -0.0059,
-      "mcap": 110214375.0,
-      "fdv": 110214375.0,
-      "athChg": -7.35706
+      "mcap": 110217567.0,
+      "fdv": 110217567.0,
+      "athChg": -7.35495
     },
     {
       "rank": 224,
@@ -3090,12 +3093,12 @@
       "name": "OriginTrail",
       "symbol": "trac",
       "image": "https://coin-images.coingecko.com/coins/images/1877/large/TRAC.jpg?1696502873",
-      "price": 0.242306,
-      "chg24h": -4.67508,
+      "price": 0.242304,
+      "chg24h": -4.64308,
       "chg7d": -7.648,
-      "mcap": 108377118.0,
-      "fdv": 121152906.0,
-      "athChg": -93.08674
+      "mcap": 108374049.0,
+      "fdv": 121149475.0,
+      "athChg": -93.08679
     },
     {
       "rank": 225,
@@ -3103,12 +3106,12 @@
       "name": "Decentraland",
       "symbol": "mana",
       "image": "https://coin-images.coingecko.com/coins/images/878/large/decentraland-mana.png?1696502010",
-      "price": 0.055116,
-      "chg24h": -1.8723,
+      "price": 0.05508,
+      "chg24h": -2.14617,
       "chg7d": -3.0551,
-      "mcap": 107932711.0,
-      "fdv": 120880003.0,
-      "athChg": -99.05797
+      "mcap": 107806459.0,
+      "fdv": 120738606.0,
+      "athChg": -99.0586
     },
     {
       "rank": 226,
@@ -3117,11 +3120,11 @@
       "symbol": "neo",
       "image": "https://coin-images.coingecko.com/coins/images/480/large/NEO_512_512.png?1696501735",
       "price": 1.52,
-      "chg24h": -1.05483,
+      "chg24h": -1.17251,
       "chg7d": -3.047,
-      "mcap": 107550322.0,
-      "fdv": 152488759.0,
-      "athChg": -99.23134
+      "mcap": 107506127.0,
+      "fdv": 152426098.0,
+      "athChg": -99.23155
     },
     {
       "rank": 227,
@@ -3138,6 +3141,19 @@
     },
     {
       "rank": 228,
+      "id": "basic-attention-token",
+      "name": "Basic Attention",
+      "symbol": "bat",
+      "image": "https://coin-images.coingecko.com/coins/images/677/large/basic-attention-token.png?1696501867",
+      "price": 0.070616,
+      "chg24h": -2.96902,
+      "chg7d": -10.3129,
+      "mcap": 105975623.0,
+      "fdv": 106278541.0,
+      "athChg": -96.28443
+    },
+    {
+      "rank": 229,
       "id": "tradable-na-third-party-online-merchant-sstn",
       "name": "Tradable NA Third Party Online Merchant SSTN",
       "symbol": "pc0000015",
@@ -3150,30 +3166,17 @@
       "athChg": 0.0
     },
     {
-      "rank": 229,
+      "rank": 230,
       "id": "bedrock-token",
       "name": "Bedrock",
       "symbol": "br",
       "image": "https://coin-images.coingecko.com/coins/images/54908/large/BR_200px.png?1742453499",
-      "price": 0.35719,
-      "chg24h": 0.31253,
+      "price": 0.35707,
+      "chg24h": 0.17022,
       "chg7d": -10.8385,
-      "mcap": 105966293.0,
-      "fdv": 357189753.0,
-      "athChg": -73.53405
-    },
-    {
-      "rank": 230,
-      "id": "basic-attention-token",
-      "name": "Basic Attention",
-      "symbol": "bat",
-      "image": "https://coin-images.coingecko.com/coins/images/677/large/basic-attention-token.png?1696501867",
-      "price": 0.07061,
-      "chg24h": -2.65439,
-      "chg7d": -10.3129,
-      "mcap": 105613287.0,
-      "fdv": 105915170.0,
-      "athChg": -96.28477
+      "mcap": 105930462.0,
+      "fdv": 357068973.0,
+      "athChg": -73.54291
     },
     {
       "rank": 231,
@@ -3182,11 +3185,11 @@
       "symbol": "sn51",
       "image": "https://coin-images.coingecko.com/coins/images/66328/large/lium_Icon_FullColor_500x500.png?1766792920",
       "price": 20.24,
-      "chg24h": -0.22104,
+      "chg24h": -0.22342,
       "chg7d": -5.3204,
-      "mcap": 104512089.0,
-      "fdv": 104512089.0,
-      "athChg": -45.46814
+      "mcap": 104515108.0,
+      "fdv": 104515108.0,
+      "athChg": -45.46691
     },
     {
       "rank": 232,
@@ -3194,12 +3197,12 @@
       "name": "Rollbit Coin",
       "symbol": "rlb",
       "image": "https://coin-images.coingecko.com/coins/images/24552/large/unziL6wO_400x400.jpg?1696523729",
-      "price": 0.068515,
-      "chg24h": -0.58503,
+      "price": 0.068517,
+      "chg24h": -0.58735,
       "chg7d": 7.5817,
-      "mcap": 104503429.0,
-      "fdv": 104506799.0,
-      "athChg": -74.08235
+      "mcap": 104506866.0,
+      "fdv": 104510236.0,
+      "athChg": -74.0816
     },
     {
       "rank": 233,
@@ -3207,12 +3210,12 @@
       "name": "Vaulta",
       "symbol": "a",
       "image": "https://coin-images.coingecko.com/coins/images/55616/large/Vaulta_CEX_Icon_Circle_-_cmc.png?1746859132",
-      "price": 0.061578,
-      "chg24h": -2.99846,
+      "price": 0.061652,
+      "chg24h": -3.06735,
       "chg7d": -5.5123,
-      "mcap": 103668615.0,
-      "fdv": 129314052.0,
-      "athChg": -92.09254
+      "mcap": 103781281.0,
+      "fdv": 129454590.0,
+      "athChg": -92.0831
     },
     {
       "rank": 234,
@@ -3220,12 +3223,12 @@
       "name": "Circle xStock",
       "symbol": "crclx",
       "image": "https://coin-images.coingecko.com/coins/images/66918/large/CRCLx.png?1751052233",
-      "price": 50.18,
-      "chg24h": 2.12381,
+      "price": 50.19,
+      "chg24h": 2.04289,
       "chg7d": 3.028,
-      "mcap": 103185030.0,
-      "fdv": 234973553.0,
-      "athChg": -80.48556
+      "mcap": 103217968.0,
+      "fdv": 235048560.0,
+      "athChg": -80.47967
     },
     {
       "rank": 235,
@@ -3233,12 +3236,12 @@
       "name": "Convex Finance",
       "symbol": "cvx",
       "image": "https://coin-images.coingecko.com/coins/images/15585/large/convex.png?1696515221",
-      "price": 1.1,
-      "chg24h": -1.13363,
+      "price": 1.11,
+      "chg24h": -1.0963,
       "chg7d": -0.1441,
-      "mcap": 102911503.0,
-      "fdv": 110426562.0,
-      "athChg": -98.16218
+      "mcap": 103148339.0,
+      "fdv": 110680693.0,
+      "athChg": -98.15616
     },
     {
       "rank": 236,
@@ -3247,11 +3250,11 @@
       "symbol": "strcx",
       "image": "https://coin-images.coingecko.com/coins/images/71033/large/Ticker_STRCx__Company_Name_Strategy_PP_Variable__size_200x200.png?1765380234",
       "price": 98.62,
-      "chg24h": -0.11717,
+      "chg24h": -0.11922,
       "chg7d": 0.4657,
-      "mcap": 102506169.0,
-      "fdv": 294151795.0,
-      "athChg": -29.54244
+      "mcap": 102507758.0,
+      "fdv": 294156354.0,
+      "athChg": -29.54158
     },
     {
       "rank": 237,
@@ -3260,11 +3263,11 @@
       "symbol": "xec",
       "image": "https://coin-images.coingecko.com/coins/images/16646/large/Logo_final-22.png?1696516207",
       "price": 5.05e-06,
-      "chg24h": -1.33504,
+      "chg24h": -1.51936,
       "chg7d": -1.2866,
-      "mcap": 101625883.0,
-      "fdv": 101625867.0,
-      "athChg": -98.67079
+      "mcap": 101619451.0,
+      "fdv": 101619435.0,
+      "athChg": -98.67057
     },
     {
       "rank": 238,
@@ -3281,42 +3284,42 @@
     },
     {
       "rank": 239,
-      "id": "sosovalue",
-      "name": "SoSoValue",
-      "symbol": "soso",
-      "image": "https://coin-images.coingecko.com/coins/images/53919/large/soso.jpg?1737717378",
-      "price": 0.27227,
-      "chg24h": -6.70511,
-      "chg7d": -13.6449,
-      "mcap": 99968956.0,
-      "fdv": 272270180.0,
-      "athChg": -80.83322
-    },
-    {
-      "rank": 240,
       "id": "unity-usd",
       "name": "Unity USD",
       "symbol": "uusd",
       "image": "https://coin-images.coingecko.com/coins/images/102172413/large/UUSD.png?1773390929",
-      "price": 0.998621,
-      "chg24h": -0.0444,
+      "price": 0.999021,
+      "chg24h": 0.0089,
       "chg7d": -0.0289,
-      "mcap": 99862117.0,
-      "fdv": 99862117.0,
-      "athChg": -20.48434
+      "mcap": 99892784.0,
+      "fdv": 99892784.0,
+      "athChg": -20.45249
     },
     {
-      "rank": 241,
+      "rank": 240,
       "id": "meteora",
       "name": "Meteora",
       "symbol": "met",
       "image": "https://coin-images.coingecko.com/coins/images/69110/large/meteora.png?1757517561",
-      "price": 0.174564,
-      "chg24h": -0.50569,
+      "price": 0.174863,
+      "chg24h": -0.41204,
       "chg7d": -17.1177,
-      "mcap": 99829290.0,
-      "fdv": 174166189.0,
-      "athChg": -74.5872
+      "mcap": 99871606.0,
+      "fdv": 174240016.0,
+      "athChg": -74.54367
+    },
+    {
+      "rank": 241,
+      "id": "sosovalue",
+      "name": "SoSoValue",
+      "symbol": "soso",
+      "image": "https://coin-images.coingecko.com/coins/images/53919/large/soso.jpg?1737717378",
+      "price": 0.270828,
+      "chg24h": -6.88135,
+      "chg7d": -13.6449,
+      "mcap": 99679839.0,
+      "fdv": 271482757.0,
+      "athChg": -80.93475
     },
     {
       "rank": 242,
@@ -3324,12 +3327,12 @@
       "name": "Useless Coin",
       "symbol": "useless",
       "image": "https://coin-images.coingecko.com/coins/images/55684/large/coingeckoupdate.png?1755203747",
-      "price": 0.098822,
-      "chg24h": 8.13714,
+      "price": 0.099338,
+      "chg24h": 7.95287,
       "chg7d": 37.5511,
-      "mcap": 98816507.0,
-      "fdv": 98816507.0,
-      "athChg": -77.26083
+      "mcap": 99174100.0,
+      "fdv": 99174100.0,
+      "athChg": -77.14213
     },
     {
       "rank": 243,
@@ -3337,12 +3340,12 @@
       "name": "The Sandbox",
       "symbol": "sand",
       "image": "https://coin-images.coingecko.com/coins/images/12129/large/sandbox_logo.jpg?1696511971",
-      "price": 0.03354194,
-      "chg24h": -1.35713,
+      "price": 0.03361626,
+      "chg24h": -1.21779,
       "chg7d": 2.3608,
-      "mcap": 98534130.0,
-      "fdv": 100625815.0,
-      "athChg": -99.60054
+      "mcap": 98676977.0,
+      "fdv": 100771694.0,
+      "athChg": -99.59965
     },
     {
       "rank": 244,
@@ -3350,12 +3353,12 @@
       "name": "Nesa",
       "symbol": "nes",
       "image": "https://coin-images.coingecko.com/coins/images/102174093/large/nesa.png?1782284722",
-      "price": 0.321635,
-      "chg24h": -0.22434,
+      "price": 0.321778,
+      "chg24h": -0.30118,
       "chg7d": 32.4325,
-      "mcap": 97157790.0,
-      "fdv": 335488692.0,
-      "athChg": -14.46482
+      "mcap": 97178805.0,
+      "fdv": 335561258.0,
+      "athChg": -14.42676
     },
     {
       "rank": 245,
@@ -3363,12 +3366,12 @@
       "name": "BUILDon",
       "symbol": "b",
       "image": "https://coin-images.coingecko.com/coins/images/55974/large/T7asvmCb_400x400.jpg?1747902862",
-      "price": 0.097083,
-      "chg24h": -1.46542,
+      "price": 0.097101,
+      "chg24h": -1.56223,
       "chg7d": 6.6618,
-      "mcap": 97082944.0,
-      "fdv": 97082944.0,
-      "athChg": -87.26927
+      "mcap": 97085006.0,
+      "fdv": 97085006.0,
+      "athChg": -87.26691
     },
     {
       "rank": 246,
@@ -3376,51 +3379,51 @@
       "name": "MicroStrategy xStock",
       "symbol": "mstrx",
       "image": "https://coin-images.coingecko.com/coins/images/55631/large/Ticker_MSTR__Company_Name_MicroStrategy__size_200x200_2x.png?1746862528",
-      "price": 83.85,
-      "chg24h": -0.16159,
+      "price": 83.86,
+      "chg24h": -0.46469,
       "chg7d": 2.6062,
-      "mcap": 95917220.0,
-      "fdv": 188574422.0,
-      "athChg": -81.86406
+      "mcap": 95913166.0,
+      "fdv": 188566453.0,
+      "athChg": -81.86237
     },
     {
       "rank": 247,
-      "id": "anvil",
-      "name": "Anvil",
-      "symbol": "anvl",
-      "image": "https://coin-images.coingecko.com/coins/images/50825/large/anvil.png?1744709012",
-      "price": 0.00106458,
-      "chg24h": -0.26404,
-      "chg7d": -13.8854,
-      "mcap": 93769840.0,
-      "fdv": 106458412.0,
-      "athChg": -88.54079
-    },
-    {
-      "rank": 248,
-      "id": "stp-network",
-      "name": "AWE Network",
-      "symbol": "awe",
-      "image": "https://coin-images.coingecko.com/coins/images/8713/large/awe-network.jpg?1747816016",
-      "price": 0.04825346,
-      "chg24h": -3.37087,
-      "chg7d": -8.8815,
-      "mcap": 93728509.0,
-      "fdv": 93728509.0,
-      "athChg": -82.13398
-    },
-    {
-      "rank": 249,
       "id": "evaa-protocol",
       "name": "EVAA Protocol",
       "symbol": "evaa",
       "image": "https://coin-images.coingecko.com/coins/images/69601/large/evaa.png?1759214696",
-      "price": 14.09,
-      "chg24h": 6.00611,
+      "price": 14.22,
+      "chg24h": 7.10015,
       "chg7d": 422.1309,
-      "mcap": 93279630.0,
-      "fdv": 704744819.0,
-      "athChg": -30.41795
+      "mcap": 94226162.0,
+      "fdv": 711896049.0,
+      "athChg": -29.80284
+    },
+    {
+      "rank": 248,
+      "id": "anvil",
+      "name": "Anvil",
+      "symbol": "anvl",
+      "image": "https://coin-images.coingecko.com/coins/images/50825/large/anvil.png?1744709012",
+      "price": 0.00106492,
+      "chg24h": -0.24439,
+      "chg7d": -13.8854,
+      "mcap": 93807989.0,
+      "fdv": 106501723.0,
+      "athChg": -88.53721
+    },
+    {
+      "rank": 249,
+      "id": "stp-network",
+      "name": "AWE Network",
+      "symbol": "awe",
+      "image": "https://coin-images.coingecko.com/coins/images/8713/large/awe-network.jpg?1747816016",
+      "price": 0.04823657,
+      "chg24h": -3.55567,
+      "chg7d": -8.8815,
+      "mcap": 93680216.0,
+      "fdv": 93680216.0,
+      "athChg": -82.14024
     },
     {
       "rank": 250,
@@ -3428,662 +3431,12 @@
       "name": "Chiliz",
       "symbol": "chz",
       "image": "https://coin-images.coingecko.com/coins/images/8834/large/CHZ_Token_updated.png?1696508986",
-      "price": 0.00864793,
-      "chg24h": -1.46922,
+      "price": 0.00867603,
+      "chg24h": -1.51129,
       "chg7d": -3.735,
-      "mcap": 92020709.0,
-      "fdv": 92020133.0,
-      "athChg": -99.01575
-    },
-    {
-      "rank": 251,
-      "id": "golem",
-      "name": "Golem",
-      "symbol": "glm",
-      "image": "https://coin-images.coingecko.com/coins/images/542/large/Golem_Submark_Positive_RGB.png?1696501761",
-      "price": 0.090821,
-      "chg24h": -2.04734,
-      "chg7d": -0.4558,
-      "mcap": 90821479.0,
-      "fdv": 90821479.0,
-      "athChg": -93.14196
-    },
-    {
-      "rank": 252,
-      "id": "gmx",
-      "name": "GMX",
-      "symbol": "gmx",
-      "image": "https://coin-images.coingecko.com/coins/images/18323/large/arbit.png?1696517814",
-      "price": 8.44,
-      "chg24h": 1.59902,
-      "chg7d": 5.3314,
-      "mcap": 90694924.0,
-      "fdv": 90694924.0,
-      "athChg": -90.73657
-    },
-    {
-      "rank": 253,
-      "id": "pharos-network",
-      "name": "Pharos",
-      "symbol": "pros",
-      "image": "https://coin-images.coingecko.com/coins/images/102172947/large/pharos_400x400.jpg?1776780623",
-      "price": 0.663416,
-      "chg24h": 3.31421,
-      "chg7d": -5.659,
-      "mcap": 89959168.0,
-      "fdv": 663415695.0,
-      "athChg": -41.48893
-    },
-    {
-      "rank": 254,
-      "id": "frax-usd",
-      "name": "Frax USD",
-      "symbol": "frxusd",
-      "image": "https://coin-images.coingecko.com/coins/images/53963/large/frxUSD.png?1737792154",
-      "price": 0.999821,
-      "chg24h": -0.00823,
-      "chg7d": -0.0158,
-      "mcap": 89795825.0,
-      "fdv": 89795825.0,
-      "athChg": -8.08266
-    },
-    {
-      "rank": 255,
-      "id": "aioz-network",
-      "name": "AIOZ Network",
-      "symbol": "aioz",
-      "image": "https://coin-images.coingecko.com/coins/images/14631/large/aioz-logo-200.png?1696514309",
-      "price": 0.069324,
-      "chg24h": -1.23046,
-      "chg7d": -6.1266,
-      "mcap": 89728589.0,
-      "fdv": 89728360.0,
-      "athChg": -97.38489
-    },
-    {
-      "rank": 256,
-      "id": "ultima",
-      "name": "Ultima",
-      "symbol": "ultima",
-      "image": "https://coin-images.coingecko.com/coins/images/31844/large/ULTIMA-200x200.png?1763090865",
-      "price": 1052.13,
-      "chg24h": -3.27143,
-      "chg7d": -3.3725,
-      "mcap": 89123447.0,
-      "fdv": 105212550.0,
-      "athChg": -95.39564
-    },
-    {
-      "rank": 257,
-      "id": "edgex",
-      "name": "edgeX",
-      "symbol": "edge",
-      "image": "https://coin-images.coingecko.com/coins/images/102172616/large/edgex.png?1774332310",
-      "price": 0.254536,
-      "chg24h": -0.19323,
-      "chg7d": -4.5455,
-      "mcap": 89087688.0,
-      "fdv": 254536252.0,
-      "athChg": -83.49377
-    },
-    {
-      "rank": 258,
-      "id": "debridge",
-      "name": "deBridge",
-      "symbol": "dbr",
-      "image": "https://coin-images.coingecko.com/coins/images/38019/large/DBR_icon_Color.png?1724708885",
-      "price": 0.01351064,
-      "chg24h": -3.00681,
-      "chg7d": 0.3204,
-      "mcap": 88256063.0,
-      "fdv": 135106440.0,
-      "athChg": -75.52878
-    },
-    {
-      "rank": 259,
-      "id": "allunity-chf",
-      "name": "AllUnity CHF",
-      "symbol": "chfau",
-      "image": "https://coin-images.coingecko.com/coins/images/102172300/large/CHFAU_red.png?1782278502",
-      "price": 1.18,
-      "chg24h": -0.32456,
-      "chg7d": -1.4298,
-      "mcap": 88068069.0,
-      "fdv": 88068069.0,
-      "athChg": -5.86516
-    },
-    {
-      "rank": 260,
-      "id": "usd-infra",
-      "name": "USD.infra",
-      "symbol": "usd.infra",
-      "image": "https://coin-images.coingecko.com/coins/images/102178896/large/USD.infra_Circle_Dark_BG.png?1790620647",
-      "price": 0.998384,
-      "chg24h": 0.36169,
-      "chg7d": -0.0442,
-      "mcap": 87959441.0,
-      "fdv": 87959441.0,
-      "athChg": -4.47251
-    },
-    {
-      "rank": 261,
-      "id": "syrup",
-      "name": "Maple Finance",
-      "symbol": "syrup",
-      "image": "https://coin-images.coingecko.com/coins/images/51232/large/_SYRUP.png?1790835983",
-      "price": 0.07474,
-      "chg24h": -0.70251,
-      "chg7d": 11.3749,
-      "mcap": 87241417.0,
-      "fdv": 94760446.0,
-      "athChg": -88.55845
-    },
-    {
-      "rank": 262,
-      "id": "doublezero",
-      "name": "DoubleZero",
-      "symbol": "2z",
-      "image": "https://coin-images.coingecko.com/coins/images/68339/large/Coingecko_-_PFP.png?1755694420",
-      "price": 0.01600681,
-      "chg24h": -2.11981,
-      "chg7d": -5.5136,
-      "mcap": 86364929.0,
-      "fdv": 159999494.0,
-      "athChg": -98.20889
-    },
-    {
-      "rank": 263,
-      "id": "kinetiq",
-      "name": "Kinetiq",
-      "symbol": "kntq",
-      "image": "https://coin-images.coingecko.com/coins/images/70252/large/kntq.png?1761279547",
-      "price": 0.229325,
-      "chg24h": -12.26944,
-      "chg7d": 50.04,
-      "mcap": 86239226.0,
-      "fdv": 229325314.0,
-      "athChg": -61.53786
-    },
-    {
-      "rank": 264,
-      "id": "yzy",
-      "name": "YZY",
-      "symbol": "yzy",
-      "image": "https://coin-images.coingecko.com/coins/images/68439/large/yzy.png?1755756963",
-      "price": 0.287959,
-      "chg24h": -0.02349,
-      "chg7d": -0.0315,
-      "mcap": 86089188.0,
-      "fdv": 287958618.0,
-      "athChg": -90.23209
-    },
-    {
-      "rank": 265,
-      "id": "quantum-resistant-ledger",
-      "name": "Quantum Resistant Ledger",
-      "symbol": "qrl",
-      "image": "https://coin-images.coingecko.com/coins/images/700/large/qrl-logo.png?1763796842",
-      "price": 1.092,
-      "chg24h": 8.79573,
-      "chg7d": 24.8488,
-      "mcap": 85637304.0,
-      "fdv": 85637304.0,
-      "athChg": -71.74373
-    },
-    {
-      "rank": 266,
-      "id": "o1-exchange",
-      "name": "o1.exchange",
-      "symbol": "o",
-      "image": "https://coin-images.coingecko.com/coins/images/102173974/large/o1.png?1781654491",
-      "price": 0.534109,
-      "chg24h": -6.69804,
-      "chg7d": -18.1791,
-      "mcap": 85457411.0,
-      "fdv": 534108818.0,
-      "athChg": -56.54733
-    },
-    {
-      "rank": 267,
-      "id": "railgun",
-      "name": "Railgun",
-      "symbol": "rail",
-      "image": "https://coin-images.coingecko.com/coins/images/16840/large/railgun.jpeg?1696516407",
-      "price": 1.42,
-      "chg24h": -2.41529,
-      "chg7d": -7.0882,
-      "mcap": 85334733.0,
-      "fdv": 85334733.0,
-      "athChg": -74.8717
-    },
-    {
-      "rank": 268,
-      "id": "avant-usd",
-      "name": "Avant USD",
-      "symbol": "avusd",
-      "image": "https://coin-images.coingecko.com/coins/images/53527/large/token-avusd.png?1736579003",
-      "price": 0.997502,
-      "chg24h": 0.13365,
-      "chg7d": -0.1028,
-      "mcap": 85305887.0,
-      "fdv": 85305887.0,
-      "athChg": -8.50448
-    },
-    {
-      "rank": 269,
-      "id": "bc-token",
-      "name": "BCGame Coin",
-      "symbol": "bc",
-      "image": "https://coin-images.coingecko.com/coins/images/53197/large/Graphic_Only-200black.png?1746867614",
-      "price": 0.02637145,
-      "chg24h": -0.17253,
-      "chg7d": -20.0554,
-      "mcap": 84675053.0,
-      "fdv": 248178144.0,
-      "athChg": -73.60346
-    },
-    {
-      "rank": 270,
-      "id": "fartcoin",
-      "name": "Fartcoin",
-      "symbol": "fartcoin",
-      "image": "https://coin-images.coingecko.com/coins/images/50891/large/fart.jpg?1729503972",
-      "price": 0.084458,
-      "chg24h": 0.50144,
-      "chg7d": 4.1262,
-      "mcap": 84450661.0,
-      "fdv": 84450661.0,
-      "athChg": -96.59289
-    },
-    {
-      "rank": 271,
-      "id": "spacex-xstocks",
-      "name": "SpaceX xStock",
-      "symbol": "spcxx",
-      "image": "https://coin-images.coingecko.com/coins/images/102173688/large/SPCXx.png?1780961372",
-      "price": 140.0,
-      "chg24h": 3.28302,
-      "chg7d": 8.6663,
-      "mcap": 83460242.0,
-      "fdv": 239469573.0,
-      "athChg": -37.86173
-    },
-    {
-      "rank": 272,
-      "id": "nasdaq-xstock",
-      "name": "Nasdaq xStock",
-      "symbol": "qqqx",
-      "image": "https://coin-images.coingecko.com/coins/images/66696/large/QQQx.png?1750266952",
-      "price": 668.23,
-      "chg24h": 0.38986,
-      "chg7d": 4.9337,
-      "mcap": 82950516.0,
-      "fdv": 220408809.0,
-      "athChg": -66.83331
-    },
-    {
-      "rank": 273,
-      "id": "ozapay",
-      "name": "Ozapay",
-      "symbol": "oza",
-      "image": "https://coin-images.coingecko.com/coins/images/69784/large/Jeton_Ozapay_circulaire_isol%C3%A9.png?1793890749",
-      "price": 0.091087,
-      "chg24h": 2.14911,
-      "chg7d": 9.5083,
-      "mcap": 82851901.0,
-      "fdv": 91087256.0,
-      "athChg": -3.24492
-    },
-    {
-      "rank": 274,
-      "id": "non-playable-coin",
-      "name": "Non-Playable Coin",
-      "symbol": "npc",
-      "image": "https://coin-images.coingecko.com/coins/images/31193/large/NPC_200x200.png?1696530021",
-      "price": 0.01023626,
-      "chg24h": 1.30492,
-      "chg7d": -7.2147,
-      "mcap": 82403188.0,
-      "fdv": 82403188.0,
-      "athChg": -84.53017
-    },
-    {
-      "rank": 275,
-      "id": "alphabet-bstocks-tokenized-stock",
-      "name": "Alphabet (bStocks Tokenized Stock)",
-      "symbol": "googlb",
-      "image": "https://coin-images.coingecko.com/coins/images/102174363/large/googlb-bstocks.png?1783451303",
-      "price": 292.09,
-      "chg24h": -1.05745,
-      "chg7d": 6.1109,
-      "mcap": 82399498.0,
-      "fdv": 82399498.0,
-      "athChg": -23.8528
-    },
-    {
-      "rank": 276,
-      "id": "genius-3",
-      "name": "Genius",
-      "symbol": "genius",
-      "image": "https://coin-images.coingecko.com/coins/images/71660/large/genius.png?1768804210",
-      "price": 0.245445,
-      "chg24h": -1.41121,
-      "chg7d": -10.9991,
-      "mcap": 82316677.0,
-      "fdv": 219686537.0,
-      "athChg": -74.25284
-    },
-    {
-      "rank": 277,
-      "id": "havven",
-      "name": "Synthetix",
-      "symbol": "snx",
-      "image": "https://coin-images.coingecko.com/coins/images/3406/large/SNX.png?1696504103",
-      "price": 0.14167,
-      "chg24h": -1.04435,
-      "chg7d": -2.0547,
-      "mcap": 82307465.0,
-      "fdv": 82367481.0,
-      "athChg": -99.50348
-    },
-    {
-      "rank": 278,
-      "id": "immutable-x",
-      "name": "Immutable",
-      "symbol": "imx",
-      "image": "https://coin-images.coingecko.com/coins/images/17233/large/immutableX-symbol-BLK-RGB.png?1696516787",
-      "price": 0.090848,
-      "chg24h": -0.84511,
-      "chg7d": -2.3642,
-      "mcap": 82169747.0,
-      "fdv": 181696597.0,
-      "athChg": -99.04571
-    },
-    {
-      "rank": 279,
-      "id": "pons",
-      "name": "Pons",
-      "symbol": "pons",
-      "image": "https://coin-images.coingecko.com/coins/images/102174571/large/jhitvkisdq8fhxvimdkpcw7y3dx5.?1784093932",
-      "price": 0.123128,
-      "chg24h": 7.37228,
-      "chg7d": 42.5237,
-      "mcap": 82168821.0,
-      "fdv": 82168821.0,
-      "athChg": -87.31989
-    },
-    {
-      "rank": 280,
-      "id": "safepal",
-      "name": "SafePal",
-      "symbol": "sfp",
-      "image": "https://coin-images.coingecko.com/coins/images/13905/large/sfp.png?1696513647",
-      "price": 0.164318,
-      "chg24h": -1.57094,
-      "chg7d": -2.2388,
-      "mcap": 82158859.0,
-      "fdv": 82158859.0,
-      "athChg": -96.07599
-    },
-    {
-      "rank": 281,
-      "id": "bitget-wrapped-btc",
-      "name": "Bitget Wrapped BTC",
-      "symbol": "bgbtc",
-      "image": "https://coin-images.coingecko.com/coins/images/102172988/large/20260423-114744.png?1777014158",
-      "price": 59270.0,
-      "chg24h": -1.08411,
-      "chg7d": -1.6664,
-      "mcap": 82030227.0,
-      "fdv": 82030227.0,
-      "athChg": -31.98081
-    },
-    {
-      "rank": 282,
-      "id": "sp500-xstock",
-      "name": "SP500 xStock",
-      "symbol": "spyx",
-      "image": "https://coin-images.coingecko.com/coins/images/66695/large/Ticker_SPX__Company_Name_SP500__size_200x200_2x.png?1750266819",
-      "price": 738.93,
-      "chg24h": 0.16357,
-      "chg7d": 2.5793,
-      "mcap": 81556290.0,
-      "fdv": 219924681.0,
-      "athChg": -6.0013
-    },
-    {
-      "rank": 283,
-      "id": "mimblewimblecoin",
-      "name": "MimbleWimbleCoin",
-      "symbol": "mwc",
-      "image": "https://coin-images.coingecko.com/coins/images/9989/large/E5zZUXza_400x400.jpg?1696510026",
-      "price": 7.38,
-      "chg24h": 11.93051,
-      "chg7d": 9.088,
-      "mcap": 81368890.0,
-      "fdv": 81368890.0,
-      "athChg": -80.97817
-    },
-    {
-      "rank": 284,
-      "id": "jpycoin",
-      "name": "JPY Coin",
-      "symbol": "jpyc",
-      "image": "https://coin-images.coingecko.com/coins/images/70314/large/JPYC_400x400.jpg?1761556080",
-      "price": 0.0061933,
-      "chg24h": -0.40317,
-      "chg7d": -1.0034,
-      "mcap": 80361042.0,
-      "fdv": 80361042.0,
-      "athChg": -71.12137
-    },
-    {
-      "rank": 285,
-      "id": "tradable-north-america-pos-lender-sstn",
-      "name": "Tradable North America PoS Lender SSTN",
-      "symbol": "pc0000019",
-      "image": "https://coin-images.coingecko.com/coins/images/66800/large/tradable.jpg?1750576495",
-      "price": 1.0,
-      "chg24h": null,
-      "chg7d": 0.0,
-      "mcap": 80000000.0,
-      "fdv": 80000000.0,
-      "athChg": 0.0
-    },
-    {
-      "rank": 286,
-      "id": "aerodrome-finance",
-      "name": "Aerodrome Finance",
-      "symbol": "aero",
-      "image": "https://coin-images.coingecko.com/coins/images/31745/large/token.png?1696530564",
-      "price": 0.38388,
-      "chg24h": -1.92009,
-      "chg7d": -4.7871,
-      "mcap": 79778676.0,
-      "fdv": 771311824.0,
-      "athChg": -83.43159
-    },
-    {
-      "rank": 287,
-      "id": "prometeus",
-      "name": "Prom",
-      "symbol": "prom",
-      "image": "https://coin-images.coingecko.com/coins/images/8825/large/Ticker.png?1696508978",
-      "price": 4.29,
-      "chg24h": -2.11901,
-      "chg7d": -18.5239,
-      "mcap": 78238064.0,
-      "fdv": 82525081.0,
-      "athChg": -95.95323
-    },
-    {
-      "rank": 288,
-      "id": "micron-technology-bstock",
-      "name": "Micron Technology (bStocks Tokenized Stock)",
-      "symbol": "mub",
-      "image": "https://coin-images.coingecko.com/coins/images/102173741/large/micron-technology-tokenized-bStocks-mub.png?1781196189",
-      "price": 727.28,
-      "chg24h": 1.28799,
-      "chg7d": 18.294,
-      "mcap": 78005910.0,
-      "fdv": 78005910.0,
-      "athChg": -42.02335
-    },
-    {
-      "rank": 289,
-      "id": "axis-usd",
-      "name": "Axis USD",
-      "symbol": "usdx",
-      "image": "https://coin-images.coingecko.com/coins/images/102172783/large/usdx-logo-transparent-200.png?1787893161",
-      "price": 0.997988,
-      "chg24h": -0.06056,
-      "chg7d": 0.033,
-      "mcap": 77752449.0,
-      "fdv": 77752449.0,
-      "athChg": -0.3587
-    },
-    {
-      "rank": 290,
-      "id": "orca",
-      "name": "Orca",
-      "symbol": "orca",
-      "image": "https://coin-images.coingecko.com/coins/images/17547/large/Orca_Logo.png?1696517083",
-      "price": 1.26,
-      "chg24h": 3.03925,
-      "chg7d": 7.4158,
-      "mcap": 76822184.0,
-      "fdv": 94765553.0,
-      "athChg": -93.78547
-    },
-    {
-      "rank": 291,
-      "id": "na-post-settlement-legal-financing-receivables",
-      "name": "Tradable NA Post-Settlement Legal Financing Receivables",
-      "symbol": "pc0000101",
-      "image": "https://coin-images.coingecko.com/coins/images/66791/large/tradable.jpg?1750576168",
-      "price": 1.0,
-      "chg24h": 0.0,
-      "chg7d": 0.0,
-      "mcap": 76722081.0,
-      "fdv": 0.019689,
-      "athChg": 0.0
-    },
-    {
-      "rank": 292,
-      "id": "usda-3",
-      "name": "USDA",
-      "symbol": "usda",
-      "image": "https://coin-images.coingecko.com/coins/images/68094/large/IMG_0632.jpeg?1754724345",
-      "price": 0.8804,
-      "chg24h": 0.31467,
-      "chg7d": 0.0391,
-      "mcap": 76565986.0,
-      "fdv": 76565986.0,
-      "athChg": -26.18771
-    },
-    {
-      "rank": 293,
-      "id": "apollo-diversified-credit-securitize-fund",
-      "name": "Apollo Diversified Credit Securitize Fund",
-      "symbol": "acred",
-      "image": "https://coin-images.coingecko.com/coins/images/54809/large/ACRED.png?1741801356",
-      "price": 1110.14,
-      "chg24h": 0.00625,
-      "chg7d": 0.1962,
-      "mcap": 76511621.0,
-      "fdv": 76511621.0,
-      "athChg": -1.21438
-    },
-    {
-      "rank": 294,
-      "id": "1inch",
-      "name": "1INCH",
-      "symbol": "1inch",
-      "image": "https://coin-images.coingecko.com/coins/images/13469/large/0x111111111117dc0aa78b770fa6a738034120c302_0x2b2c127f11a6604d4319c936334506b86c339a3773b6f2731db0ed4a4fb7fb72.jpg?1787890016",
-      "price": 0.054301,
-      "chg24h": -1.7392,
-      "chg7d": -7.1489,
-      "mcap": 76324114.0,
-      "fdv": 81451545.0,
-      "athChg": -99.37236
-    },
-    {
-      "rank": 295,
-      "id": "cross-2",
-      "name": "ONEchain",
-      "symbol": "one",
-      "image": "https://coin-images.coingecko.com/coins/images/67058/large/Group.png?1793430288",
-      "price": 0.132271,
-      "chg24h": 1.37795,
-      "chg7d": 6.482,
-      "mcap": 76169440.0,
-      "fdv": 130316490.0,
-      "athChg": -69.81412
-    },
-    {
-      "rank": 296,
-      "id": "cygnus-finance-global-usd",
-      "name": "Cygnus Finance Global USD",
-      "symbol": "cgusd",
-      "image": "https://coin-images.coingecko.com/coins/images/35628/large/cgUSD.png?1709291316",
-      "price": 0.991217,
-      "chg24h": 0.03959,
-      "chg7d": -0.0445,
-      "mcap": 75589225.0,
-      "fdv": 75589225.0,
-      "athChg": -8.94805
-    },
-    {
-      "rank": 297,
-      "id": "reserve-rights-token",
-      "name": "Reserve Rights",
-      "symbol": "rsr",
-      "image": "https://coin-images.coingecko.com/coins/images/8365/large/RSR_Blue_Circle_1000.png?1721777856",
-      "price": 0.00120113,
-      "chg24h": -1.75331,
-      "chg7d": -4.5003,
-      "mcap": 75134444.0,
-      "fdv": 120112920.0,
-      "athChg": -98.9771
-    },
-    {
-      "rank": 298,
-      "id": "felix-feusd",
-      "name": "Felix feUSD",
-      "symbol": "feusd",
-      "image": "https://coin-images.coingecko.com/coins/images/55068/large/feusd.jpg?1743581333",
-      "price": 0.998559,
-      "chg24h": -0.15747,
-      "chg7d": -0.1105,
-      "mcap": 74896733.0,
-      "fdv": 8883789339.0,
-      "athChg": -6.41872
-    },
-    {
-      "rank": 299,
-      "id": "goldfish-gold",
-      "name": "Goldfish Gold",
-      "symbol": "ggbr",
-      "image": "https://coin-images.coingecko.com/coins/images/102172212/large/goldfish_logo_200x200.png?1772212434",
-      "price": 3.65,
-      "chg24h": 1.77047,
-      "chg7d": 2.2738,
-      "mcap": 74835611.0,
-      "fdv": 91251709.0,
-      "athChg": -32.29438
-    },
-    {
-      "rank": 300,
-      "id": "helio-protocol-hay",
-      "name": "Lista USD",
-      "symbol": "lisusd",
-      "image": "https://coin-images.coingecko.com/coins/images/26947/large/Coingecko_profile_lisUSD_200x200_%281%29.png?1707363097",
-      "price": 0.996832,
-      "chg24h": -0.03226,
-      "chg7d": 0.0053,
-      "mcap": 74064627.0,
-      "fdv": 74064627.0,
-      "athChg": -50.19164
+      "mcap": 92265409.0,
+      "fdv": 92264831.0,
+      "athChg": -99.01255
     }
   ],
   "coins": [
@@ -4092,40 +3445,40 @@
       "name": "Bitcoin",
       "symbol": "btc",
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "price": 59256.0,
-      "chg": -1.06228
+      "price": 59309.0,
+      "chg": -1.11097
     },
     {
       "id": "ethereum",
       "name": "Ethereum",
       "symbol": "eth",
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "price": 1658.47,
-      "chg": -0.38806
+      "price": 1659.97,
+      "chg": -0.37911
     },
     {
       "id": "binancecoin",
       "name": "BNB",
       "symbol": "bnb",
       "image": "https://coin-images.coingecko.com/coins/images/825/large/bnb-icon2_2x.png?1696501970",
-      "price": 560.64,
-      "chg": -1.03706
+      "price": 561.1,
+      "chg": -1.07768
     },
     {
       "id": "ripple",
       "name": "XRP",
       "symbol": "xrp",
       "image": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442",
-      "price": 0.927941,
-      "chg": -1.86507
+      "price": 0.928817,
+      "chg": -1.87551
     },
     {
       "id": "solana",
       "name": "Solana",
       "symbol": "sol",
       "image": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "price": 70.98,
-      "chg": -1.98514
+      "price": 71.07,
+      "chg": -1.96886
     }
   ],
   "btc_dominance": 57.62286472346996,
@@ -4136,11 +3489,11 @@
     "value": 13,
     "class": "Extreme Fear"
   },
-  "kimchi": 1.1962,
+  "kimchi": 1.2401,
   "domestic": {
-    "btcKrw": 79796000.0,
+    "btcKrw": 79798000.0,
     "ethKrw": 2233000.0,
     "usdKrw": 1327.39,
-    "btcVol": 77601427459.44363
+    "btcVol": 77330194998.70007
   }
 }
