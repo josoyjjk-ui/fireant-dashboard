@@ -1,0 +1,4826 @@
+{
+ "generated_at": "2026-12-03T15:51:37+09:00",
+ "schema": 1,
+ "exchanges": {
+  "upbit": {
+   "name": "업비트",
+   "ok": true,
+   "error": null,
+   "listed": 29
+  },
+  "bithumb": {
+   "name": "빗썸",
+   "ok": true,
+   "error": null,
+   "listed": 1
+  },
+  "coinone": {
+   "name": "코인원",
+   "ok": true,
+   "error": null,
+   "listed": 42
+  },
+  "korbit": {
+   "name": "코빗",
+   "ok": true,
+   "error": null,
+   "listed": 9
+  },
+  "gopax": {
+   "name": "고팍스",
+   "ok": true,
+   "error": null,
+   "listed": 5
+  }
+ },
+ "params": {
+  "obs_days": 30,
+  "event_gap_days": 14,
+  "reverse_window_days": 180,
+  "coverage": {
+   "upbit": "2026-04-16",
+   "bithumb": "2026-11-24",
+   "coinone": "2025-11-23",
+   "korbit": "2026-07-22",
+   "gopax": "2026-04-01"
+  },
+  "any_start": "2025-11-23"
+ },
+ "stats": {
+  "overall": {
+   "total": 58,
+   "eligible": 26,
+   "converted": 18,
+   "rate": 0.6923,
+   "observing": 2,
+   "out_of_range": 30,
+   "days_avg": 10.1,
+   "days_median": 2.0,
+   "days_min": 0,
+   "days_max": 137
+  },
+  "by_ex": {
+   "upbit": {
+    "same": {
+     "total": 30,
+     "eligible": 7,
+     "converted": 4,
+     "rate": 0.5714,
+     "observing": 2,
+     "out_of_range": 21,
+     "days_avg": 1.8,
+     "days_median": 2.0,
+     "days_min": 1,
+     "days_max": 2
+    },
+    "any": {
+     "total": 30,
+     "eligible": 13,
+     "converted": 9,
+     "rate": 0.6923,
+     "observing": 2,
+     "out_of_range": 15,
+     "days_avg": 1.3,
+     "days_median": 2.0,
+     "days_min": 0,
+     "days_max": 2
+    }
+   },
+   "bithumb": {
+    "same": {
+     "total": 1,
+     "eligible": 0,
+     "converted": 0,
+     "rate": null,
+     "observing": 1,
+     "out_of_range": 0,
+     "days_avg": null,
+     "days_median": null,
+     "days_min": null,
+     "days_max": null
+    },
+    "any": {
+     "total": 1,
+     "eligible": 0,
+     "converted": 0,
+     "rate": null,
+     "observing": 1,
+     "out_of_range": 0,
+     "days_avg": null,
+     "days_median": null,
+     "days_min": null,
+     "days_max": null
+    }
+   },
+   "coinone": {
+    "same": {
+     "total": 44,
+     "eligible": 21,
+     "converted": 16,
+     "rate": 0.7619,
+     "observing": 2,
+     "out_of_range": 21,
+     "days_avg": 11.1,
+     "days_median": 2.0,
+     "days_min": 0,
+     "days_max": 137
+    },
+    "any": {
+     "total": 44,
+     "eligible": 21,
+     "converted": 16,
+     "rate": 0.7619,
+     "observing": 2,
+     "out_of_range": 21,
+     "days_avg": 11.1,
+     "days_median": 2.0,
+     "days_min": 0,
+     "days_max": 137
+    }
+   },
+   "korbit": {
+    "same": {
+     "total": 9,
+     "eligible": 4,
+     "converted": 2,
+     "rate": 0.5,
+     "observing": 2,
+     "out_of_range": 3,
+     "days_avg": 1.0,
+     "days_median": 1.0,
+     "days_min": 1,
+     "days_max": 1
+    },
+    "any": {
+     "total": 9,
+     "eligible": 7,
+     "converted": 5,
+     "rate": 0.7143,
+     "observing": 2,
+     "out_of_range": 0,
+     "days_avg": 1.6,
+     "days_median": 1.0,
+     "days_min": 1,
+     "days_max": 3
+    }
+   },
+   "gopax": {
+    "same": {
+     "total": 6,
+     "eligible": 6,
+     "converted": 4,
+     "rate": 0.6667,
+     "observing": 0,
+     "out_of_range": 0,
+     "days_avg": 1.2,
+     "days_median": 1.5,
+     "days_min": 0,
+     "days_max": 2
+    },
+    "any": {
+     "total": 6,
+     "eligible": 6,
+     "converted": 4,
+     "rate": 0.6667,
+     "observing": 0,
+     "out_of_range": 0,
+     "days_avg": 1.2,
+     "days_median": 1.5,
+     "days_min": 0,
+     "days_max": 2
+    }
+   }
+  },
+  "reverse": {
+   "designations": 116,
+   "with_prior_alert": 33,
+   "rate": 0.2845,
+   "window_days": 180,
+   "days_avg": 19.0,
+   "days_median": 2.0
+  }
+ },
+ "events": [
+  {
+   "id": "APE:2026-12-03",
+   "sym": "APE",
+   "name": "에이프코인",
+   "logo": "https://coin-images.coingecko.com/coins/images/24383/large/APECOIN.png?1756551529",
+   "date": "2026-12-03",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2026-12-03",
+     "url": "https://www.upbit.com/service_center/notice?id=6856"
+    },
+    {
+     "ex": "korbit",
+     "ex_name": "코빗",
+     "date": "2026-12-03",
+     "url": "https://www.korbit.co.kr/notice/detail?noticeId=6rLfyxLhFrgEhQonSQfk2a"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2026-12-03",
+     "url": "https://coinone.co.kr/info/notice/6030"
+    },
+    {
+     "ex": "bithumb",
+     "ex_name": "빗썸",
+     "date": "2026-12-03",
+     "url": "https://feed.bithumb.com/notice/1656014"
+    }
+   ],
+   "reason": "에이프코인(APE)에 대한 거래 유의 촉구를 안내드립니다. 2026년 12월 3일, 에이프코인(APE)의 크로스체인 브리지에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "관찰중"
+   }
+  },
+  {
+   "id": "CYBER:2026-11-22",
+   "sym": "CYBER",
+   "name": "사이버",
+   "logo": "https://coin-images.coingecko.com/coins/images/31274/large/token.png",
+   "date": "2026-11-22",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2026-11-22",
+     "url": "https://www.upbit.com/service_center/notice?id=6808"
+    },
+    {
+     "ex": "korbit",
+     "ex_name": "코빗",
+     "date": "2026-11-22",
+     "url": "https://www.korbit.co.kr/notice/detail?noticeId=4Uyr49Wg1vaZld6IvikPzr"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2026-11-22",
+     "url": "https://coinone.co.kr/info/notice/5986"
+    }
+   ],
+   "reason": "사이버(CYBER)에 대한 거래 유의 촉구를 안내드립니다. 2026년 11월 22일, 사이버(CYBER)에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-11-23",
+    "days": 1,
+    "case_id": "upbit:CYBER:2026-11-23",
+    "ex": "upbit"
+   }
+  },
+  {
+   "id": "LIT:2026-11-16",
+   "sym": "LIT",
+   "name": "라이터",
+   "logo": "https://coin-images.coingecko.com/coins/images/71121/large/lighter.png?1765888098",
+   "date": "2026-11-16",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2026-11-16",
+     "url": "https://www.upbit.com/service_center/notice?id=6783"
+    },
+    {
+     "ex": "korbit",
+     "ex_name": "코빗",
+     "date": "2026-11-16",
+     "url": "https://www.korbit.co.kr/notice/detail?noticeId=6qCE2RC6PgCbgVaX8sJEIK"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2026-11-16",
+     "url": "https://coinone.co.kr/info/notice/5958"
+    }
+   ],
+   "reason": "라이터(LIT)에 대한 거래 유의 촉구를 안내드립니다. 2026년 11월 16일, 라이터(LIT)에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "관찰중"
+   }
+  },
+  {
+   "id": "KAVA:2026-11-14",
+   "sym": "KAVA",
+   "name": "카바",
+   "logo": "https://coin-images.coingecko.com/coins/images/9761/large/kava.png?1696509822",
+   "date": "2026-11-14",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2026-11-14",
+     "url": "https://www.upbit.com/service_center/notice?id=6777"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2026-11-14",
+     "url": "https://coinone.co.kr/info/notice/5949"
+    }
+   ],
+   "reason": "카바(KAVA)에 대한 거래 유의 촉구를 안내드립니다. 2026년 11월 14일, 카바(KAVA) 체인에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-11-16",
+    "days": 2,
+    "case_id": "upbit:KAVA:2026-11-16",
+    "ex": "upbit"
+   }
+  },
+  {
+   "id": "HIFI:2026-10-29",
+   "sym": "HIFI",
+   "name": "하이파이",
+   "logo": null,
+   "date": "2026-10-29",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2026-10-29",
+     "url": "https://coinone.co.kr/info/notice/5897"
+    }
+   ],
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 하이파이(HIFI)에 대해 유의촉구를 안내드립니다. 2026년 10월 29일, 언론보도를 통해 하이파이(HIFI)의 해킹이 발생한 정황을 확인하였습니다.",
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "INIT:2026-10-24",
+   "sym": "INIT",
+   "name": "이니시아",
+   "logo": "https://coin-images.coingecko.com/coins/images/40138/large/initia_symbol_white.png?1745511525",
+   "date": "2026-10-24",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2026-10-24",
+     "url": "https://www.upbit.com/service_center/notice?id=6699"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2026-10-24",
+     "url": "https://coinone.co.kr/info/notice/5883"
+    }
+   ],
+   "reason": "이니시아(INIT)에 대한 거래 유의 촉구를 안내드립니다. 2026년 10월 24일, 이니시아(INIT) 체인에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-10-26",
+    "days": 2,
+    "case_id": "upbit:INIT:2026-10-26",
+    "ex": "upbit"
+   }
+  },
+  {
+   "id": "WAXP:2026-10-22",
+   "sym": "WAXP",
+   "name": "왁스",
+   "logo": "https://coin-images.coingecko.com/coins/images/1372/large/WAX_Coin_Tickers_P_512px.png",
+   "date": "2026-10-22",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2026-10-22",
+     "url": "https://www.upbit.com/service_center/notice?id=6694"
+    },
+    {
+     "ex": "korbit",
+     "ex_name": "코빗",
+     "date": "2026-10-22",
+     "url": "https://www.korbit.co.kr/notice/detail?noticeId=RACSRLqpI3X0vv9gMWIdP"
+    }
+   ],
+   "reason": "왁스(WAXP)에 대한 거래 유의 촉구를 안내드립니다. 2026년 10월 22일, 왁스(WAXP) 멀티체인 브리지에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "FET:2026-09-20",
+   "sym": "FET",
+   "name": "페치",
+   "logo": "https://coin-images.coingecko.com/coins/images/5681/large/ASI.png?1719827289",
+   "date": "2026-09-20",
+   "exchanges": [
+    {
+     "ex": "korbit",
+     "ex_name": "코빗",
+     "date": "2026-09-20",
+     "url": "https://www.korbit.co.kr/notice/detail?noticeId=yIN9DrazD3jmCDlDQwp15"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2026-09-20",
+     "url": "https://coinone.co.kr/info/notice/5777"
+    }
+   ],
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 페치(FET)에 대해 유의촉구를 안내드립니다. 2026년 9월 20일, 언론보도 등을 통해 페치(FET)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-09-21",
+    "days": 1,
+    "case_id": "korbit:FET:2026-09-21",
+    "ex": "korbit"
+   }
+  },
+  {
+   "id": "SAND:2026-08-22",
+   "sym": "SAND",
+   "name": "샌드박스",
+   "logo": "https://coin-images.coingecko.com/coins/images/12129/large/sandbox_logo.jpg?1696511971",
+   "date": "2026-08-22",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2026-08-22",
+     "url": "https://www.upbit.com/service_center/notice?id=6500"
+    },
+    {
+     "ex": "korbit",
+     "ex_name": "코빗",
+     "date": "2026-08-22",
+     "url": "https://www.korbit.co.kr/notice/detail?noticeId=3KxHFOZIdx8g7ZSTeIKquS"
+    },
+    {
+     "ex": "gopax",
+     "ex_name": "고팍스",
+     "date": "2026-08-22",
+     "url": "https://www.gopax.co.kr/notice/2537"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2026-08-22",
+     "url": "https://coinone.co.kr/info/notice/5688"
+    }
+   ],
+   "reason": "샌드박스(SAND)에 대한 거래 유의 촉구를 안내드립니다. 2026년 8월 22일, 샌드박스(SAND) 네트워크에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-08-24",
+    "days": 2,
+    "case_id": "upbit:SAND:2026-08-24",
+    "ex": "upbit"
+   }
+  },
+  {
+   "id": "ZIL:2026-07-20",
+   "sym": "ZIL",
+   "name": "질리카",
+   "logo": "https://coin-images.coingecko.com/coins/images/2687/large/Zilliqa-logo.png?1696503475",
+   "date": "2026-07-20",
+   "exchanges": [
+    {
+     "ex": "gopax",
+     "ex_name": "고팍스",
+     "date": "2026-07-20",
+     "url": "https://www.gopax.co.kr/notice/2514"
+    }
+   ],
+   "reason": "질리카(ZIL)에 대해 아래와 같이 유의촉구를 안내 드립니다. 이에 질리카(ZIL)의 가격 변동성 확대 우려가 있으므로 투자 시 주의하여 주시기 바랍니다.",
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-07-22",
+    "days": 2,
+    "case_id": "upbit:ZIL:2026-07-22",
+    "ex": "upbit"
+   }
+  },
+  {
+   "id": "HBAR:2026-07-11",
+   "sym": "HBAR",
+   "name": "헤데라",
+   "logo": "https://coin-images.coingecko.com/coins/images/3688/large/hbar.png?1696504364",
+   "date": "2026-07-11",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2026-07-11",
+     "url": "https://www.upbit.com/service_center/notice?id=6377"
+    },
+    {
+     "ex": "korbit",
+     "ex_name": "코빗",
+     "date": "2026-07-11",
+     "url": "https://www.korbit.co.kr/notice/detail?noticeId=q6G4T6v6cpyHkVfIKU6wn"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2026-07-11",
+     "url": "https://coinone.co.kr/info/notice/5565"
+    }
+   ],
+   "reason": "헤데라(HBAR)의 유의촉구 안내가 결정되었습니다. 2026년 7월 11일, 헤데라(HBAR)의 네트워크에서 자산이 유출되는 보안 문제가 발생한 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "H:2026-06-09",
+   "sym": "H",
+   "name": "휴머니티",
+   "logo": "https://coin-images.coingecko.com/coins/images/66811/large/H_tokenLogo_original.png?1750581252",
+   "date": "2026-06-09",
+   "exchanges": [
+    {
+     "ex": "gopax",
+     "ex_name": "고팍스",
+     "date": "2026-06-09",
+     "url": "https://www.gopax.co.kr/notice/2454"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2026-06-09",
+     "url": "https://coinone.co.kr/info/notice/5463"
+    }
+   ],
+   "reason": "휴머니티(H)에 대해 아래와 같이 유의촉구를 안내 드립니다. 이에 휴머니티(H)의 가격 변동성 확대 우려가 있으므로 투자 시 주의하여 주시기 바랍니다.",
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-06-09",
+    "days": 0,
+    "case_id": "gopax:H:2026-06-09",
+    "ex": "gopax"
+   }
+  },
+  {
+   "id": "GNO:2026-06-01",
+   "sym": "GNO",
+   "name": "노시스",
+   "logo": "https://coin-images.coingecko.com/coins/images/662/large/logo_square_simple_300px.png?1696501854",
+   "date": "2026-06-01",
+   "exchanges": [
+    {
+     "ex": "korbit",
+     "ex_name": "코빗",
+     "date": "2026-06-01",
+     "url": "https://www.korbit.co.kr/notice/detail?noticeId=scfg4xJYHLv7vSlQtOLBy"
+    },
+    {
+     "ex": "gopax",
+     "ex_name": "고팍스",
+     "date": "2026-06-01",
+     "url": "https://www.gopax.co.kr/notice/2448"
+    }
+   ],
+   "reason": "노시스(GNO)에 대해 아래와 같이 유의촉구 및 입출금 중단을 안내 드립니다. 이에 노시스(GNO)의 가격 변동성 확대 우려가 있으므로 투자 시 주의하여 주시기 바랍니다.",
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-06-02",
+    "days": 1,
+    "case_id": "gopax:GNO:2026-06-02",
+    "ex": "gopax"
+   }
+  },
+  {
+   "id": "MAPO:2026-05-21",
+   "sym": "MAPO",
+   "name": "맵 프로토콜",
+   "logo": "https://coin-images.coingecko.com/coins/images/10085/large/500*500.png",
+   "date": "2026-05-21",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2026-05-21",
+     "url": "https://coinone.co.kr/info/notice/5418"
+    }
+   ],
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 맵 프로토콜(MAPO)에 대해 유의촉구를 안내드립니다. 2026년 5월 21일, 언론보도 등을 통해 맵 프로토콜(MAPO)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-05-21",
+    "days": 0,
+    "case_id": "coinone:MAPO:2026-05-21",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "RUNE:2026-05-15",
+   "sym": "RUNE",
+   "name": "토르체인",
+   "logo": null,
+   "date": "2026-05-15",
+   "exchanges": [
+    {
+     "ex": "korbit",
+     "ex_name": "코빗",
+     "date": "2026-05-15",
+     "url": "https://www.korbit.co.kr/notice/detail?noticeId=7kO9YXBPabIWZLYhh9a55l"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2026-05-15",
+     "url": "https://coinone.co.kr/info/notice/5406"
+    }
+   ],
+   "reason": "토르체인(RUNE)은 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구가 결정되었습니다. 토르체인(RUNE)에서 보안사고로 의심되는 정황이 발견되었습니다.",
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-05-18",
+    "days": 3,
+    "case_id": "coinone:RUNE:2026-05-18",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "ACX:2026-05-07",
+   "sym": "ACX",
+   "name": "어크로스 프로토콜",
+   "logo": "https://coin-images.coingecko.com/coins/images/28161/large/across-200x200.png?1696527165",
+   "date": "2026-05-07",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2026-05-07",
+     "url": "https://coinone.co.kr/info/notice/5380"
+    }
+   ],
+   "reason": "어크로스 프로토콜(ACX)은 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 어크로스 프로토콜 팀은 기존 DAO 구조 전환 및 ACX 보유자 대상 지분 교환 방안을 주요 안건으로 한 거버넌스 프로포절을 공개한 뒤, 2026년 3월 31일부터 4월 7일까지 커뮤니티 투표를 진행하였으며, 해당 안건은 통과되었습니다.",
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-09-21",
+    "days": 137,
+    "case_id": "coinone:ACX:2026-09-21",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "RIVER:2026-04-20",
+   "sym": "RIVER",
+   "name": "리버",
+   "logo": "https://coin-images.coingecko.com/coins/images/69318/large/river-token.png?1758523089",
+   "date": "2026-04-20",
+   "exchanges": [
+    {
+     "ex": "gopax",
+     "ex_name": "고팍스",
+     "date": "2026-04-20",
+     "url": "https://www.gopax.co.kr/notice/2412"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2026-04-20",
+     "url": "https://coinone.co.kr/info/notice/5335"
+    }
+   ],
+   "reason": "레이브다오(RAVE), 리버(RIVER)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구가 결정되었습니다. 이에 해당 가상자산의 가격 변동성 확대 우려가 있으므로 투자 시 주의하여 주시기 바랍니다.",
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "RAVE:2026-04-20",
+   "sym": "RAVE",
+   "name": "레이브다오",
+   "logo": null,
+   "date": "2026-04-20",
+   "exchanges": [
+    {
+     "ex": "gopax",
+     "ex_name": "고팍스",
+     "date": "2026-04-20",
+     "url": "https://www.gopax.co.kr/notice/2412"
+    }
+   ],
+   "reason": "레이브다오(RAVE), 리버(RIVER)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구가 결정되었습니다. 이에 해당 가상자산의 가격 변동성 확대 우려가 있으므로 투자 시 주의하여 주시기 바랍니다.",
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "MYX:2026-04-20",
+   "sym": "MYX",
+   "name": "엠와이엑스 파이낸스",
+   "logo": "https://coin-images.coingecko.com/coins/images/55506/large/myx.jpg",
+   "date": "2026-04-20",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2026-04-20",
+     "url": "https://coinone.co.kr/info/notice/5335"
+    }
+   ],
+   "reason": "엠와이엑스 파이낸스(MYX), 리버(RIVER)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 4월 20일, 엠와이엑스 파이낸스(MYX), 리버(RIVER) 가상자산과 관련된 부정적인 언론보도가 확인되었습니다.",
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "KERNEL:2026-04-19",
+   "sym": "KERNEL",
+   "name": "커널다오",
+   "logo": "https://coin-images.coingecko.com/coins/images/54326/large/Kernel_token_logo_2x.png",
+   "date": "2026-04-19",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2026-04-19",
+     "url": "https://www.upbit.com/service_center/notice?id=6152"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2026-04-19",
+     "url": "https://coinone.co.kr/info/notice/5332"
+    }
+   ],
+   "reason": "커널다오(KERNEL) 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 4월 19일, 커널다오(KERNEL)의 프로덕트 중 하나인 Kelp 플랫폼과 관련하여 rsETH가 유출되는 보안 문제가 발생한 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-04-20",
+    "days": 1,
+    "case_id": "coinone:KERNEL:2026-04-20",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "DOT:2026-04-13",
+   "sym": "DOT",
+   "name": "폴카닷",
+   "logo": "https://coin-images.coingecko.com/coins/images/12171/large/polkadot.jpg?1766533446",
+   "date": "2026-04-13",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2026-04-13",
+     "url": "https://www.upbit.com/service_center/notice?id=6137"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2026-04-13",
+     "url": "https://coinone.co.kr/info/notice/5315"
+    }
+   ],
+   "reason": "폴카닷(DOT)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 4월 13일, 폴카닷(DOT)의 보안 문제가 발생한 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-04-13",
+    "days": 0,
+    "case_id": "coinone:DOT:2026-04-13",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "DRIFT:2026-04-02",
+   "sym": "DRIFT",
+   "name": "드리프트",
+   "logo": null,
+   "date": "2026-04-02",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2026-04-02",
+     "url": "https://www.upbit.com/service_center/notice?id=6113"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2026-04-02",
+     "url": "https://coinone.co.kr/info/notice/5277"
+    }
+   ],
+   "reason": "드리프트(DRIFT)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 4월 2일, 드리프트(DRIFT)의 보안 문제가 발생한 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-04-02",
+    "days": 0,
+    "case_id": "coinone:DRIFT:2026-04-02",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "RESOLV:2026-03-22",
+   "sym": "RESOLV",
+   "name": "리졸브",
+   "logo": null,
+   "date": "2026-03-22",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2026-03-22",
+     "url": "https://www.upbit.com/service_center/notice?id=6081"
+    }
+   ],
+   "reason": "리졸브(RESOLV)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 3월 22일, 리졸브(RESOLV)의 스테이블코인인 USR과 관련된 보안 문제가 발생한 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "IOTX:2026-02-21",
+   "sym": "IOTX",
+   "name": "아이오텍스",
+   "logo": "https://coin-images.coingecko.com/coins/images/3334/large/20250731-171811.png?1754021073",
+   "date": "2026-02-21",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2026-02-21",
+     "url": "https://www.upbit.com/service_center/notice?id=6029"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2026-02-21",
+     "url": "https://coinone.co.kr/info/notice/5165"
+    }
+   ],
+   "reason": "아이오텍스(IOTX)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 2월 21일, 아이오텍스(IOTX)의 개인키와 관련된 보안 문제가 발생한 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-02-23",
+    "days": 2,
+    "case_id": "coinone:IOTX:2026-02-23",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "LWA:2026-02-06",
+   "sym": "LWA",
+   "name": "루미웨이브",
+   "logo": null,
+   "date": "2026-02-06",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2026-02-06",
+     "url": "https://www.upbit.com/service_center/notice?id=5998"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2026-02-06",
+     "url": "https://coinone.co.kr/info/notice/5125"
+    }
+   ],
+   "reason": "루미웨이브(LWA)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 루미웨이브 팀은 메인넷 전환 및 LWP로의 생태계 확장과 관련된 1차 거버넌스 프로포절을 공지한 후, 2026년 1월 21일부터 2026년 1월 27일까지 커뮤니티 투표를 진행하였으며, 해당 프로포절은 통과되었습니다.",
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "FLOW:2025-12-27",
+   "sym": "FLOW",
+   "name": "플로우",
+   "logo": "https://coin-images.coingecko.com/coins/images/13446/large/5f6294c0c7a8cda55cb1c936_Flow_Wordmark.png?1696513210",
+   "date": "2025-12-27",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2025-12-27",
+     "url": "https://www.upbit.com/service_center/notice?id=5890"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-12-27",
+     "url": "https://coinone.co.kr/info/notice/5006"
+    }
+   ],
+   "reason": "플로우(FLOW)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 12월 27일, 플로우(FLOW)의 메인넷에서 보안 문제가 발생한 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "지정",
+    "date": "2025-12-29",
+    "days": 2,
+    "case_id": "coinone:FLOW:2025-12-29",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "TWT:2025-12-26",
+   "sym": "TWT",
+   "name": "트러스트 월렛 토큰",
+   "logo": null,
+   "date": "2025-12-26",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-12-26",
+     "url": "https://coinone.co.kr/info/notice/5001"
+    }
+   ],
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 트러스트 월렛 토큰(TWT)에 대해 유의촉구를 안내드립니다. - 참고 자료 : TWT 재단 공지사항 2025년 12월 26일, 재단 공식 커뮤니티를 통해 Trust Wallet 서비스에 보안 취약점이 발생했다는 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "지정",
+    "date": "2025-12-30",
+    "days": 4,
+    "case_id": "coinone:TWT:2025-12-30",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "AI16Z:2025-12-03",
+   "sym": "AI16Z",
+   "name": "에이아이식스틴즈",
+   "logo": null,
+   "date": "2025-12-03",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-12-03",
+     "url": "https://coinone.co.kr/info/notice/4913"
+    }
+   ],
+   "reason": "에이아이식스틴즈(AI16Z)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 에이아이식스틴즈(AI16Z)는 ElizaOS 리브랜딩 및 토큰 스왑(1 AI16Z : 6 ELIZAOS) 계획을 발표하였으나, 스냅샷 기준 시점(2025년 11월 11일 20:40 (KST))을 적시에 공시하지 않았으며 해당 시점 이후의 물량에 대한 토큰스왑 지원 여부에 대해서도 명확한 입장이 확인되지 않는 등 이용자 피해가 우려됩니다.",
+   "any_ex": {
+    "status": "지정",
+    "date": "2025-12-24",
+    "days": 21,
+    "case_id": "coinone:AI16Z:2025-12-24",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "MASA:2025-11-19",
+   "sym": "MASA",
+   "name": "마사",
+   "logo": null,
+   "date": "2025-11-19",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-11-19",
+     "url": "https://coinone.co.kr/info/notice/4852"
+    }
+   ],
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 마사(MASA)에 대해 유의촉구를 안내드립니다. 2025년 9월 17일, 마사(MASA)는 공식 X를 통해 Gopher AI(GOAI)로의 리브랜딩을 발표하였습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "BAL:2025-11-03",
+   "sym": "BAL",
+   "name": null,
+   "logo": null,
+   "date": "2025-11-03",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-11-03",
+     "url": "https://coinone.co.kr/info/notice/4783"
+    }
+   ],
+   "reason": "밸런서(BAL)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 11월 3일, 언론보도를 통해 디파이 프로토콜 밸런서(BAL)가 익스플로잇(취약점 공격)에 노출된 것으로 추정되는 정황을 확인하였습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "UXLINK:2025-09-23",
+   "sym": "UXLINK",
+   "name": null,
+   "logo": null,
+   "date": "2025-09-23",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-09-23",
+     "url": "https://coinone.co.kr/info/notice/4616"
+    }
+   ],
+   "reason": "' 거래유의 종목 지정 및 거래지원 종료 정책 '에 따라, 유엑스링크(UXLINK)에 대해 유의촉구를 안내드립니다. 2025년 9월 22일, 유엑스링크(UXLINK)에서 보안 이슈가 발생한 정황이 확인됩니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "YALA:2025-09-14",
+   "sym": "YALA",
+   "name": "얄라",
+   "logo": null,
+   "date": "2025-09-14",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-09-14",
+     "url": "https://coinone.co.kr/info/notice/4576"
+    }
+   ],
+   "reason": "' 거래유의 종목 지정 및 거래지원 종료 정책 '에 따라, 얄라(YALA)에 대해 유의촉구를 안내드립니다. 2025년 9월 14일, 얄라(YALA)에서 보안 이슈가 발생한 정황이 확인되며 얄라(YALA)의 스테이블코인 YU 가격 디페깅이 발생하는 등 이용자 피해가 우려됩니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "S:2025-09-03",
+   "sym": "S",
+   "name": null,
+   "logo": "https://coin-images.coingecko.com/coins/images/38108/large/200x200_Sonic_Logo.png?1734679256",
+   "date": "2025-09-03",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-09-03",
+     "url": "https://coinone.co.kr/info/notice/4529"
+    }
+   ],
+   "reason": "' 거래유의 종목 지정 및 거래지원 종료 정책 '에 따라, 소닉(S)에 대해 유의촉구를 안내드립니다. 소닉(S)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "ZRO:2025-08-25",
+   "sym": "ZRO",
+   "name": "레이어제로",
+   "logo": "https://coin-images.coingecko.com/coins/images/28206/large/ftxG9_TJ_400x400.jpeg?1696527208",
+   "date": "2025-08-25",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2025-08-25",
+     "url": "https://www.upbit.com/service_center/notice?id=5448"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-08-25",
+     "url": "https://coinone.co.kr/info/notice/4491"
+    }
+   ],
+   "reason": "스타게이트파이낸스(STG), 레이어제로(ZRO)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의 촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "STG:2025-08-25",
+   "sym": "STG",
+   "name": "스타게이트파이낸스",
+   "logo": null,
+   "date": "2025-08-25",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2025-08-25",
+     "url": "https://www.upbit.com/service_center/notice?id=5448"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-08-25",
+     "url": "https://coinone.co.kr/info/notice/4491"
+    }
+   ],
+   "reason": "스타게이트파이낸스(STG), 레이어제로(ZRO)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의 촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "WOO:2025-07-25",
+   "sym": "WOO",
+   "name": null,
+   "logo": "https://coin-images.coingecko.com/coins/images/12921/large/WOO_token_transparent_200x200.png?1792544663",
+   "date": "2025-07-25",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-07-25",
+     "url": "https://coinone.co.kr/info/notice/4367"
+    }
+   ],
+   "reason": "우(WOO)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 7월 25일, 우(WOO)에서 비정상적인 활동 등 보안 이슈가 발생한 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "ZKJ:2025-06-16",
+   "sym": "ZKJ",
+   "name": null,
+   "logo": null,
+   "date": "2025-06-16",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-06-16",
+     "url": "https://coinone.co.kr/info/notice/4174"
+    }
+   ],
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 폴리헤데라 네트워크(ZKJ)에 대해 유의촉구를 안내드립니다. 2025년 6월 15일, 폴리헤데라 네트워크(ZKJ)의 급격한 가격 하락이 발생하였습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "ALEX:2025-06-06",
+   "sym": "ALEX",
+   "name": null,
+   "logo": null,
+   "date": "2025-06-06",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-06-06",
+     "url": "https://coinone.co.kr/info/notice/4132"
+    }
+   ],
+   "reason": "' 거래유의 종목 지정 및 거래지원 종료정책 '에 따라, 알렉스(ALEX)에 대해 유의촉구를 안내드립니다. 2025년 6월 6일, 알렉스(ALEX)에서 비정상적인 활동 등 보안 이슈가 발생한 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "CKB:2025-06-02",
+   "sym": "CKB",
+   "name": "너보스",
+   "logo": "https://coin-images.coingecko.com/coins/images/9566/large/Nervos_White.png?1696509646",
+   "date": "2025-06-02",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2025-06-02",
+     "url": "https://www.upbit.com/service_center/notice?id=5193"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-06-02",
+     "url": "https://coinone.co.kr/info/notice/4112"
+    }
+   ],
+   "reason": "너보스(CKB)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 6월 2일, 너보스(CKB)는 생태계 내의 브릿지를 통해 자산이 해킹된 정황이 발견되었습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "CETUS:2025-05-22",
+   "sym": "CETUS",
+   "name": null,
+   "logo": null,
+   "date": "2025-05-22",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-05-22",
+     "url": "https://coinone.co.kr/info/notice/4072"
+    }
+   ],
+   "reason": "' 거래유의 종목 지정 및 거래지원 종료정책 '에 따라, 세터스(CETUS)에 대해 유의촉구를 안내드립니다. 2025년 5월 22일, 세터스(CETUS)의 유동성 공급자(LP) 관련 풀에서 자산이 유출되고 있는 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "HPO:2025-04-25",
+   "sym": "HPO",
+   "name": null,
+   "logo": null,
+   "date": "2025-04-25",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-04-25",
+     "url": "https://coinone.co.kr/info/notice/3970"
+    }
+   ],
+   "reason": "히포크랏(HPO)은 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 히포크랏(HPO)은 최근 거버넌스 제안을 통해, 메인넷 전환과 동시에 HPO 토큰을 향후 6년간 최대 2,033,876,762개(현재 대비 약 84% 증가)까지 발행할 수 있도록 계획하고 있음을 확인하였습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "ZK:2025-04-15",
+   "sym": "ZK",
+   "name": null,
+   "logo": "https://coin-images.coingecko.com/coins/images/38043/large/ZKTokenBlack.png?1718614502",
+   "date": "2025-04-15",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-04-15",
+     "url": "https://coinone.co.kr/info/notice/3937"
+    }
+   ],
+   "reason": "지케이싱크(ZK)는 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 4월 15일 지케이싱크(ZK) 공식 커뮤니티 공지를 통해, 관리자 지갑이 해킹되어 약 500만 달러 상당의 에어드랍 예정이었던 지케이싱크(ZK)가 탈취된 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "AQT:2025-04-09",
+   "sym": "AQT",
+   "name": "알파쿼크",
+   "logo": "https://coin-images.coingecko.com/coins/images/12872/large/alpha_quark_logo.png",
+   "date": "2025-04-09",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2025-04-09",
+     "url": "https://www.upbit.com/service_center/notice?id=5026"
+    }
+   ],
+   "reason": "아르고(AERGO), 알파쿼크(AQT)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의 촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "AERGO:2025-04-09",
+   "sym": "AERGO",
+   "name": "아르고",
+   "logo": "https://coin-images.coingecko.com/coins/images/4490/large/aergo.png",
+   "date": "2025-04-09",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2025-04-09",
+     "url": "https://www.upbit.com/service_center/notice?id=5026"
+    }
+   ],
+   "reason": "아르고(AERGO), 알파쿼크(AQT)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의 촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "CRO:2025-03-20",
+   "sym": "CRO",
+   "name": "크로노스",
+   "logo": "https://coin-images.coingecko.com/coins/images/7310/large/CRO.png?1794186148",
+   "date": "2025-03-20",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2025-03-20",
+     "url": "https://www.upbit.com/service_center/notice?id=4970"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-03-20",
+     "url": "https://coinone.co.kr/info/notice/3861"
+    }
+   ],
+   "reason": "크로노스(CRO)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의 촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "HIFI:2025-03-19",
+   "sym": "HIFI",
+   "name": "하이파이",
+   "logo": null,
+   "date": "2025-03-19",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2025-03-19",
+     "url": "https://www.upbit.com/service_center/notice?id=4962"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-03-19",
+     "url": "https://coinone.co.kr/info/notice/3855"
+    }
+   ],
+   "reason": "하이파이(HIFI)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의 촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "BTG:2025-01-23",
+   "sym": "BTG",
+   "name": null,
+   "logo": null,
+   "date": "2025-01-23",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-01-23",
+     "url": "https://coinone.co.kr/info/notice/3725"
+    }
+   ],
+   "reason": "비트코인 골드(BTG)는 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 최근 비트코인 골드(BTG)의 초기 핵심인력으로 알려진 인물 중 한 명이 비트코인 골드(BTG)를 비트코인으로 다시 합치겠다(merge back)는 내용으로 여러 커뮤니티에서 활동중인 것으로 알려졌습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "IOST:2025-01-13",
+   "sym": "IOST",
+   "name": "아이오에스티",
+   "logo": "https://coin-images.coingecko.com/coins/images/2523/large/IOST.png",
+   "date": "2025-01-13",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2025-01-13",
+     "url": "https://www.upbit.com/service_center/notice?id=4789"
+    },
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2025-01-13",
+     "url": "https://coinone.co.kr/info/notice/3695"
+    }
+   ],
+   "reason": "아이오에스티(IOST)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의 촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "BOUNTY:2024-12-27",
+   "sym": "BOUNTY",
+   "name": "체인바운티",
+   "logo": "https://coin-images.coingecko.com/coins/images/3369/large/Chainbounty_logomark_256px.png",
+   "date": "2024-12-27",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2024-12-27",
+     "url": "https://www.upbit.com/service_center/notice?id=4731"
+    }
+   ],
+   "reason": "> 업데이트 일자 : 2024-12-27 16:00 체인바운티(BOUNTY) 토큰 마이그레이션 관련 보안 취약점에 대한 점검 조치가 확인되어 입출금 서비스를 재개합니다. BOUNTY 측에서 진행한 보안취약점 관련 조치사항은 해당 프로젝트에서 진행한 안내사항을 참고하여 주시기 바랍니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "STMX:2024-11-19",
+   "sym": "STMX",
+   "name": "스톰엑스",
+   "logo": null,
+   "date": "2024-11-19",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2024-11-19",
+     "url": "https://www.upbit.com/service_center/notice?id=4653"
+    }
+   ],
+   "reason": "스톰엑스(STMX)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "AARK:2024-10-26",
+   "sym": "AARK",
+   "name": null,
+   "logo": null,
+   "date": "2024-10-26",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2024-10-26",
+     "url": "https://coinone.co.kr/info/notice/3473"
+    }
+   ],
+   "reason": "' 거래유의 종목 지정 및 거래지원 종료 정책 '에 따라, 아크(AARK)에 대해 유의촉구를 안내드립니다. 2024년 10월 25일, 아크(AARK) 관련 보안이슈가 발생한 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "RDNT:2024-10-17",
+   "sym": "RDNT",
+   "name": null,
+   "logo": null,
+   "date": "2024-10-17",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2024-10-17",
+     "url": "https://coinone.co.kr/info/notice/3451"
+    }
+   ],
+   "reason": "2024년 10월 17일, 라디언트 캐피탈(RDNT) 관련 보안이슈가 발생한 정황이 확인되었습니다. 이에, 고객님들께서는 라디언트 캐피탈(RDNT) 투자시 가격 변동성 확대 우려에 주의하여 주시기 바랍니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "RON:2024-08-06",
+   "sym": "RON",
+   "name": null,
+   "logo": "https://coin-images.coingecko.com/coins/images/20009/large/photo_2024-04-06_22-52-24.jpg?1712415367",
+   "date": "2024-08-06",
+   "exchanges": [
+    {
+     "ex": "coinone",
+     "ex_name": "코인원",
+     "date": "2024-08-06",
+     "url": "https://coinone.co.kr/info/notice/3289"
+    }
+   ],
+   "reason": "로닌(RON)은 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2024년 8월 6일, 로닌(RON)의 공식 커뮤니티 공지를 통해 로닌 브릿지가 MEV 익스플로잇 공격을 받은 정황을 확인하여 해당 브릿지가 일시적으로 중단되었음을 확인하였습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "STX:2024-05-16",
+   "sym": "STX",
+   "name": "스택스",
+   "logo": "https://coin-images.coingecko.com/coins/images/2069/large/Stacks_Logo_png.png?1709979332",
+   "date": "2024-05-16",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2024-05-16",
+     "url": "https://www.upbit.com/service_center/notice?id=4215"
+    }
+   ],
+   "reason": "스택스 생태계의 디앱(dApp) 프라이빗 키 탈취로 인해 해당 디앱 관리하에 있던 스택스(STX)가 해커에게로 이동한 정황을 확인하였습니다. - 참고 : [스택스 생태계 디앱 트위터 링크](https://twitter.com/alexlabbtc/status/1791017896010789011?t=cc8wUIwvlo8aguR29xqoRw) 디지털 자산 거래소 공동협의체(DAXA) 회원사들은 투자자 보호 차원에서 투자 유의/주의 촉구, 유의/경고종목 지정, 거래지원…",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "OGN:2024-04-25",
+   "sym": "OGN",
+   "name": "오리진프로토콜",
+   "logo": "https://coin-images.coingecko.com/coins/images/3296/large/op.jpg",
+   "date": "2024-04-25",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2024-04-25",
+     "url": "https://www.upbit.com/service_center/notice?id=4178"
+    }
+   ],
+   "reason": "오리진프로토콜(OGN)은 디지털 자산 거래소 공동협의체(DAXA)에 의하여 투자 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 투자 유의/주의 촉구, 유의/경고 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "OCEAN:2024-04-25",
+   "sym": "OCEAN",
+   "name": "오션프로토콜",
+   "logo": null,
+   "date": "2024-04-25",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2024-04-25",
+     "url": "https://www.upbit.com/service_center/notice?id=4179"
+    }
+   ],
+   "reason": "오션프로토콜(OCEAN)은 디지털 자산 거래소 공동협의체(DAXA)에 의하여 투자 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 투자 유의/주의 촉구, 유의/경고 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "LSK:2024-04-25",
+   "sym": "LSK",
+   "name": "리스크",
+   "logo": "https://coin-images.coingecko.com/coins/images/385/large/LSK-logo.png",
+   "date": "2024-04-25",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2024-04-25",
+     "url": "https://www.upbit.com/service_center/notice?id=4181"
+    }
+   ],
+   "reason": "> 업데이트 일자 : 2024-05-13 17:40 프로젝트 팀 요청에 따라 공지사항 내 네트워크 전환과 관련한 표현이 일부 수정되었습니다. 네트워크 전환과 관련한 표현 외에 마이그레이션 세부 사항, 추가 발행량 등에 관한 내용은 변경되지 않았으니, 이 점 참고 바랍니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "CRE:2024-04-25",
+   "sym": "CRE",
+   "name": "캐리프로토콜",
+   "logo": null,
+   "date": "2024-04-25",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2024-04-25",
+     "url": "https://www.upbit.com/service_center/notice?id=4180"
+    }
+   ],
+   "reason": "캐리프로토콜(CRE) 디지털 자산에 대해서 투자 유의를 촉구드립니다. *고객님의 안전한 자산보관을 위해 업비트는 소통 결과와 무관하게 캐리프로토콜(CRE)에 대해 필요한 토큰 스왑을 지원해드릴 예정입니다.",
+   "any_ex": {
+    "status": "범위밖"
+   }
+  }
+ ],
+ "alerts": [
+  {
+   "id": "upbit:APE:2026-12-03",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "APE",
+   "name": "에이프코인",
+   "date": "2026-12-03",
+   "title": "에이프코인(APE) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=6856",
+   "reason": "에이프코인(APE)에 대한 거래 유의 촉구를 안내드립니다. 2026년 12월 3일, 에이프코인(APE)의 크로스체인 브리지에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/24383/large/APECOIN.png?1756551529",
+   "same_ex": {
+    "status": "관찰중"
+   },
+   "any_ex": {
+    "status": "관찰중"
+   }
+  },
+  {
+   "id": "korbit:APE:2026-12-03",
+   "ex": "korbit",
+   "ex_name": "코빗",
+   "sym": "APE",
+   "name": "에이프코인",
+   "date": "2026-12-03",
+   "title": "에이프코인(APE) 유의촉구 안내",
+   "url": "https://www.korbit.co.kr/notice/detail?noticeId=6rLfyxLhFrgEhQonSQfk2a",
+   "reason": "에이프코인(APE)은 보안사고로 의심되는 정황이 발견되었습니다. 에이프코인(APE) 변동성 확대가 예상되므로 거래 시 특히 유의하여 주시기 바랍니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/24383/large/APECOIN.png?1756551529",
+   "same_ex": {
+    "status": "관찰중"
+   },
+   "any_ex": {
+    "status": "관찰중"
+   }
+  },
+  {
+   "id": "coinone:APE:2026-12-03",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "APE",
+   "name": "에이프코인",
+   "date": "2026-12-03",
+   "title": "유의촉구 안내: 에이프코인(APE)",
+   "url": "https://coinone.co.kr/info/notice/6030",
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 에이프코인(APE)에 대해 유의촉구를 안내드립니다. 2026년 12월 3일, 에이프코인(APE)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/24383/large/APECOIN.png?1756551529",
+   "same_ex": {
+    "status": "관찰중"
+   },
+   "any_ex": {
+    "status": "관찰중"
+   }
+  },
+  {
+   "id": "bithumb:APE:2026-12-03",
+   "ex": "bithumb",
+   "ex_name": "빗썸",
+   "sym": "APE",
+   "name": "에이프코인",
+   "date": "2026-12-03",
+   "title": "에이프코인(APE) 유의촉구 안내",
+   "url": "https://feed.bithumb.com/notice/1656014",
+   "reason": "에이프코인(APE)과 관련된 보안 사고 발생 정황을 확인했습니다. 이로 인해 에이프코인(APE) 시세 변동성 증대가 우려되어 에이프코인(APE)에 대한 투자에 각별히 유의해 주시기를 바랍니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/24383/large/APECOIN.png?1756551529",
+   "same_ex": {
+    "status": "관찰중"
+   },
+   "any_ex": {
+    "status": "관찰중"
+   }
+  },
+  {
+   "id": "upbit:CYBER:2026-11-22",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "CYBER",
+   "name": "사이버",
+   "date": "2026-11-22",
+   "title": "사이버(CYBER) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=6808",
+   "reason": "사이버(CYBER)에 대한 거래 유의 촉구를 안내드립니다. 2026년 11월 22일, 사이버(CYBER)에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/31274/large/token.png",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-11-23",
+    "days": 1,
+    "case_id": "upbit:CYBER:2026-11-23",
+    "ex": "upbit"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-11-23",
+    "days": 1,
+    "case_id": "upbit:CYBER:2026-11-23",
+    "ex": "upbit"
+   }
+  },
+  {
+   "id": "korbit:CYBER:2026-11-22",
+   "ex": "korbit",
+   "ex_name": "코빗",
+   "sym": "CYBER",
+   "name": "사이버",
+   "date": "2026-11-22",
+   "title": "사이버(CYBER) 유의촉구 안내",
+   "url": "https://www.korbit.co.kr/notice/detail?noticeId=4Uyr49Wg1vaZld6IvikPzr",
+   "reason": "사이버(CYBER)는 보안사고로 의심되는 정황이 발견되었습니다. 사이버(CYBER) 변동성 확대가 예상되므로 거래 시 특히 유의하여 주시기 바랍니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/31274/large/token.png",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-11-23",
+    "days": 1,
+    "case_id": "korbit:CYBER:2026-11-23",
+    "ex": "korbit"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-11-23",
+    "days": 1,
+    "case_id": "upbit:CYBER:2026-11-23",
+    "ex": "upbit"
+   }
+  },
+  {
+   "id": "coinone:CYBER:2026-11-22",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "CYBER",
+   "name": "사이버",
+   "date": "2026-11-22",
+   "title": "유의촉구 안내: 사이버(CYBER)",
+   "url": "https://coinone.co.kr/info/notice/5986",
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 사이버(CYBER)에 대해 유의촉구를 안내드립니다. 2026년 11월 22일, 사이버(CYBER)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/31274/large/token.png",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-11-23",
+    "days": 1,
+    "case_id": "coinone:CYBER:2026-11-23",
+    "ex": "coinone"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-11-23",
+    "days": 1,
+    "case_id": "upbit:CYBER:2026-11-23",
+    "ex": "upbit"
+   }
+  },
+  {
+   "id": "upbit:LIT:2026-11-16",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "LIT",
+   "name": "라이터",
+   "date": "2026-11-16",
+   "title": "라이터(LIT) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=6783",
+   "reason": "라이터(LIT)에 대한 거래 유의 촉구를 안내드립니다. 2026년 11월 16일, 라이터(LIT)에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/71121/large/lighter.png?1765888098",
+   "same_ex": {
+    "status": "관찰중"
+   },
+   "any_ex": {
+    "status": "관찰중"
+   }
+  },
+  {
+   "id": "korbit:LIT:2026-11-16",
+   "ex": "korbit",
+   "ex_name": "코빗",
+   "sym": "LIT",
+   "name": "라이터",
+   "date": "2026-11-16",
+   "title": "라이터(LIT) 유의촉구 안내",
+   "url": "https://www.korbit.co.kr/notice/detail?noticeId=6qCE2RC6PgCbgVaX8sJEIK",
+   "reason": "라이터(LIT)는 보안사고로 의심되는 정황이 발견되었습니다. 라이터(LIT) 변동성 확대가 예상되므로 거래 시 특히 유의하여 주시기 바랍니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/71121/large/lighter.png?1765888098",
+   "same_ex": {
+    "status": "관찰중"
+   },
+   "any_ex": {
+    "status": "관찰중"
+   }
+  },
+  {
+   "id": "coinone:LIT:2026-11-16",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "LIT",
+   "name": "라이터",
+   "date": "2026-11-16",
+   "title": "유의촉구 안내: 라이터(LIT)",
+   "url": "https://coinone.co.kr/info/notice/5958",
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 라이터(LIT)에 대해 유의촉구를 안내드립니다. 2026년 11월 16일, 언론보도 등을 통해 라이터(LIT)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/71121/large/lighter.png?1765888098",
+   "same_ex": {
+    "status": "관찰중"
+   },
+   "any_ex": {
+    "status": "관찰중"
+   }
+  },
+  {
+   "id": "upbit:KAVA:2026-11-14",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "KAVA",
+   "name": "카바",
+   "date": "2026-11-14",
+   "title": "카바(KAVA) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=6777",
+   "reason": "카바(KAVA)에 대한 거래 유의 촉구를 안내드립니다. 2026년 11월 14일, 카바(KAVA) 체인에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/9761/large/kava.png?1696509822",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-11-16",
+    "days": 2,
+    "case_id": "upbit:KAVA:2026-11-16",
+    "ex": "upbit"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-11-16",
+    "days": 2,
+    "case_id": "upbit:KAVA:2026-11-16",
+    "ex": "upbit"
+   }
+  },
+  {
+   "id": "coinone:KAVA:2026-11-14",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "KAVA",
+   "name": "카바",
+   "date": "2026-11-14",
+   "title": "유의촉구 안내: 카바(KAVA)",
+   "url": "https://coinone.co.kr/info/notice/5949",
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 카바(KAVA)에 대해 유의촉구를 안내드립니다. 2026년 11월 14일, 언론보도 등을 통해 카바(KAVA)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/9761/large/kava.png?1696509822",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-11-16",
+    "days": 2,
+    "case_id": "coinone:KAVA:2026-11-16",
+    "ex": "coinone"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-11-16",
+    "days": 2,
+    "case_id": "upbit:KAVA:2026-11-16",
+    "ex": "upbit"
+   }
+  },
+  {
+   "id": "coinone:HIFI:2026-10-29",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "HIFI",
+   "name": "하이파이",
+   "date": "2026-10-29",
+   "title": "유의촉구 안내: 하이파이(HIFI)",
+   "url": "https://coinone.co.kr/info/notice/5897",
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 하이파이(HIFI)에 대해 유의촉구를 안내드립니다. 2026년 10월 29일, 언론보도를 통해 하이파이(HIFI)의 해킹이 발생한 정황을 확인하였습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "미지정"
+   },
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "upbit:INIT:2026-10-24",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "INIT",
+   "name": "이니시아",
+   "date": "2026-10-24",
+   "title": "이니시아(INIT) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=6699",
+   "reason": "이니시아(INIT)에 대한 거래 유의 촉구를 안내드립니다. 2026년 10월 24일, 이니시아(INIT) 체인에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/40138/large/initia_symbol_white.png?1745511525",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-10-26",
+    "days": 2,
+    "case_id": "upbit:INIT:2026-10-26",
+    "ex": "upbit"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-10-26",
+    "days": 2,
+    "case_id": "upbit:INIT:2026-10-26",
+    "ex": "upbit"
+   }
+  },
+  {
+   "id": "coinone:INIT:2026-10-24",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "INIT",
+   "name": "이니시아",
+   "date": "2026-10-24",
+   "title": "유의촉구 안내: 이니시아(INIT)",
+   "url": "https://coinone.co.kr/info/notice/5883",
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 이니시아(INIT)에 대해 유의촉구를 안내드립니다. 2026년 10월 24일, 언론보도 등을 통해 이니시아(INIT)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/40138/large/initia_symbol_white.png?1745511525",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-10-26",
+    "days": 2,
+    "case_id": "coinone:INIT:2026-10-26",
+    "ex": "coinone"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-10-26",
+    "days": 2,
+    "case_id": "upbit:INIT:2026-10-26",
+    "ex": "upbit"
+   }
+  },
+  {
+   "id": "upbit:WAXP:2026-10-22",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "WAXP",
+   "name": "왁스",
+   "date": "2026-10-22",
+   "title": "왁스(WAXP) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=6694",
+   "reason": "왁스(WAXP)에 대한 거래 유의 촉구를 안내드립니다. 2026년 10월 22일, 왁스(WAXP) 멀티체인 브리지에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/1372/large/WAX_Coin_Tickers_P_512px.png",
+   "same_ex": {
+    "status": "미지정"
+   },
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "korbit:WAXP:2026-10-22",
+   "ex": "korbit",
+   "ex_name": "코빗",
+   "sym": "WAXP",
+   "name": "왁스",
+   "date": "2026-10-22",
+   "title": "왁스(WAXP) 유의촉구 안내",
+   "url": "https://www.korbit.co.kr/notice/detail?noticeId=RACSRLqpI3X0vv9gMWIdP",
+   "reason": "왁스(WAXP) 멀티체인 브릿지에서 보안사고로 의심되는 정황이 발견되었습니다. 이로 인해 왁스(WAXP)는 가격 변동성 확대가 예상되므로 거래 시 특히 유의하여 주시기 바랍니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/1372/large/WAX_Coin_Tickers_P_512px.png",
+   "same_ex": {
+    "status": "미지정"
+   },
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "korbit:FET:2026-09-20",
+   "ex": "korbit",
+   "ex_name": "코빗",
+   "sym": "FET",
+   "name": "페치",
+   "date": "2026-09-20",
+   "title": "페치(FET) 유의촉구 안내",
+   "url": "https://www.korbit.co.kr/notice/detail?noticeId=yIN9DrazD3jmCDlDQwp15",
+   "reason": null,
+   "logo": "https://coin-images.coingecko.com/coins/images/5681/large/ASI.png?1719827289",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-09-21",
+    "days": 1,
+    "case_id": "korbit:FET:2026-09-21",
+    "ex": "korbit"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-09-21",
+    "days": 1,
+    "case_id": "korbit:FET:2026-09-21",
+    "ex": "korbit"
+   }
+  },
+  {
+   "id": "coinone:FET:2026-09-20",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "FET",
+   "name": "페치",
+   "date": "2026-09-20",
+   "title": "유의촉구 안내: 페치(FET)",
+   "url": "https://coinone.co.kr/info/notice/5777",
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 페치(FET)에 대해 유의촉구를 안내드립니다. 2026년 9월 20일, 언론보도 등을 통해 페치(FET)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/5681/large/ASI.png?1719827289",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-09-21",
+    "days": 1,
+    "case_id": "coinone:FET:2026-09-21",
+    "ex": "coinone"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-09-21",
+    "days": 1,
+    "case_id": "korbit:FET:2026-09-21",
+    "ex": "korbit"
+   }
+  },
+  {
+   "id": "upbit:SAND:2026-08-22",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "SAND",
+   "name": "샌드박스",
+   "date": "2026-08-22",
+   "title": "샌드박스(SAND) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=6500",
+   "reason": "샌드박스(SAND)에 대한 거래 유의 촉구를 안내드립니다. 2026년 8월 22일, 샌드박스(SAND) 네트워크에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/12129/large/sandbox_logo.jpg?1696511971",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-08-24",
+    "days": 2,
+    "case_id": "upbit:SAND:2026-08-24",
+    "ex": "upbit"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-08-24",
+    "days": 2,
+    "case_id": "upbit:SAND:2026-08-24",
+    "ex": "upbit"
+   }
+  },
+  {
+   "id": "korbit:SAND:2026-08-22",
+   "ex": "korbit",
+   "ex_name": "코빗",
+   "sym": "SAND",
+   "name": "샌드박스",
+   "date": "2026-08-22",
+   "title": "샌드박스(SAND) 유의촉구 안내",
+   "url": "https://www.korbit.co.kr/notice/detail?noticeId=3KxHFOZIdx8g7ZSTeIKquS",
+   "reason": "이로인해 샌드박스(SAND) 변동성 확대가 예상되므로 거래 시 특히 유의하여 주시기 바랍니다. 유의촉구 대상: 샌드박스(SAND) 유의촉구 일시: 2026년 08월 22일(토) 11:45 참고 자료 : 보안사고 의심 TX(basescan) 코빗은 투자자 보호 차원에서 투자 유의 촉구, 유의종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/12129/large/sandbox_logo.jpg?1696511971",
+   "same_ex": {
+    "status": "미지정"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-08-24",
+    "days": 2,
+    "case_id": "upbit:SAND:2026-08-24",
+    "ex": "upbit"
+   }
+  },
+  {
+   "id": "gopax:SAND:2026-08-22",
+   "ex": "gopax",
+   "ex_name": "고팍스",
+   "sym": "SAND",
+   "name": "샌드박스",
+   "date": "2026-08-22",
+   "title": "[입출금] 샌드박스(SAND) 유의촉구 및 입출금 중단 안내 (완료)",
+   "url": "https://www.gopax.co.kr/notice/2537",
+   "reason": "샌드박스(SAND)에 대해 아래와 같이 유의촉구를 안내 드립니다. 이에 샌드박스(SAND)의 가격 변동성 확대 우려가 있으므로 투자 시 주의하여 주시기 바랍니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/12129/large/sandbox_logo.jpg?1696511971",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-08-24",
+    "days": 2,
+    "case_id": "gopax:SAND:2026-08-24",
+    "ex": "gopax"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-08-24",
+    "days": 2,
+    "case_id": "upbit:SAND:2026-08-24",
+    "ex": "upbit"
+   }
+  },
+  {
+   "id": "coinone:SAND:2026-08-22",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "SAND",
+   "name": "샌드박스",
+   "date": "2026-08-22",
+   "title": "유의촉구 안내: 샌드박스(SAND)",
+   "url": "https://coinone.co.kr/info/notice/5688",
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 샌드박스(SAND)에 대해 유의촉구를 안내드립니다. 2026년 8월 22일, 언론보도 등을 통해 샌드박스(SAND)에 보안사고가 발생한 정황을 확인하였습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/12129/large/sandbox_logo.jpg?1696511971",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-08-24",
+    "days": 2,
+    "case_id": "coinone:SAND:2026-08-24",
+    "ex": "coinone"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-08-24",
+    "days": 2,
+    "case_id": "upbit:SAND:2026-08-24",
+    "ex": "upbit"
+   }
+  },
+  {
+   "id": "gopax:ZIL:2026-07-20",
+   "ex": "gopax",
+   "ex_name": "고팍스",
+   "sym": "ZIL",
+   "name": "질리카",
+   "date": "2026-07-20",
+   "title": "[공지] 질리카(ZIL) 유의촉구 안내",
+   "url": "https://www.gopax.co.kr/notice/2514",
+   "reason": "질리카(ZIL)에 대해 아래와 같이 유의촉구를 안내 드립니다. 이에 질리카(ZIL)의 가격 변동성 확대 우려가 있으므로 투자 시 주의하여 주시기 바랍니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/2687/large/Zilliqa-logo.png?1696503475",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-07-22",
+    "days": 2,
+    "case_id": "gopax:ZIL:2026-07-22",
+    "ex": "gopax"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-07-22",
+    "days": 2,
+    "case_id": "upbit:ZIL:2026-07-22",
+    "ex": "upbit"
+   }
+  },
+  {
+   "id": "upbit:HBAR:2026-07-11",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "HBAR",
+   "name": "헤데라",
+   "date": "2026-07-11",
+   "title": "헤데라(HBAR) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=6377",
+   "reason": "헤데라(HBAR)의 유의촉구 안내가 결정되었습니다. 2026년 7월 11일, 헤데라(HBAR)의 네트워크에서 자산이 유출되는 보안 문제가 발생한 정황이 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/3688/large/hbar.png?1696504364",
+   "same_ex": {
+    "status": "미지정"
+   },
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "korbit:HBAR:2026-07-11",
+   "ex": "korbit",
+   "ex_name": "코빗",
+   "sym": "HBAR",
+   "name": "헤데라",
+   "date": "2026-07-11",
+   "title": "헤데라(HBAR) 유의촉구 안내",
+   "url": "https://www.korbit.co.kr/notice/detail?noticeId=q6G4T6v6cpyHkVfIKU6wn",
+   "reason": "이로인해 헤데라(HBAR) 변동성 확대가 예상되므로 거래 시 특히 유의하여 주시기 바랍니다. 유의촉구 대상: 헤데라(HBAR) 유의촉구 일시: 2026년 07월 11일(토) 17:45 참고 자료 : Specter의 X 게시물 코빗은 투자자 보호 차원에서 투자 유의 촉구, 유의종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/3688/large/hbar.png?1696504364",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "coinone:HBAR:2026-07-11",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "HBAR",
+   "name": "헤데라",
+   "date": "2026-07-11",
+   "title": "유의촉구 안내: 헤데라(HBAR)",
+   "url": "https://coinone.co.kr/info/notice/5565",
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 헤데라(HBAR)에 대해 유의촉구를 안내드립니다. 2026년 7월 11일, 언론보도 등을 통해 헤데라(HBAR)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/3688/large/hbar.png?1696504364",
+   "same_ex": {
+    "status": "미지정"
+   },
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "gopax:H:2026-06-09",
+   "ex": "gopax",
+   "ex_name": "고팍스",
+   "sym": "H",
+   "name": "휴머니티",
+   "date": "2026-06-09",
+   "title": "[입출금] 휴머니티 (H) 유의촉구 및 입출금 서비스 중단 안내 (완료)",
+   "url": "https://www.gopax.co.kr/notice/2454",
+   "reason": "휴머니티(H)에 대해 아래와 같이 유의촉구를 안내 드립니다. 이에 휴머니티(H)의 가격 변동성 확대 우려가 있으므로 투자 시 주의하여 주시기 바랍니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/66811/large/H_tokenLogo_original.png?1750581252",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-06-09",
+    "days": 0,
+    "case_id": "gopax:H:2026-06-09",
+    "ex": "gopax"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-06-09",
+    "days": 0,
+    "case_id": "gopax:H:2026-06-09",
+    "ex": "gopax"
+   }
+  },
+  {
+   "id": "coinone:H:2026-06-09",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "H",
+   "name": "휴머니티",
+   "date": "2026-06-09",
+   "title": "유의촉구 안내: 휴머니티(H)",
+   "url": "https://coinone.co.kr/info/notice/5463",
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 휴머니티(H, Ethereum)에 대해 유의촉구를 안내드립니다. 2026년 6월 9일, 언론보도를 통해 휴머니티(H)의 해킹이 발생한 정황을 확인하였습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/66811/large/H_tokenLogo_original.png?1750581252",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-06-09",
+    "days": 0,
+    "case_id": "coinone:H:2026-06-09",
+    "ex": "coinone"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-06-09",
+    "days": 0,
+    "case_id": "gopax:H:2026-06-09",
+    "ex": "gopax"
+   }
+  },
+  {
+   "id": "korbit:GNO:2026-06-01",
+   "ex": "korbit",
+   "ex_name": "코빗",
+   "sym": "GNO",
+   "name": "노시스",
+   "date": "2026-06-01",
+   "title": "노시스(GNO) 유의촉구 안내",
+   "url": "https://www.korbit.co.kr/notice/detail?noticeId=scfg4xJYHLv7vSlQtOLBy",
+   "reason": null,
+   "logo": "https://coin-images.coingecko.com/coins/images/662/large/logo_square_simple_300px.png?1696501854",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-06-02",
+    "days": 1,
+    "case_id": "gopax:GNO:2026-06-02",
+    "ex": "gopax"
+   }
+  },
+  {
+   "id": "gopax:GNO:2026-06-01",
+   "ex": "gopax",
+   "ex_name": "고팍스",
+   "sym": "GNO",
+   "name": "노시스",
+   "date": "2026-06-01",
+   "title": "[입출금] 노시스(GNO) 유의촉구 및 입출금 서비스 중단 안내 (완료)",
+   "url": "https://www.gopax.co.kr/notice/2448",
+   "reason": "노시스(GNO)에 대해 아래와 같이 유의촉구 및 입출금 중단을 안내 드립니다. 이에 노시스(GNO)의 가격 변동성 확대 우려가 있으므로 투자 시 주의하여 주시기 바랍니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/662/large/logo_square_simple_300px.png?1696501854",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-06-02",
+    "days": 1,
+    "case_id": "gopax:GNO:2026-06-02",
+    "ex": "gopax"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-06-02",
+    "days": 1,
+    "case_id": "gopax:GNO:2026-06-02",
+    "ex": "gopax"
+   }
+  },
+  {
+   "id": "coinone:MAPO:2026-05-21",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "MAPO",
+   "name": "맵 프로토콜",
+   "date": "2026-05-21",
+   "title": "유의촉구 안내: 맵 프로토콜(MAPO)",
+   "url": "https://coinone.co.kr/info/notice/5418",
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 맵 프로토콜(MAPO)에 대해 유의촉구를 안내드립니다. 2026년 5월 21일, 언론보도 등을 통해 맵 프로토콜(MAPO)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/10085/large/500*500.png",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-05-21",
+    "days": 0,
+    "case_id": "coinone:MAPO:2026-05-21",
+    "ex": "coinone"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-05-21",
+    "days": 0,
+    "case_id": "coinone:MAPO:2026-05-21",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "korbit:RUNE:2026-05-15",
+   "ex": "korbit",
+   "ex_name": "코빗",
+   "sym": "RUNE",
+   "name": "토르체인",
+   "date": "2026-05-15",
+   "title": "토르체인(RUNE) 유의촉구 안내",
+   "url": "https://www.korbit.co.kr/notice/detail?noticeId=7kO9YXBPabIWZLYhh9a55l",
+   "reason": "토르체인(RUNE)은 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구가 결정되었습니다. 토르체인(RUNE)에서 보안사고로 의심되는 정황이 발견되었습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-05-18",
+    "days": 3,
+    "case_id": "coinone:RUNE:2026-05-18",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "coinone:RUNE:2026-05-15",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "RUNE",
+   "name": "토르체인",
+   "date": "2026-05-15",
+   "title": "유의촉구 안내: 토르체인(RUNE)",
+   "url": "https://coinone.co.kr/info/notice/5406",
+   "reason": "토르체인(RUNE, THORchain)은 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 5월 15일, 언론보도를 통해 토르체인(RUNE)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-05-18",
+    "days": 3,
+    "case_id": "coinone:RUNE:2026-05-18",
+    "ex": "coinone"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-05-18",
+    "days": 3,
+    "case_id": "coinone:RUNE:2026-05-18",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "coinone:ACX:2026-05-07",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "ACX",
+   "name": "어크로스 프로토콜",
+   "date": "2026-05-07",
+   "title": "유의촉구 안내: 어크로스 프로토콜(ACX)",
+   "url": "https://coinone.co.kr/info/notice/5380",
+   "reason": "어크로스 프로토콜(ACX)은 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 어크로스 프로토콜 팀은 기존 DAO 구조 전환 및 ACX 보유자 대상 지분 교환 방안을 주요 안건으로 한 거버넌스 프로포절을 공개한 뒤, 2026년 3월 31일부터 4월 7일까지 커뮤니티 투표를 진행하였으며, 해당 안건은 통과되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/28161/large/across-200x200.png?1696527165",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-09-21",
+    "days": 137,
+    "case_id": "coinone:ACX:2026-09-21",
+    "ex": "coinone"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-09-21",
+    "days": 137,
+    "case_id": "coinone:ACX:2026-09-21",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "gopax:RIVER:2026-04-20",
+   "ex": "gopax",
+   "ex_name": "고팍스",
+   "sym": "RIVER",
+   "name": "리버",
+   "date": "2026-04-20",
+   "title": "[공지] 레이브다오(RAVE), 리버(RIVER) 유의촉구 안내",
+   "url": "https://www.gopax.co.kr/notice/2412",
+   "reason": "레이브다오(RAVE), 리버(RIVER)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구가 결정되었습니다. 이에 해당 가상자산의 가격 변동성 확대 우려가 있으므로 투자 시 주의하여 주시기 바랍니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/69318/large/river-token.png?1758523089",
+   "same_ex": {
+    "status": "미지정"
+   },
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "gopax:RAVE:2026-04-20",
+   "ex": "gopax",
+   "ex_name": "고팍스",
+   "sym": "RAVE",
+   "name": "레이브다오",
+   "date": "2026-04-20",
+   "title": "[공지] 레이브다오(RAVE), 리버(RIVER) 유의촉구 안내",
+   "url": "https://www.gopax.co.kr/notice/2412",
+   "reason": "레이브다오(RAVE), 리버(RIVER)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구가 결정되었습니다. 이에 해당 가상자산의 가격 변동성 확대 우려가 있으므로 투자 시 주의하여 주시기 바랍니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "미지정"
+   },
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "coinone:RIVER:2026-04-20",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "RIVER",
+   "name": "리버",
+   "date": "2026-04-20",
+   "title": "유의촉구 안내: 엠와이엑스 파이낸스(MYX), 리버(RIVER)",
+   "url": "https://coinone.co.kr/info/notice/5335",
+   "reason": "엠와이엑스 파이낸스(MYX), 리버(RIVER)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 4월 20일, 엠와이엑스 파이낸스(MYX), 리버(RIVER) 가상자산과 관련된 부정적인 언론보도가 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/69318/large/river-token.png?1758523089",
+   "same_ex": {
+    "status": "미지정"
+   },
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "coinone:MYX:2026-04-20",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "MYX",
+   "name": "엠와이엑스 파이낸스",
+   "date": "2026-04-20",
+   "title": "유의촉구 안내: 엠와이엑스 파이낸스(MYX), 리버(RIVER)",
+   "url": "https://coinone.co.kr/info/notice/5335",
+   "reason": "엠와이엑스 파이낸스(MYX), 리버(RIVER)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 4월 20일, 엠와이엑스 파이낸스(MYX), 리버(RIVER) 가상자산과 관련된 부정적인 언론보도가 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/55506/large/myx.jpg",
+   "same_ex": {
+    "status": "미지정"
+   },
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "upbit:KERNEL:2026-04-19",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "KERNEL",
+   "name": "커널다오",
+   "date": "2026-04-19",
+   "title": "커널다오(KERNEL) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=6152",
+   "reason": "커널다오(KERNEL) 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 4월 19일, 커널다오(KERNEL)의 프로덕트 중 하나인 Kelp 플랫폼과 관련하여 rsETH가 유출되는 보안 문제가 발생한 정황이 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/54326/large/Kernel_token_logo_2x.png",
+   "same_ex": {
+    "status": "미지정"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-04-20",
+    "days": 1,
+    "case_id": "coinone:KERNEL:2026-04-20",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "coinone:KERNEL:2026-04-19",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "KERNEL",
+   "name": "커널 다오",
+   "date": "2026-04-19",
+   "title": "유의촉구 안내: KERNEL",
+   "url": "https://coinone.co.kr/info/notice/5332",
+   "reason": "커널다오(KERNEL)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 4월 19일, 커널다오(KERNEL)의 프로덕트 중 하나인 Kelp에서 보안 이슈가 발생한 정황이 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/54326/large/Kernel_token_logo_2x.png",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-04-20",
+    "days": 1,
+    "case_id": "coinone:KERNEL:2026-04-20",
+    "ex": "coinone"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-04-20",
+    "days": 1,
+    "case_id": "coinone:KERNEL:2026-04-20",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "upbit:DOT:2026-04-13",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "DOT",
+   "name": "폴카닷",
+   "date": "2026-04-13",
+   "title": "폴카닷(DOT) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=6137",
+   "reason": "폴카닷(DOT)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 4월 13일, 폴카닷(DOT)의 보안 문제가 발생한 정황이 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/12171/large/polkadot.jpg?1766533446",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-04-13",
+    "days": 0,
+    "case_id": "coinone:DOT:2026-04-13",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "coinone:DOT:2026-04-13",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "DOT",
+   "name": "폴카닷",
+   "date": "2026-04-13",
+   "title": "유의촉구 안내: 폴카닷(DOT)",
+   "url": "https://coinone.co.kr/info/notice/5315",
+   "reason": "폴카닷(DOT)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 4월 13일, 언론보도를 통해 폴카닷(DOT)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/12171/large/polkadot.jpg?1766533446",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-04-13",
+    "days": 0,
+    "case_id": "coinone:DOT:2026-04-13",
+    "ex": "coinone"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-04-13",
+    "days": 0,
+    "case_id": "coinone:DOT:2026-04-13",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "upbit:DRIFT:2026-04-02",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "DRIFT",
+   "name": "드리프트",
+   "date": "2026-04-02",
+   "title": "드리프트(DRIFT) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=6113",
+   "reason": "드리프트(DRIFT)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 4월 2일, 드리프트(DRIFT)의 보안 문제가 발생한 정황이 확인되었습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-04-02",
+    "days": 0,
+    "case_id": "coinone:DRIFT:2026-04-02",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "coinone:DRIFT:2026-04-02",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "DRIFT",
+   "name": "드리프트",
+   "date": "2026-04-02",
+   "title": "유의촉구 안내: DRIFT",
+   "url": "https://coinone.co.kr/info/notice/5277",
+   "reason": "드리프트(DRIFT)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 4월 2일, 드리프트(DRIFT)에서 보안 이슈가 발생한 정황이 확인되었습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-04-02",
+    "days": 0,
+    "case_id": "coinone:DRIFT:2026-04-02",
+    "ex": "coinone"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-04-02",
+    "days": 0,
+    "case_id": "coinone:DRIFT:2026-04-02",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "upbit:RESOLV:2026-03-22",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "RESOLV",
+   "name": "리졸브",
+   "date": "2026-03-22",
+   "title": "리졸브(RESOLV) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=6081",
+   "reason": "리졸브(RESOLV)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 3월 22일, 리졸브(RESOLV)의 스테이블코인인 USR과 관련된 보안 문제가 발생한 정황이 확인되었습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "upbit:IOTX:2026-02-21",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "IOTX",
+   "name": "아이오텍스",
+   "date": "2026-02-21",
+   "title": "아이오텍스(IOTX) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=6029",
+   "reason": "아이오텍스(IOTX)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 2월 21일, 아이오텍스(IOTX)의 개인키와 관련된 보안 문제가 발생한 정황이 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/3334/large/20250731-171811.png?1754021073",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-02-23",
+    "days": 2,
+    "case_id": "coinone:IOTX:2026-02-23",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "coinone:IOTX:2026-02-21",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "IOTX",
+   "name": "아이오텍스",
+   "date": "2026-02-21",
+   "title": "유의촉구 안내: IOTX",
+   "url": "https://coinone.co.kr/info/notice/5165",
+   "reason": "아이오텍스(IOTX)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 2월 21일, 아이오텍스(IOTX)에서 보안 이슈가 발생한 정황이 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/3334/large/20250731-171811.png?1754021073",
+   "same_ex": {
+    "status": "지정",
+    "date": "2026-02-23",
+    "days": 2,
+    "case_id": "coinone:IOTX:2026-02-23",
+    "ex": "coinone"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-02-23",
+    "days": 2,
+    "case_id": "coinone:IOTX:2026-02-23",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "upbit:LWA:2026-02-06",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "LWA",
+   "name": "루미웨이브",
+   "date": "2026-02-06",
+   "title": "루미웨이브(LWA) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=5998",
+   "reason": "루미웨이브(LWA)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 루미웨이브 팀은 메인넷 전환 및 LWP로의 생태계 확장과 관련된 1차 거버넌스 프로포절을 공지한 후, 2026년 1월 21일부터 2026년 1월 27일까지 커뮤니티 투표를 진행하였으며, 해당 프로포절은 통과되었습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "coinone:LWA:2026-02-06",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "LWA",
+   "name": "루미웨이브",
+   "date": "2026-02-06",
+   "title": "유의촉구 안내: 루미웨이브(LWA)",
+   "url": "https://coinone.co.kr/info/notice/5125",
+   "reason": "루미웨이브(LWA)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 루미웨이브팀은 메인넷 전환 및 LWP 기반 생태계 확장을 주요 안건으로 한 1차 거버넌스 프로포절을 공개한 뒤, 2026년 1월 21일부터 27일까지 커뮤니티 투표를 진행하였으며, 해당 안건은 통과되었습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "미지정"
+   },
+   "any_ex": {
+    "status": "미지정"
+   }
+  },
+  {
+   "id": "upbit:FLOW:2025-12-27",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "FLOW",
+   "name": "플로우",
+   "date": "2025-12-27",
+   "title": "플로우(FLOW) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=5890",
+   "reason": "플로우(FLOW)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 12월 27일, 플로우(FLOW)의 메인넷에서 보안 문제가 발생한 정황이 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/13446/large/5f6294c0c7a8cda55cb1c936_Flow_Wordmark.png?1696513210",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2025-12-29",
+    "days": 2,
+    "case_id": "coinone:FLOW:2025-12-29",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "coinone:FLOW:2025-12-27",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "FLOW",
+   "name": "플로우",
+   "date": "2025-12-27",
+   "title": "유의촉구 안내: 플로우(FLOW)",
+   "url": "https://coinone.co.kr/info/notice/5006",
+   "reason": "플로우(FLOW)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 12월 27일, 플로우(FLOW)의 메인넷에서 보안이슈가 발생한 정황이 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/13446/large/5f6294c0c7a8cda55cb1c936_Flow_Wordmark.png?1696513210",
+   "same_ex": {
+    "status": "지정",
+    "date": "2025-12-29",
+    "days": 2,
+    "case_id": "coinone:FLOW:2025-12-29",
+    "ex": "coinone"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2025-12-29",
+    "days": 2,
+    "case_id": "coinone:FLOW:2025-12-29",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "coinone:TWT:2025-12-26",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "TWT",
+   "name": "트러스트 월렛 토큰",
+   "date": "2025-12-26",
+   "title": "유의촉구 안내: 트러스트 월렛 토큰(TWT)",
+   "url": "https://coinone.co.kr/info/notice/5001",
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 트러스트 월렛 토큰(TWT)에 대해 유의촉구를 안내드립니다. - 참고 자료 : TWT 재단 공지사항 2025년 12월 26일, 재단 공식 커뮤니티를 통해 Trust Wallet 서비스에 보안 취약점이 발생했다는 정황이 확인되었습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "지정",
+    "date": "2025-12-30",
+    "days": 4,
+    "case_id": "coinone:TWT:2025-12-30",
+    "ex": "coinone"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2025-12-30",
+    "days": 4,
+    "case_id": "coinone:TWT:2025-12-30",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "coinone:AI16Z:2025-12-03",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "AI16Z",
+   "name": "에이아이식스틴즈",
+   "date": "2025-12-03",
+   "title": "유의촉구 안내: 에이아이식스틴즈(AI16Z)",
+   "url": "https://coinone.co.kr/info/notice/4913",
+   "reason": "에이아이식스틴즈(AI16Z)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 에이아이식스틴즈(AI16Z)는 ElizaOS 리브랜딩 및 토큰 스왑(1 AI16Z : 6 ELIZAOS) 계획을 발표하였으나, 스냅샷 기준 시점(2025년 11월 11일 20:40 (KST))을 적시에 공시하지 않았으며 해당 시점 이후의 물량에 대한 토큰스왑 지원 여부에 대해서도 명확한 입장이 확인되지 않는 등 이용자 피해가 우려됩니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "지정",
+    "date": "2025-12-24",
+    "days": 21,
+    "case_id": "coinone:AI16Z:2025-12-24",
+    "ex": "coinone"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2025-12-24",
+    "days": 21,
+    "case_id": "coinone:AI16Z:2025-12-24",
+    "ex": "coinone"
+   }
+  },
+  {
+   "id": "coinone:MASA:2025-11-19",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "MASA",
+   "name": "마사",
+   "date": "2025-11-19",
+   "title": "유의촉구 안내: MASA",
+   "url": "https://coinone.co.kr/info/notice/4852",
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 마사(MASA)에 대해 유의촉구를 안내드립니다. 2025년 9월 17일, 마사(MASA)는 공식 X를 통해 Gopher AI(GOAI)로의 리브랜딩을 발표하였습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "coinone:BAL:2025-11-03",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "BAL",
+   "name": null,
+   "date": "2025-11-03",
+   "title": "유의촉구 안내: BAL",
+   "url": "https://coinone.co.kr/info/notice/4783",
+   "reason": "밸런서(BAL)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 11월 3일, 언론보도를 통해 디파이 프로토콜 밸런서(BAL)가 익스플로잇(취약점 공격)에 노출된 것으로 추정되는 정황을 확인하였습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "coinone:UXLINK:2025-09-23",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "UXLINK",
+   "name": null,
+   "date": "2025-09-23",
+   "title": "유의촉구 안내: UXLINK",
+   "url": "https://coinone.co.kr/info/notice/4616",
+   "reason": "' 거래유의 종목 지정 및 거래지원 종료 정책 '에 따라, 유엑스링크(UXLINK)에 대해 유의촉구를 안내드립니다. 2025년 9월 22일, 유엑스링크(UXLINK)에서 보안 이슈가 발생한 정황이 확인됩니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "coinone:YALA:2025-09-14",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "YALA",
+   "name": "얄라",
+   "date": "2025-09-14",
+   "title": "유의촉구 안내: YALA",
+   "url": "https://coinone.co.kr/info/notice/4576",
+   "reason": "' 거래유의 종목 지정 및 거래지원 종료 정책 '에 따라, 얄라(YALA)에 대해 유의촉구를 안내드립니다. 2025년 9월 14일, 얄라(YALA)에서 보안 이슈가 발생한 정황이 확인되며 얄라(YALA)의 스테이블코인 YU 가격 디페깅이 발생하는 등 이용자 피해가 우려됩니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "coinone:S:2025-09-03",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "S",
+   "name": null,
+   "date": "2025-09-03",
+   "title": "유의촉구 안내: S",
+   "url": "https://coinone.co.kr/info/notice/4529",
+   "reason": "' 거래유의 종목 지정 및 거래지원 종료 정책 '에 따라, 소닉(S)에 대해 유의촉구를 안내드립니다. 소닉(S)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/38108/large/200x200_Sonic_Logo.png?1734679256",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "upbit:ZRO:2025-08-25",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "ZRO",
+   "name": "레이어제로",
+   "date": "2025-08-25",
+   "title": "스타게이트파이낸스(STG), 레이어제로(ZRO) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=5448",
+   "reason": "스타게이트파이낸스(STG), 레이어제로(ZRO)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의 촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/28206/large/ftxG9_TJ_400x400.jpeg?1696527208",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "upbit:STG:2025-08-25",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "STG",
+   "name": "스타게이트파이낸스",
+   "date": "2025-08-25",
+   "title": "스타게이트파이낸스(STG), 레이어제로(ZRO) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=5448",
+   "reason": "스타게이트파이낸스(STG), 레이어제로(ZRO)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의 촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "coinone:ZRO:2025-08-25",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "ZRO",
+   "name": null,
+   "date": "2025-08-25",
+   "title": "유의촉구 안내: ZRO, STG",
+   "url": "https://coinone.co.kr/info/notice/4491",
+   "reason": "레이어제로(ZRO) 및 스타게이트 파이낸스(STG)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 8월 24일, 레이어제로(ZRO)는 거버넌스 투표를 통해 스타게이트 파이낸스 (STG) 인수를 결정하였습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/28206/large/ftxG9_TJ_400x400.jpeg?1696527208",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "coinone:STG:2025-08-25",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "STG",
+   "name": null,
+   "date": "2025-08-25",
+   "title": "유의촉구 안내: ZRO, STG",
+   "url": "https://coinone.co.kr/info/notice/4491",
+   "reason": "레이어제로(ZRO) 및 스타게이트 파이낸스(STG)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 8월 24일, 레이어제로(ZRO)는 거버넌스 투표를 통해 스타게이트 파이낸스 (STG) 인수를 결정하였습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "coinone:WOO:2025-07-25",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "WOO",
+   "name": null,
+   "date": "2025-07-25",
+   "title": "유의촉구 안내: WOO",
+   "url": "https://coinone.co.kr/info/notice/4367",
+   "reason": "우(WOO)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 7월 25일, 우(WOO)에서 비정상적인 활동 등 보안 이슈가 발생한 정황이 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/12921/large/WOO_token_transparent_200x200.png?1792544663",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "coinone:ZKJ:2025-06-16",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "ZKJ",
+   "name": null,
+   "date": "2025-06-16",
+   "title": "유의촉구 안내: ZKJ",
+   "url": "https://coinone.co.kr/info/notice/4174",
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 폴리헤데라 네트워크(ZKJ)에 대해 유의촉구를 안내드립니다. 2025년 6월 15일, 폴리헤데라 네트워크(ZKJ)의 급격한 가격 하락이 발생하였습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "coinone:ALEX:2025-06-06",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "ALEX",
+   "name": null,
+   "date": "2025-06-06",
+   "title": "유의촉구 안내: ALEX",
+   "url": "https://coinone.co.kr/info/notice/4132",
+   "reason": "' 거래유의 종목 지정 및 거래지원 종료정책 '에 따라, 알렉스(ALEX)에 대해 유의촉구를 안내드립니다. 2025년 6월 6일, 알렉스(ALEX)에서 비정상적인 활동 등 보안 이슈가 발생한 정황이 확인되었습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "upbit:CKB:2025-06-02",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "CKB",
+   "name": "너보스",
+   "date": "2025-06-02",
+   "title": "너보스(CKB) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=5193",
+   "reason": "너보스(CKB)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 6월 2일, 너보스(CKB)는 생태계 내의 브릿지를 통해 자산이 해킹된 정황이 발견되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/9566/large/Nervos_White.png?1696509646",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "coinone:CKB:2025-06-02",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "CKB",
+   "name": null,
+   "date": "2025-06-02",
+   "title": "유의촉구 안내: CKB",
+   "url": "https://coinone.co.kr/info/notice/4112",
+   "reason": "너보스(CKB)는 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 6월 2일, 너보스(CKB) 생태계의 브릿지를 통해 자산이 해킹된 정황이 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/9566/large/Nervos_White.png?1696509646",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "coinone:CETUS:2025-05-22",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "CETUS",
+   "name": null,
+   "date": "2025-05-22",
+   "title": "유의촉구 안내: CETUS",
+   "url": "https://coinone.co.kr/info/notice/4072",
+   "reason": "' 거래유의 종목 지정 및 거래지원 종료정책 '에 따라, 세터스(CETUS)에 대해 유의촉구를 안내드립니다. 2025년 5월 22일, 세터스(CETUS)의 유동성 공급자(LP) 관련 풀에서 자산이 유출되고 있는 정황이 확인되었습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "coinone:HPO:2025-04-25",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "HPO",
+   "name": null,
+   "date": "2025-04-25",
+   "title": "유의촉구 안내: HPO",
+   "url": "https://coinone.co.kr/info/notice/3970",
+   "reason": "히포크랏(HPO)은 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 히포크랏(HPO)은 최근 거버넌스 제안을 통해, 메인넷 전환과 동시에 HPO 토큰을 향후 6년간 최대 2,033,876,762개(현재 대비 약 84% 증가)까지 발행할 수 있도록 계획하고 있음을 확인하였습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "coinone:ZK:2025-04-15",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "ZK",
+   "name": null,
+   "date": "2025-04-15",
+   "title": "유의촉구 안내: ZK",
+   "url": "https://coinone.co.kr/info/notice/3937",
+   "reason": "지케이싱크(ZK)는 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 4월 15일 지케이싱크(ZK) 공식 커뮤니티 공지를 통해, 관리자 지갑이 해킹되어 약 500만 달러 상당의 에어드랍 예정이었던 지케이싱크(ZK)가 탈취된 정황이 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/38043/large/ZKTokenBlack.png?1718614502",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "upbit:AQT:2025-04-09",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "AQT",
+   "name": "알파쿼크",
+   "date": "2025-04-09",
+   "title": "아르고(AERGO), 알파쿼크(AQT) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=5026",
+   "reason": "아르고(AERGO), 알파쿼크(AQT)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의 촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/12872/large/alpha_quark_logo.png",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "upbit:AERGO:2025-04-09",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "AERGO",
+   "name": "아르고",
+   "date": "2025-04-09",
+   "title": "아르고(AERGO), 알파쿼크(AQT) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=5026",
+   "reason": "아르고(AERGO), 알파쿼크(AQT)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의 촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/4490/large/aergo.png",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "upbit:CRO:2025-03-20",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "CRO",
+   "name": "크로노스",
+   "date": "2025-03-20",
+   "title": "크로노스(CRO) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=4970",
+   "reason": "크로노스(CRO)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의 촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/7310/large/CRO.png?1794186148",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "coinone:CRO:2025-03-20",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "CRO",
+   "name": null,
+   "date": "2025-03-20",
+   "title": "유의촉구 안내: CRO",
+   "url": "https://coinone.co.kr/info/notice/3861",
+   "reason": "*업데이트 내용 (2025년 3월 24일(월) 12:18 (KST) 기준) - 유통 일정 관련 세부 내용 추가하였습니다. 크로노스(CRO)는 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/7310/large/CRO.png?1794186148",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "upbit:HIFI:2025-03-19",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "HIFI",
+   "name": "하이파이",
+   "date": "2025-03-19",
+   "title": "하이파이(HIFI) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=4962",
+   "reason": "하이파이(HIFI)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의 촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "coinone:HIFI:2025-03-19",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "HIFI",
+   "name": null,
+   "date": "2025-03-19",
+   "title": "유의촉구 안내: HIFI",
+   "url": "https://coinone.co.kr/info/notice/3855",
+   "reason": "하이파이(HIFI)는 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 3월 18일, 하이파이(HIFI)는 거버넌스 투표를 통해 하이파이의 발행주체 및 운영주체인 Mainframe Group, Inc.에 2,500만 HIFI를 추가 발행하여 분배하기로 결정하였으며, 그에 따라 HIFI의 총 발행량은 최대 발행량 기준 146,250,000 HIFI에서 최대 171,250,000 HIFI로 증가할 것으로 확인됩니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "coinone:BTG:2025-01-23",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "BTG",
+   "name": null,
+   "date": "2025-01-23",
+   "title": "유의촉구 안내: BTG",
+   "url": "https://coinone.co.kr/info/notice/3725",
+   "reason": "비트코인 골드(BTG)는 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 최근 비트코인 골드(BTG)의 초기 핵심인력으로 알려진 인물 중 한 명이 비트코인 골드(BTG)를 비트코인으로 다시 합치겠다(merge back)는 내용으로 여러 커뮤니티에서 활동중인 것으로 알려졌습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "upbit:IOST:2025-01-13",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "IOST",
+   "name": "아이오에스티",
+   "date": "2025-01-13",
+   "title": "아이오에스티(IOST) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=4789",
+   "reason": "아이오에스티(IOST)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의 촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/2523/large/IOST.png",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "coinone:IOST:2025-01-13",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "IOST",
+   "name": null,
+   "date": "2025-01-13",
+   "title": "유의촉구 안내: IOST",
+   "url": "https://coinone.co.kr/info/notice/3695",
+   "reason": "아이오에스티(IOST)는 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 아이오에스티(IOST)의 리브랜딩(IOST3.0 Strategic Evolution) 안이 가결되어 향후 총 발행량과 유통량 및 사업계획의 변화가 예정되어 있습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/2523/large/IOST.png",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "upbit:BOUNTY:2024-12-27",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "BOUNTY",
+   "name": "체인바운티",
+   "date": "2024-12-27",
+   "title": "프로젝트 이슈에 따른 체인바운티(BOUNTY) 입출금 일시 중단 및 투자 유의 촉구 안내 (완료)",
+   "url": "https://www.upbit.com/service_center/notice?id=4731",
+   "reason": "> 업데이트 일자 : 2024-12-27 16:00 체인바운티(BOUNTY) 토큰 마이그레이션 관련 보안 취약점에 대한 점검 조치가 확인되어 입출금 서비스를 재개합니다. BOUNTY 측에서 진행한 보안취약점 관련 조치사항은 해당 프로젝트에서 진행한 안내사항을 참고하여 주시기 바랍니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/3369/large/Chainbounty_logomark_256px.png",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "upbit:STMX:2024-11-19",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "STMX",
+   "name": "스톰엑스",
+   "date": "2024-11-19",
+   "title": "스톰엑스(STMX) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=4653",
+   "reason": "스톰엑스(STMX)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "coinone:AARK:2024-10-26",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "AARK",
+   "name": null,
+   "date": "2024-10-26",
+   "title": "유의촉구 안내 : AARK",
+   "url": "https://coinone.co.kr/info/notice/3473",
+   "reason": "' 거래유의 종목 지정 및 거래지원 종료 정책 '에 따라, 아크(AARK)에 대해 유의촉구를 안내드립니다. 2024년 10월 25일, 아크(AARK) 관련 보안이슈가 발생한 정황이 확인되었습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "coinone:RDNT:2024-10-17",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "RDNT",
+   "name": null,
+   "date": "2024-10-17",
+   "title": "유의촉구 안내: RDNT",
+   "url": "https://coinone.co.kr/info/notice/3451",
+   "reason": "2024년 10월 17일, 라디언트 캐피탈(RDNT) 관련 보안이슈가 발생한 정황이 확인되었습니다. 이에, 고객님들께서는 라디언트 캐피탈(RDNT) 투자시 가격 변동성 확대 우려에 주의하여 주시기 바랍니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "coinone:RON:2024-08-06",
+   "ex": "coinone",
+   "ex_name": "코인원",
+   "sym": "RON",
+   "name": null,
+   "date": "2024-08-06",
+   "title": "유의촉구 안내: RON",
+   "url": "https://coinone.co.kr/info/notice/3289",
+   "reason": "로닌(RON)은 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2024년 8월 6일, 로닌(RON)의 공식 커뮤니티 공지를 통해 로닌 브릿지가 MEV 익스플로잇 공격을 받은 정황을 확인하여 해당 브릿지가 일시적으로 중단되었음을 확인하였습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/20009/large/photo_2024-04-06_22-52-24.jpg?1712415367",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "upbit:STX:2024-05-16",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "STX",
+   "name": "스택스",
+   "date": "2024-05-16",
+   "title": "스택스(STX) 투자 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=4215",
+   "reason": "스택스 생태계의 디앱(dApp) 프라이빗 키 탈취로 인해 해당 디앱 관리하에 있던 스택스(STX)가 해커에게로 이동한 정황을 확인하였습니다. - 참고 : [스택스 생태계 디앱 트위터 링크](https://twitter.com/alexlabbtc/status/1791017896010789011?t=cc8wUIwvlo8aguR29xqoRw) 디지털 자산 거래소 공동협의체(DAXA) 회원사들은 투자자 보호 차원에서 투자 유의/주의 촉구, 유의/경고종목 지정, 거래지원…",
+   "logo": "https://coin-images.coingecko.com/coins/images/2069/large/Stacks_Logo_png.png?1709979332",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "upbit:OGN:2024-04-25",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "OGN",
+   "name": "오리진프로토콜",
+   "date": "2024-04-25",
+   "title": "오리진프로토콜(OGN) 투자 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=4178",
+   "reason": "오리진프로토콜(OGN)은 디지털 자산 거래소 공동협의체(DAXA)에 의하여 투자 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 투자 유의/주의 촉구, 유의/경고 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/3296/large/op.jpg",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "upbit:OCEAN:2024-04-25",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "OCEAN",
+   "name": "오션프로토콜",
+   "date": "2024-04-25",
+   "title": "오션프로토콜(OCEAN) 투자 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=4179",
+   "reason": "오션프로토콜(OCEAN)은 디지털 자산 거래소 공동협의체(DAXA)에 의하여 투자 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 투자 유의/주의 촉구, 유의/경고 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "upbit:LSK:2024-04-25",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "LSK",
+   "name": "리스크",
+   "date": "2024-04-25",
+   "title": "리스크(LSK) 네트워크 전환 및 투자 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=4181",
+   "reason": "> 업데이트 일자 : 2024-05-13 17:40 프로젝트 팀 요청에 따라 공지사항 내 네트워크 전환과 관련한 표현이 일부 수정되었습니다. 네트워크 전환과 관련한 표현 외에 마이그레이션 세부 사항, 추가 발행량 등에 관한 내용은 변경되지 않았으니, 이 점 참고 바랍니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/385/large/LSK-logo.png",
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  },
+  {
+   "id": "upbit:CRE:2024-04-25",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "CRE",
+   "name": "캐리프로토콜",
+   "date": "2024-04-25",
+   "title": "캐리프로토콜(CRE) 투자 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=4180",
+   "reason": "캐리프로토콜(CRE) 디지털 자산에 대해서 투자 유의를 촉구드립니다. *고객님의 안전한 자산보관을 위해 업비트는 소통 결과와 무관하게 캐리프로토콜(CRE)에 대해 필요한 토큰 스왑을 지원해드릴 예정입니다.",
+   "logo": null,
+   "same_ex": {
+    "status": "범위밖"
+   },
+   "any_ex": {
+    "status": "범위밖"
+   }
+  }
+ ],
+ "notices": {
+  "https://www.upbit.com/service_center/notice?id=6856": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=6856",
+   "title": "에이프코인(APE) 유의 촉구 안내",
+   "date": "2026-12-03",
+   "coins": [
+    {
+     "sym": "APE",
+     "name": "에이프코인"
+    }
+   ],
+   "reason": "에이프코인(APE)에 대한 거래 유의 촉구를 안내드립니다. 2026년 12월 3일, 에이프코인(APE)의 크로스체인 브리지에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=6808": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=6808",
+   "title": "사이버(CYBER) 유의 촉구 안내",
+   "date": "2026-11-22",
+   "coins": [
+    {
+     "sym": "CYBER",
+     "name": "사이버"
+    }
+   ],
+   "reason": "사이버(CYBER)에 대한 거래 유의 촉구를 안내드립니다. 2026년 11월 22일, 사이버(CYBER)에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=6783": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=6783",
+   "title": "라이터(LIT) 유의 촉구 안내",
+   "date": "2026-11-16",
+   "coins": [
+    {
+     "sym": "LIT",
+     "name": "라이터"
+    }
+   ],
+   "reason": "라이터(LIT)에 대한 거래 유의 촉구를 안내드립니다. 2026년 11월 16일, 라이터(LIT)에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=6777": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=6777",
+   "title": "카바(KAVA) 유의 촉구 안내",
+   "date": "2026-11-14",
+   "coins": [
+    {
+     "sym": "KAVA",
+     "name": "카바"
+    }
+   ],
+   "reason": "카바(KAVA)에 대한 거래 유의 촉구를 안내드립니다. 2026년 11월 14일, 카바(KAVA) 체인에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=6699": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=6699",
+   "title": "이니시아(INIT) 유의 촉구 안내",
+   "date": "2026-10-24",
+   "coins": [
+    {
+     "sym": "INIT",
+     "name": "이니시아"
+    }
+   ],
+   "reason": "이니시아(INIT)에 대한 거래 유의 촉구를 안내드립니다. 2026년 10월 24일, 이니시아(INIT) 체인에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=6694": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=6694",
+   "title": "왁스(WAXP) 유의 촉구 안내",
+   "date": "2026-10-22",
+   "coins": [
+    {
+     "sym": "WAXP",
+     "name": "왁스"
+    }
+   ],
+   "reason": "왁스(WAXP)에 대한 거래 유의 촉구를 안내드립니다. 2026년 10월 22일, 왁스(WAXP) 멀티체인 브리지에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=6500": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=6500",
+   "title": "샌드박스(SAND) 유의 촉구 안내",
+   "date": "2026-08-22",
+   "coins": [
+    {
+     "sym": "SAND",
+     "name": "샌드박스"
+    }
+   ],
+   "reason": "샌드박스(SAND)에 대한 거래 유의 촉구를 안내드립니다. 2026년 8월 22일, 샌드박스(SAND) 네트워크에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=6377": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=6377",
+   "title": "헤데라(HBAR) 유의 촉구 안내",
+   "date": "2026-07-11",
+   "coins": [
+    {
+     "sym": "HBAR",
+     "name": "헤데라"
+    }
+   ],
+   "reason": "헤데라(HBAR)의 유의촉구 안내가 결정되었습니다. 2026년 7월 11일, 헤데라(HBAR)의 네트워크에서 자산이 유출되는 보안 문제가 발생한 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=6152": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=6152",
+   "title": "커널다오(KERNEL) 유의 촉구 안내",
+   "date": "2026-04-19",
+   "coins": [
+    {
+     "sym": "KERNEL",
+     "name": "커널다오"
+    }
+   ],
+   "reason": "커널다오(KERNEL) 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 4월 19일, 커널다오(KERNEL)의 프로덕트 중 하나인 Kelp 플랫폼과 관련하여 rsETH가 유출되는 보안 문제가 발생한 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=6137": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=6137",
+   "title": "폴카닷(DOT) 유의 촉구 안내",
+   "date": "2026-04-13",
+   "coins": [
+    {
+     "sym": "DOT",
+     "name": "폴카닷"
+    }
+   ],
+   "reason": "폴카닷(DOT)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 4월 13일, 폴카닷(DOT)의 보안 문제가 발생한 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=6113": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=6113",
+   "title": "드리프트(DRIFT) 유의 촉구 안내",
+   "date": "2026-04-02",
+   "coins": [
+    {
+     "sym": "DRIFT",
+     "name": "드리프트"
+    }
+   ],
+   "reason": "드리프트(DRIFT)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 4월 2일, 드리프트(DRIFT)의 보안 문제가 발생한 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=6081": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=6081",
+   "title": "리졸브(RESOLV) 유의 촉구 안내",
+   "date": "2026-03-22",
+   "coins": [
+    {
+     "sym": "RESOLV",
+     "name": "리졸브"
+    }
+   ],
+   "reason": "리졸브(RESOLV)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 3월 22일, 리졸브(RESOLV)의 스테이블코인인 USR과 관련된 보안 문제가 발생한 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=6029": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=6029",
+   "title": "아이오텍스(IOTX) 유의 촉구 안내",
+   "date": "2026-02-21",
+   "coins": [
+    {
+     "sym": "IOTX",
+     "name": "아이오텍스"
+    }
+   ],
+   "reason": "아이오텍스(IOTX)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 2월 21일, 아이오텍스(IOTX)의 개인키와 관련된 보안 문제가 발생한 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=5998": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=5998",
+   "title": "루미웨이브(LWA) 유의 촉구 안내",
+   "date": "2026-02-06",
+   "coins": [
+    {
+     "sym": "LWA",
+     "name": "루미웨이브"
+    }
+   ],
+   "reason": "루미웨이브(LWA)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 루미웨이브 팀은 메인넷 전환 및 LWP로의 생태계 확장과 관련된 1차 거버넌스 프로포절을 공지한 후, 2026년 1월 21일부터 2026년 1월 27일까지 커뮤니티 투표를 진행하였으며, 해당 프로포절은 통과되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=5890": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=5890",
+   "title": "플로우(FLOW) 유의 촉구 안내",
+   "date": "2025-12-27",
+   "coins": [
+    {
+     "sym": "FLOW",
+     "name": "플로우"
+    }
+   ],
+   "reason": "플로우(FLOW)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 12월 27일, 플로우(FLOW)의 메인넷에서 보안 문제가 발생한 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=5448": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=5448",
+   "title": "스타게이트파이낸스(STG), 레이어제로(ZRO) 유의 촉구 안내",
+   "date": "2025-08-25",
+   "coins": [
+    {
+     "sym": "STG",
+     "name": "스타게이트파이낸스"
+    },
+    {
+     "sym": "ZRO",
+     "name": "레이어제로"
+    }
+   ],
+   "reason": "스타게이트파이낸스(STG), 레이어제로(ZRO)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의 촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=5193": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=5193",
+   "title": "너보스(CKB) 유의 촉구 안내",
+   "date": "2025-06-02",
+   "coins": [
+    {
+     "sym": "CKB",
+     "name": "너보스"
+    }
+   ],
+   "reason": "너보스(CKB)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 6월 2일, 너보스(CKB)는 생태계 내의 브릿지를 통해 자산이 해킹된 정황이 발견되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=5067": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=5067",
+   "title": "HPO 리브랜딩 및 토큰 스왑에 따른 입출금, 거래 지원 일시 중단 및 유의 촉구 안내 (거래 재개 시점 안내)",
+   "date": "2025-05-08",
+   "coins": [],
+   "reason": "> 업데이트 일자 : 2025-05-08 15:10 HP의 리브랜딩 및 토큰 스왑 작업이 모두 완료되어, 거래지원 재개 시점을 안내드립니다. *HP의 입출금 지원 재개 시점은 별도 공지를 통해 안내드릴 예정입니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=5026": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=5026",
+   "title": "아르고(AERGO), 알파쿼크(AQT) 유의 촉구 안내",
+   "date": "2025-04-09",
+   "coins": [
+    {
+     "sym": "AERGO",
+     "name": "아르고"
+    },
+    {
+     "sym": "AQT",
+     "name": "알파쿼크"
+    }
+   ],
+   "reason": "아르고(AERGO), 알파쿼크(AQT)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의 촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=4970": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=4970",
+   "title": "크로노스(CRO) 유의 촉구 안내",
+   "date": "2025-03-20",
+   "coins": [
+    {
+     "sym": "CRO",
+     "name": "크로노스"
+    }
+   ],
+   "reason": "크로노스(CRO)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의 촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=4962": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=4962",
+   "title": "하이파이(HIFI) 유의 촉구 안내",
+   "date": "2025-03-19",
+   "coins": [
+    {
+     "sym": "HIFI",
+     "name": "하이파이"
+    }
+   ],
+   "reason": "하이파이(HIFI)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의 촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=4789": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=4789",
+   "title": "아이오에스티(IOST) 유의 촉구 안내",
+   "date": "2025-01-13",
+   "coins": [
+    {
+     "sym": "IOST",
+     "name": "아이오에스티"
+    }
+   ],
+   "reason": "아이오에스티(IOST)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의 촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=4731": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=4731",
+   "title": "프로젝트 이슈에 따른 체인바운티(BOUNTY) 입출금 일시 중단 및 투자 유의 촉구 안내 (완료)",
+   "date": "2024-12-27",
+   "coins": [
+    {
+     "sym": "BOUNTY",
+     "name": "체인바운티"
+    }
+   ],
+   "reason": "> 업데이트 일자 : 2024-12-27 16:00 체인바운티(BOUNTY) 토큰 마이그레이션 관련 보안 취약점에 대한 점검 조치가 확인되어 입출금 서비스를 재개합니다. BOUNTY 측에서 진행한 보안취약점 관련 조치사항은 해당 프로젝트에서 진행한 안내사항을 참고하여 주시기 바랍니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=4653": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=4653",
+   "title": "스톰엑스(STMX) 유의 촉구 안내",
+   "date": "2024-11-19",
+   "coins": [
+    {
+     "sym": "STMX",
+     "name": "스톰엑스"
+    }
+   ],
+   "reason": "스톰엑스(STMX)는 디지털 자산 거래소 공동협의체(DAXA)에 의하여 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 유의촉구, 거래 유의 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=4215": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=4215",
+   "title": "스택스(STX) 투자 유의 촉구 안내",
+   "date": "2024-05-16",
+   "coins": [
+    {
+     "sym": "STX",
+     "name": "스택스"
+    }
+   ],
+   "reason": "스택스 생태계의 디앱(dApp) 프라이빗 키 탈취로 인해 해당 디앱 관리하에 있던 스택스(STX)가 해커에게로 이동한 정황을 확인하였습니다. - 참고 : [스택스 생태계 디앱 트위터 링크](https://twitter.com/alexlabbtc/status/1791017896010789011?t=cc8wUIwvlo8aguR29xqoRw) 디지털 자산 거래소 공동협의체(DAXA) 회원사들은 투자자 보호 차원에서 투자 유의/주의 촉구, 유의/경고종목 지정, 거래지원…",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=4181": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=4181",
+   "title": "리스크(LSK) 네트워크 전환 및 투자 유의 촉구 안내",
+   "date": "2024-04-25",
+   "coins": [
+    {
+     "sym": "LSK",
+     "name": "리스크"
+    }
+   ],
+   "reason": "> 업데이트 일자 : 2024-05-13 17:40 프로젝트 팀 요청에 따라 공지사항 내 네트워크 전환과 관련한 표현이 일부 수정되었습니다. 네트워크 전환과 관련한 표현 외에 마이그레이션 세부 사항, 추가 발행량 등에 관한 내용은 변경되지 않았으니, 이 점 참고 바랍니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=4180": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=4180",
+   "title": "캐리프로토콜(CRE) 투자 유의 촉구 안내",
+   "date": "2024-04-25",
+   "coins": [
+    {
+     "sym": "CRE",
+     "name": "캐리프로토콜"
+    }
+   ],
+   "reason": "캐리프로토콜(CRE) 디지털 자산에 대해서 투자 유의를 촉구드립니다. *고객님의 안전한 자산보관을 위해 업비트는 소통 결과와 무관하게 캐리프로토콜(CRE)에 대해 필요한 토큰 스왑을 지원해드릴 예정입니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=4179": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=4179",
+   "title": "오션프로토콜(OCEAN) 투자 유의 촉구 안내",
+   "date": "2024-04-25",
+   "coins": [
+    {
+     "sym": "OCEAN",
+     "name": "오션프로토콜"
+    }
+   ],
+   "reason": "오션프로토콜(OCEAN)은 디지털 자산 거래소 공동협의체(DAXA)에 의하여 투자 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 투자 유의/주의 촉구, 유의/경고 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=4178": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=4178",
+   "title": "오리진프로토콜(OGN) 투자 유의 촉구 안내",
+   "date": "2024-04-25",
+   "coins": [
+    {
+     "sym": "OGN",
+     "name": "오리진프로토콜"
+    }
+   ],
+   "reason": "오리진프로토콜(OGN)은 디지털 자산 거래소 공동협의체(DAXA)에 의하여 투자 유의 촉구되었습니다. DAXA는 투자자 보호 차원에서 공동으로 투자 유의/주의 촉구, 유의/경고 종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://feed.bithumb.com/notice/1656014": {
+   "ex": "bithumb",
+   "url": "https://feed.bithumb.com/notice/1656014",
+   "title": "에이프코인(APE) 유의촉구 안내",
+   "date": "2026-12-03",
+   "coins": [
+    {
+     "sym": "APE",
+     "name": "에이프코인"
+    }
+   ],
+   "reason": "에이프코인(APE)과 관련된 보안 사고 발생 정황을 확인했습니다. 이로 인해 에이프코인(APE) 시세 변동성 증대가 우려되어 에이프코인(APE)에 대한 투자에 각별히 유의해 주시기를 바랍니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/6030": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/6030",
+   "title": "유의촉구 안내: 에이프코인(APE)",
+   "date": "2026-12-03",
+   "coins": [
+    {
+     "sym": "APE",
+     "name": "에이프코인"
+    }
+   ],
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 에이프코인(APE)에 대해 유의촉구를 안내드립니다. 2026년 12월 3일, 에이프코인(APE)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/5986": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/5986",
+   "title": "유의촉구 안내: 사이버(CYBER)",
+   "date": "2026-11-22",
+   "coins": [
+    {
+     "sym": "CYBER",
+     "name": "사이버"
+    }
+   ],
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 사이버(CYBER)에 대해 유의촉구를 안내드립니다. 2026년 11월 22일, 사이버(CYBER)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/5958": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/5958",
+   "title": "유의촉구 안내: 라이터(LIT)",
+   "date": "2026-11-16",
+   "coins": [
+    {
+     "sym": "LIT",
+     "name": "라이터"
+    }
+   ],
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 라이터(LIT)에 대해 유의촉구를 안내드립니다. 2026년 11월 16일, 언론보도 등을 통해 라이터(LIT)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/5949": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/5949",
+   "title": "유의촉구 안내: 카바(KAVA)",
+   "date": "2026-11-14",
+   "coins": [
+    {
+     "sym": "KAVA",
+     "name": "카바"
+    }
+   ],
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 카바(KAVA)에 대해 유의촉구를 안내드립니다. 2026년 11월 14일, 언론보도 등을 통해 카바(KAVA)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/5897": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/5897",
+   "title": "유의촉구 안내: 하이파이(HIFI)",
+   "date": "2026-10-29",
+   "coins": [
+    {
+     "sym": "HIFI",
+     "name": "하이파이"
+    }
+   ],
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 하이파이(HIFI)에 대해 유의촉구를 안내드립니다. 2026년 10월 29일, 언론보도를 통해 하이파이(HIFI)의 해킹이 발생한 정황을 확인하였습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/5883": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/5883",
+   "title": "유의촉구 안내: 이니시아(INIT)",
+   "date": "2026-10-24",
+   "coins": [
+    {
+     "sym": "INIT",
+     "name": "이니시아"
+    }
+   ],
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 이니시아(INIT)에 대해 유의촉구를 안내드립니다. 2026년 10월 24일, 언론보도 등을 통해 이니시아(INIT)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/5777": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/5777",
+   "title": "유의촉구 안내: 페치(FET)",
+   "date": "2026-09-20",
+   "coins": [
+    {
+     "sym": "FET",
+     "name": "페치"
+    }
+   ],
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 페치(FET)에 대해 유의촉구를 안내드립니다. 2026년 9월 20일, 언론보도 등을 통해 페치(FET)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/5688": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/5688",
+   "title": "유의촉구 안내: 샌드박스(SAND)",
+   "date": "2026-08-22",
+   "coins": [
+    {
+     "sym": "SAND",
+     "name": "샌드박스"
+    }
+   ],
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 샌드박스(SAND)에 대해 유의촉구를 안내드립니다. 2026년 8월 22일, 언론보도 등을 통해 샌드박스(SAND)에 보안사고가 발생한 정황을 확인하였습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/5565": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/5565",
+   "title": "유의촉구 안내: 헤데라(HBAR)",
+   "date": "2026-07-11",
+   "coins": [
+    {
+     "sym": "HBAR",
+     "name": "헤데라"
+    }
+   ],
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 헤데라(HBAR)에 대해 유의촉구를 안내드립니다. 2026년 7월 11일, 언론보도 등을 통해 헤데라(HBAR)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/5463": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/5463",
+   "title": "유의촉구 안내: 휴머니티(H)",
+   "date": "2026-06-09",
+   "coins": [
+    {
+     "sym": "H",
+     "name": "휴머니티"
+    }
+   ],
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 휴머니티(H, Ethereum)에 대해 유의촉구를 안내드립니다. 2026년 6월 9일, 언론보도를 통해 휴머니티(H)의 해킹이 발생한 정황을 확인하였습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/5418": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/5418",
+   "title": "유의촉구 안내: 맵 프로토콜(MAPO)",
+   "date": "2026-05-21",
+   "coins": [
+    {
+     "sym": "MAPO",
+     "name": "맵 프로토콜"
+    }
+   ],
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 맵 프로토콜(MAPO)에 대해 유의촉구를 안내드립니다. 2026년 5월 21일, 언론보도 등을 통해 맵 프로토콜(MAPO)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/5406": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/5406",
+   "title": "유의촉구 안내: 토르체인(RUNE)",
+   "date": "2026-05-15",
+   "coins": [
+    {
+     "sym": "RUNE",
+     "name": "토르체인"
+    }
+   ],
+   "reason": "토르체인(RUNE, THORchain)은 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 5월 15일, 언론보도를 통해 토르체인(RUNE)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/5380": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/5380",
+   "title": "유의촉구 안내: 어크로스 프로토콜(ACX)",
+   "date": "2026-05-07",
+   "coins": [
+    {
+     "sym": "ACX",
+     "name": "어크로스 프로토콜"
+    }
+   ],
+   "reason": "어크로스 프로토콜(ACX)은 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 어크로스 프로토콜 팀은 기존 DAO 구조 전환 및 ACX 보유자 대상 지분 교환 방안을 주요 안건으로 한 거버넌스 프로포절을 공개한 뒤, 2026년 3월 31일부터 4월 7일까지 커뮤니티 투표를 진행하였으며, 해당 안건은 통과되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/5335": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/5335",
+   "title": "유의촉구 안내: 엠와이엑스 파이낸스(MYX), 리버(RIVER)",
+   "date": "2026-04-20",
+   "coins": [
+    {
+     "sym": "MYX",
+     "name": "엠와이엑스 파이낸스"
+    },
+    {
+     "sym": "RIVER",
+     "name": "리버"
+    }
+   ],
+   "reason": "엠와이엑스 파이낸스(MYX), 리버(RIVER)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 4월 20일, 엠와이엑스 파이낸스(MYX), 리버(RIVER) 가상자산과 관련된 부정적인 언론보도가 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/5332": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/5332",
+   "title": "유의촉구 안내: KERNEL",
+   "date": "2026-04-19",
+   "coins": [
+    {
+     "sym": "KERNEL",
+     "name": null
+    }
+   ],
+   "reason": "커널다오(KERNEL)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 4월 19일, 커널다오(KERNEL)의 프로덕트 중 하나인 Kelp에서 보안 이슈가 발생한 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/5315": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/5315",
+   "title": "유의촉구 안내: 폴카닷(DOT)",
+   "date": "2026-04-13",
+   "coins": [
+    {
+     "sym": "DOT",
+     "name": "폴카닷"
+    }
+   ],
+   "reason": "폴카닷(DOT)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 4월 13일, 언론보도를 통해 폴카닷(DOT)의 보안사고가 발생한 정황을 확인하였습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/5277": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/5277",
+   "title": "유의촉구 안내: DRIFT",
+   "date": "2026-04-02",
+   "coins": [
+    {
+     "sym": "DRIFT",
+     "name": null
+    }
+   ],
+   "reason": "드리프트(DRIFT)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 4월 2일, 드리프트(DRIFT)에서 보안 이슈가 발생한 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/5165": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/5165",
+   "title": "유의촉구 안내: IOTX",
+   "date": "2026-02-21",
+   "coins": [
+    {
+     "sym": "IOTX",
+     "name": null
+    }
+   ],
+   "reason": "아이오텍스(IOTX)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2026년 2월 21일, 아이오텍스(IOTX)에서 보안 이슈가 발생한 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/5125": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/5125",
+   "title": "유의촉구 안내: 루미웨이브(LWA)",
+   "date": "2026-02-06",
+   "coins": [
+    {
+     "sym": "LWA",
+     "name": "루미웨이브"
+    }
+   ],
+   "reason": "루미웨이브(LWA)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 루미웨이브팀은 메인넷 전환 및 LWP 기반 생태계 확장을 주요 안건으로 한 1차 거버넌스 프로포절을 공개한 뒤, 2026년 1월 21일부터 27일까지 커뮤니티 투표를 진행하였으며, 해당 안건은 통과되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/5006": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/5006",
+   "title": "유의촉구 안내: 플로우(FLOW)",
+   "date": "2025-12-27",
+   "coins": [
+    {
+     "sym": "FLOW",
+     "name": "플로우"
+    }
+   ],
+   "reason": "플로우(FLOW)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 12월 27일, 플로우(FLOW)의 메인넷에서 보안이슈가 발생한 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/5001": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/5001",
+   "title": "유의촉구 안내: 트러스트 월렛 토큰(TWT)",
+   "date": "2025-12-26",
+   "coins": [
+    {
+     "sym": "TWT",
+     "name": "트러스트 월렛 토큰"
+    }
+   ],
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 트러스트 월렛 토큰(TWT)에 대해 유의촉구를 안내드립니다. - 참고 자료 : TWT 재단 공지사항 2025년 12월 26일, 재단 공식 커뮤니티를 통해 Trust Wallet 서비스에 보안 취약점이 발생했다는 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/4913": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/4913",
+   "title": "유의촉구 안내: 에이아이식스틴즈(AI16Z)",
+   "date": "2025-12-03",
+   "coins": [
+    {
+     "sym": "AI16Z",
+     "name": "에이아이식스틴즈"
+    }
+   ],
+   "reason": "에이아이식스틴즈(AI16Z)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 에이아이식스틴즈(AI16Z)는 ElizaOS 리브랜딩 및 토큰 스왑(1 AI16Z : 6 ELIZAOS) 계획을 발표하였으나, 스냅샷 기준 시점(2025년 11월 11일 20:40 (KST))을 적시에 공시하지 않았으며 해당 시점 이후의 물량에 대한 토큰스왑 지원 여부에 대해서도 명확한 입장이 확인되지 않는 등 이용자 피해가 우려됩니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/4852": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/4852",
+   "title": "유의촉구 안내: MASA",
+   "date": "2025-11-19",
+   "coins": [
+    {
+     "sym": "MASA",
+     "name": null
+    }
+   ],
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 마사(MASA)에 대해 유의촉구를 안내드립니다. 2025년 9월 17일, 마사(MASA)는 공식 X를 통해 Gopher AI(GOAI)로의 리브랜딩을 발표하였습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/4783": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/4783",
+   "title": "유의촉구 안내: BAL",
+   "date": "2025-11-03",
+   "coins": [
+    {
+     "sym": "BAL",
+     "name": null
+    }
+   ],
+   "reason": "밸런서(BAL)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 11월 3일, 언론보도를 통해 디파이 프로토콜 밸런서(BAL)가 익스플로잇(취약점 공격)에 노출된 것으로 추정되는 정황을 확인하였습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/4616": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/4616",
+   "title": "유의촉구 안내: UXLINK",
+   "date": "2025-09-23",
+   "coins": [
+    {
+     "sym": "UXLINK",
+     "name": null
+    }
+   ],
+   "reason": "' 거래유의 종목 지정 및 거래지원 종료 정책 '에 따라, 유엑스링크(UXLINK)에 대해 유의촉구를 안내드립니다. 2025년 9월 22일, 유엑스링크(UXLINK)에서 보안 이슈가 발생한 정황이 확인됩니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/4576": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/4576",
+   "title": "유의촉구 안내: YALA",
+   "date": "2025-09-14",
+   "coins": [
+    {
+     "sym": "YALA",
+     "name": null
+    }
+   ],
+   "reason": "' 거래유의 종목 지정 및 거래지원 종료 정책 '에 따라, 얄라(YALA)에 대해 유의촉구를 안내드립니다. 2025년 9월 14일, 얄라(YALA)에서 보안 이슈가 발생한 정황이 확인되며 얄라(YALA)의 스테이블코인 YU 가격 디페깅이 발생하는 등 이용자 피해가 우려됩니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/4529": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/4529",
+   "title": "유의촉구 안내: S",
+   "date": "2025-09-03",
+   "coins": [
+    {
+     "sym": "S",
+     "name": null
+    }
+   ],
+   "reason": "' 거래유의 종목 지정 및 거래지원 종료 정책 '에 따라, 소닉(S)에 대해 유의촉구를 안내드립니다. 소닉(S)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/4491": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/4491",
+   "title": "유의촉구 안내: ZRO, STG",
+   "date": "2025-08-25",
+   "coins": [
+    {
+     "sym": "ZRO",
+     "name": null
+    },
+    {
+     "sym": "STG",
+     "name": null
+    }
+   ],
+   "reason": "레이어제로(ZRO) 및 스타게이트 파이낸스(STG)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 8월 24일, 레이어제로(ZRO)는 거버넌스 투표를 통해 스타게이트 파이낸스 (STG) 인수를 결정하였습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/4367": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/4367",
+   "title": "유의촉구 안내: WOO",
+   "date": "2025-07-25",
+   "coins": [
+    {
+     "sym": "WOO",
+     "name": null
+    }
+   ],
+   "reason": "우(WOO)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 7월 25일, 우(WOO)에서 비정상적인 활동 등 보안 이슈가 발생한 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/4174": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/4174",
+   "title": "유의촉구 안내: ZKJ",
+   "date": "2025-06-16",
+   "coins": [
+    {
+     "sym": "ZKJ",
+     "name": null
+    }
+   ],
+   "reason": "' 거래유의 종목지정 및 거래지원 종료 정책 '에 따라, 폴리헤데라 네트워크(ZKJ)에 대해 유의촉구를 안내드립니다. 2025년 6월 15일, 폴리헤데라 네트워크(ZKJ)의 급격한 가격 하락이 발생하였습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/4132": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/4132",
+   "title": "유의촉구 안내: ALEX",
+   "date": "2025-06-06",
+   "coins": [
+    {
+     "sym": "ALEX",
+     "name": null
+    }
+   ],
+   "reason": "' 거래유의 종목 지정 및 거래지원 종료정책 '에 따라, 알렉스(ALEX)에 대해 유의촉구를 안내드립니다. 2025년 6월 6일, 알렉스(ALEX)에서 비정상적인 활동 등 보안 이슈가 발생한 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/4112": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/4112",
+   "title": "유의촉구 안내: CKB",
+   "date": "2025-06-02",
+   "coins": [
+    {
+     "sym": "CKB",
+     "name": null
+    }
+   ],
+   "reason": "너보스(CKB)는 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 6월 2일, 너보스(CKB) 생태계의 브릿지를 통해 자산이 해킹된 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/4072": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/4072",
+   "title": "유의촉구 안내: CETUS",
+   "date": "2025-05-22",
+   "coins": [
+    {
+     "sym": "CETUS",
+     "name": null
+    }
+   ],
+   "reason": "' 거래유의 종목 지정 및 거래지원 종료정책 '에 따라, 세터스(CETUS)에 대해 유의촉구를 안내드립니다. 2025년 5월 22일, 세터스(CETUS)의 유동성 공급자(LP) 관련 풀에서 자산이 유출되고 있는 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/3970": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/3970",
+   "title": "유의촉구 안내: HPO",
+   "date": "2025-04-25",
+   "coins": [
+    {
+     "sym": "HPO",
+     "name": null
+    }
+   ],
+   "reason": "히포크랏(HPO)은 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 히포크랏(HPO)은 최근 거버넌스 제안을 통해, 메인넷 전환과 동시에 HPO 토큰을 향후 6년간 최대 2,033,876,762개(현재 대비 약 84% 증가)까지 발행할 수 있도록 계획하고 있음을 확인하였습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/3937": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/3937",
+   "title": "유의촉구 안내: ZK",
+   "date": "2025-04-15",
+   "coins": [
+    {
+     "sym": "ZK",
+     "name": null
+    }
+   ],
+   "reason": "지케이싱크(ZK)는 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 4월 15일 지케이싱크(ZK) 공식 커뮤니티 공지를 통해, 관리자 지갑이 해킹되어 약 500만 달러 상당의 에어드랍 예정이었던 지케이싱크(ZK)가 탈취된 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/3861": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/3861",
+   "title": "유의촉구 안내: CRO",
+   "date": "2025-03-20",
+   "coins": [
+    {
+     "sym": "CRO",
+     "name": null
+    }
+   ],
+   "reason": "*업데이트 내용 (2025년 3월 24일(월) 12:18 (KST) 기준) - 유통 일정 관련 세부 내용 추가하였습니다. 크로노스(CRO)는 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/3855": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/3855",
+   "title": "유의촉구 안내: HIFI",
+   "date": "2025-03-19",
+   "coins": [
+    {
+     "sym": "HIFI",
+     "name": null
+    }
+   ],
+   "reason": "하이파이(HIFI)는 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2025년 3월 18일, 하이파이(HIFI)는 거버넌스 투표를 통해 하이파이의 발행주체 및 운영주체인 Mainframe Group, Inc.에 2,500만 HIFI를 추가 발행하여 분배하기로 결정하였으며, 그에 따라 HIFI의 총 발행량은 최대 발행량 기준 146,250,000 HIFI에서 최대 171,250,000 HIFI로 증가할 것으로 확인됩니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/3725": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/3725",
+   "title": "유의촉구 안내: BTG",
+   "date": "2025-01-23",
+   "coins": [
+    {
+     "sym": "BTG",
+     "name": null
+    }
+   ],
+   "reason": "비트코인 골드(BTG)는 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 최근 비트코인 골드(BTG)의 초기 핵심인력으로 알려진 인물 중 한 명이 비트코인 골드(BTG)를 비트코인으로 다시 합치겠다(merge back)는 내용으로 여러 커뮤니티에서 활동중인 것으로 알려졌습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/3695": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/3695",
+   "title": "유의촉구 안내: IOST",
+   "date": "2025-01-13",
+   "coins": [
+    {
+     "sym": "IOST",
+     "name": null
+    }
+   ],
+   "reason": "아이오에스티(IOST)는 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 아이오에스티(IOST)의 리브랜딩(IOST3.0 Strategic Evolution) 안이 가결되어 향후 총 발행량과 유통량 및 사업계획의 변화가 예정되어 있습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/3473": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/3473",
+   "title": "유의촉구 안내 : AARK",
+   "date": "2024-10-26",
+   "coins": [
+    {
+     "sym": "AARK",
+     "name": null
+    }
+   ],
+   "reason": "' 거래유의 종목 지정 및 거래지원 종료 정책 '에 따라, 아크(AARK)에 대해 유의촉구를 안내드립니다. 2024년 10월 25일, 아크(AARK) 관련 보안이슈가 발생한 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/3451": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/3451",
+   "title": "유의촉구 안내: RDNT",
+   "date": "2024-10-17",
+   "coins": [
+    {
+     "sym": "RDNT",
+     "name": null
+    }
+   ],
+   "reason": "2024년 10월 17일, 라디언트 캐피탈(RDNT) 관련 보안이슈가 발생한 정황이 확인되었습니다. 이에, 고객님들께서는 라디언트 캐피탈(RDNT) 투자시 가격 변동성 확대 우려에 주의하여 주시기 바랍니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://coinone.co.kr/info/notice/3289": {
+   "ex": "coinone",
+   "url": "https://coinone.co.kr/info/notice/3289",
+   "title": "유의촉구 안내: RON",
+   "date": "2024-08-06",
+   "coins": [
+    {
+     "sym": "RON",
+     "name": null
+    }
+   ],
+   "reason": "로닌(RON)은 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구 안내가 결정되었습니다. 2024년 8월 6일, 로닌(RON)의 공식 커뮤니티 공지를 통해 로닌 브릿지가 MEV 익스플로잇 공격을 받은 정황을 확인하여 해당 브릿지가 일시적으로 중단되었음을 확인하였습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.korbit.co.kr/notice/detail?noticeId=6rLfyxLhFrgEhQonSQfk2a": {
+   "ex": "korbit",
+   "url": "https://www.korbit.co.kr/notice/detail?noticeId=6rLfyxLhFrgEhQonSQfk2a",
+   "title": "에이프코인(APE) 유의촉구 안내",
+   "date": "2026-12-03",
+   "coins": [
+    {
+     "sym": "APE",
+     "name": "에이프코인"
+    }
+   ],
+   "reason": "에이프코인(APE)은 보안사고로 의심되는 정황이 발견되었습니다. 에이프코인(APE) 변동성 확대가 예상되므로 거래 시 특히 유의하여 주시기 바랍니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.korbit.co.kr/notice/detail?noticeId=4Uyr49Wg1vaZld6IvikPzr": {
+   "ex": "korbit",
+   "url": "https://www.korbit.co.kr/notice/detail?noticeId=4Uyr49Wg1vaZld6IvikPzr",
+   "title": "사이버(CYBER) 유의촉구 안내",
+   "date": "2026-11-22",
+   "coins": [
+    {
+     "sym": "CYBER",
+     "name": "사이버"
+    }
+   ],
+   "reason": "사이버(CYBER)는 보안사고로 의심되는 정황이 발견되었습니다. 사이버(CYBER) 변동성 확대가 예상되므로 거래 시 특히 유의하여 주시기 바랍니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.korbit.co.kr/notice/detail?noticeId=6qCE2RC6PgCbgVaX8sJEIK": {
+   "ex": "korbit",
+   "url": "https://www.korbit.co.kr/notice/detail?noticeId=6qCE2RC6PgCbgVaX8sJEIK",
+   "title": "라이터(LIT) 유의촉구 안내",
+   "date": "2026-11-16",
+   "coins": [
+    {
+     "sym": "LIT",
+     "name": "라이터"
+    }
+   ],
+   "reason": "라이터(LIT)는 보안사고로 의심되는 정황이 발견되었습니다. 라이터(LIT) 변동성 확대가 예상되므로 거래 시 특히 유의하여 주시기 바랍니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.korbit.co.kr/notice/detail?noticeId=RACSRLqpI3X0vv9gMWIdP": {
+   "ex": "korbit",
+   "url": "https://www.korbit.co.kr/notice/detail?noticeId=RACSRLqpI3X0vv9gMWIdP",
+   "title": "왁스(WAXP) 유의촉구 안내",
+   "date": "2026-10-22",
+   "coins": [
+    {
+     "sym": "WAXP",
+     "name": "왁스"
+    }
+   ],
+   "reason": "왁스(WAXP) 멀티체인 브릿지에서 보안사고로 의심되는 정황이 발견되었습니다. 이로 인해 왁스(WAXP)는 가격 변동성 확대가 예상되므로 거래 시 특히 유의하여 주시기 바랍니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.korbit.co.kr/notice/detail?noticeId=yIN9DrazD3jmCDlDQwp15": {
+   "ex": "korbit",
+   "url": "https://www.korbit.co.kr/notice/detail?noticeId=yIN9DrazD3jmCDlDQwp15",
+   "title": "페치(FET) 유의촉구 안내",
+   "date": "2026-09-20",
+   "coins": [
+    {
+     "sym": "FET",
+     "name": "페치"
+    }
+   ],
+   "reason": null,
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.korbit.co.kr/notice/detail?noticeId=3KxHFOZIdx8g7ZSTeIKquS": {
+   "ex": "korbit",
+   "url": "https://www.korbit.co.kr/notice/detail?noticeId=3KxHFOZIdx8g7ZSTeIKquS",
+   "title": "샌드박스(SAND) 유의촉구 안내",
+   "date": "2026-08-22",
+   "coins": [
+    {
+     "sym": "SAND",
+     "name": "샌드박스"
+    }
+   ],
+   "reason": "이로인해 샌드박스(SAND) 변동성 확대가 예상되므로 거래 시 특히 유의하여 주시기 바랍니다. 유의촉구 대상: 샌드박스(SAND) 유의촉구 일시: 2026년 08월 22일(토) 11:45 참고 자료 : 보안사고 의심 TX(basescan) 코빗은 투자자 보호 차원에서 투자 유의 촉구, 유의종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.korbit.co.kr/notice/detail?noticeId=q6G4T6v6cpyHkVfIKU6wn": {
+   "ex": "korbit",
+   "url": "https://www.korbit.co.kr/notice/detail?noticeId=q6G4T6v6cpyHkVfIKU6wn",
+   "title": "헤데라(HBAR) 유의촉구 안내",
+   "date": "2026-07-11",
+   "coins": [
+    {
+     "sym": "HBAR",
+     "name": "헤데라"
+    }
+   ],
+   "reason": "이로인해 헤데라(HBAR) 변동성 확대가 예상되므로 거래 시 특히 유의하여 주시기 바랍니다. 유의촉구 대상: 헤데라(HBAR) 유의촉구 일시: 2026년 07월 11일(토) 17:45 참고 자료 : Specter의 X 게시물 코빗은 투자자 보호 차원에서 투자 유의 촉구, 유의종목 지정, 거래지원 종료 등의 조치를 취할 수 있습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.korbit.co.kr/notice/detail?noticeId=scfg4xJYHLv7vSlQtOLBy": {
+   "ex": "korbit",
+   "url": "https://www.korbit.co.kr/notice/detail?noticeId=scfg4xJYHLv7vSlQtOLBy",
+   "title": "노시스(GNO) 유의촉구 안내",
+   "date": "2026-06-01",
+   "coins": [
+    {
+     "sym": "GNO",
+     "name": "노시스"
+    }
+   ],
+   "reason": null,
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.korbit.co.kr/notice/detail?noticeId=7kO9YXBPabIWZLYhh9a55l": {
+   "ex": "korbit",
+   "url": "https://www.korbit.co.kr/notice/detail?noticeId=7kO9YXBPabIWZLYhh9a55l",
+   "title": "토르체인(RUNE) 유의촉구 안내",
+   "date": "2026-05-15",
+   "coins": [
+    {
+     "sym": "RUNE",
+     "name": "토르체인"
+    }
+   ],
+   "reason": "토르체인(RUNE)은 디지털자산 거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구가 결정되었습니다. 토르체인(RUNE)에서 보안사고로 의심되는 정황이 발견되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.gopax.co.kr/notice/2537": {
+   "ex": "gopax",
+   "url": "https://www.gopax.co.kr/notice/2537",
+   "title": "[입출금] 샌드박스(SAND) 유의촉구 및 입출금 중단 안내 (완료)",
+   "date": "2026-08-22",
+   "coins": [
+    {
+     "sym": "SAND",
+     "name": "샌드박스"
+    }
+   ],
+   "reason": "샌드박스(SAND)에 대해 아래와 같이 유의촉구를 안내 드립니다. 이에 샌드박스(SAND)의 가격 변동성 확대 우려가 있으므로 투자 시 주의하여 주시기 바랍니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.gopax.co.kr/notice/2514": {
+   "ex": "gopax",
+   "url": "https://www.gopax.co.kr/notice/2514",
+   "title": "[공지] 질리카(ZIL) 유의촉구 안내",
+   "date": "2026-07-20",
+   "coins": [
+    {
+     "sym": "ZIL",
+     "name": "질리카"
+    }
+   ],
+   "reason": "질리카(ZIL)에 대해 아래와 같이 유의촉구를 안내 드립니다. 이에 질리카(ZIL)의 가격 변동성 확대 우려가 있으므로 투자 시 주의하여 주시기 바랍니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.gopax.co.kr/notice/2454": {
+   "ex": "gopax",
+   "url": "https://www.gopax.co.kr/notice/2454",
+   "title": "[입출금] 휴머니티 (H) 유의촉구 및 입출금 서비스 중단 안내 (완료)",
+   "date": "2026-06-09",
+   "coins": [
+    {
+     "sym": "H",
+     "name": "휴머니티"
+    }
+   ],
+   "reason": "휴머니티(H)에 대해 아래와 같이 유의촉구를 안내 드립니다. 이에 휴머니티(H)의 가격 변동성 확대 우려가 있으므로 투자 시 주의하여 주시기 바랍니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.gopax.co.kr/notice/2448": {
+   "ex": "gopax",
+   "url": "https://www.gopax.co.kr/notice/2448",
+   "title": "[입출금] 노시스(GNO) 유의촉구 및 입출금 서비스 중단 안내 (완료)",
+   "date": "2026-06-01",
+   "coins": [
+    {
+     "sym": "GNO",
+     "name": "노시스"
+    }
+   ],
+   "reason": "노시스(GNO)에 대해 아래와 같이 유의촉구 및 입출금 중단을 안내 드립니다. 이에 노시스(GNO)의 가격 변동성 확대 우려가 있으므로 투자 시 주의하여 주시기 바랍니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.gopax.co.kr/notice/2412": {
+   "ex": "gopax",
+   "url": "https://www.gopax.co.kr/notice/2412",
+   "title": "[공지] 레이브다오(RAVE), 리버(RIVER) 유의촉구 안내",
+   "date": "2026-04-20",
+   "coins": [
+    {
+     "sym": "RAVE",
+     "name": "레이브다오"
+    },
+    {
+     "sym": "RIVER",
+     "name": "리버"
+    }
+   ],
+   "reason": "레이브다오(RAVE), 리버(RIVER)는 디지털자산거래소 공동협의체(DAXA) 회원사들에 의하여 유의촉구가 결정되었습니다. 이에 해당 가상자산의 가격 변동성 확대 우려가 있으므로 투자 시 주의하여 주시기 바랍니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-03T15:33:11+09:00"
+  }
+ }
+}
