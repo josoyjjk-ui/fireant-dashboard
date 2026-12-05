@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-06T07:12:26+09:00",
-  "run_id": "1796508754",
-  "status": "ok",
+  "generated_at": "2026-12-06T07:14:48+09:00",
+  "run_id": "1796508911",
+  "status": "partial",
   "source": "Yahoo Finance + 네이버 금융",
   "indices": [
     {
@@ -135,7 +135,8 @@
       "change": -1.2099999999999937,
       "change_pct": -1.434329065908006,
       "currency": "USD",
-      "market_time": 1796421598
+      "market_time": 1796421598,
+      "stale": true
     },
     {
       "name": "코스피",
@@ -162,5 +163,7 @@
       "market_time": "2026-12-04T20:15:00+09:00"
     }
   ],
-  "failures": []
+  "failures": [
+    "WTI 유가(CL=F): <urlopen error _ssl.c:1063: The handshake operation timed ou"
+  ]
 }
