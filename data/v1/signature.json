@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-08T14:30:48+09:00",
-  "run_id": "1796707848",
-  "data_date": "2026-12-07",
+  "generated_at": "2026-12-08T14:33:11+09:00",
+  "run_id": "1796707992",
+  "data_date": "2026-12-08",
   "status": "ok",
   "summary": {
     "crypto_prices": {
@@ -56,49 +56,33 @@
   },
   "metrics": {
     "btc_etf": {
-      "value": -535700000.00000006,
-      "raw": "-$535.7M",
+      "value": 214000000.0,
+      "raw": "+$214M",
       "unit": "USD",
-      "as_of": "2026-12-04 발표",
-      "basis": "2026-12-04 · 당일 순유입(Farside 교차검증) · 12/7 잠정 +$333.6M(IBIT,BTCO,EZBC,BRRR,BTCW 미공시)",
-      "partial": false,
-      "pending": {
-        "date": "2026-12-07",
-        "value_m": 333.6,
-        "raw": "+$333.6M",
-        "missing_cols": [
-          "IBIT",
-          "BTCO",
-          "EZBC",
-          "BRRR",
-          "BTCW"
-        ]
-      },
-      "missing_cols": [],
-      "zero_filled": false,
-      "partial_label": null
+      "as_of": "2026-12-07 발표",
+      "basis": "2026-12-07 · 잠정 · BTCO,BTCW 미공시분 0 반영",
+      "partial": true,
+      "pending": null,
+      "missing_cols": [
+        "BTCO",
+        "BTCW"
+      ],
+      "zero_filled": true,
+      "partial_label": "잠정 · BTCO,BTCW 미공시분 0 반영"
     },
     "eth_etf": {
-      "value": -70000000.0,
-      "raw": "-$70M",
+      "value": -33600000.0,
+      "raw": "-$33.6M",
       "unit": "USD",
-      "as_of": "2026-12-04 발표",
-      "basis": "2026-12-04 · 당일 순유입(Farside 교차검증) · 12/7 잠정 -$30.5M(ETHA,ETHB,QETH,EZET 미공시)",
-      "partial": false,
-      "pending": {
-        "date": "2026-12-07",
-        "value_m": -30.5,
-        "raw": "-$30.5M",
-        "missing_cols": [
-          "ETHA",
-          "ETHB",
-          "QETH",
-          "EZET"
-        ]
-      },
-      "missing_cols": [],
-      "zero_filled": false,
-      "partial_label": null
+      "as_of": "2026-12-07 발표",
+      "basis": "2026-12-07 · 잠정 · QETH 미공시분 0 반영",
+      "partial": true,
+      "pending": null,
+      "missing_cols": [
+        "QETH"
+      ],
+      "zero_filled": true,
+      "partial_label": "잠정 · QETH 미공시분 0 반영"
     },
     "dat_weekly": {
       "value": 28790000.0,
@@ -108,24 +92,24 @@
       "basis": "2026-12-07 기준 · 주간"
     },
     "btc_oi_24h": {
-      "value": -1.28,
-      "raw": "-1.28%",
+      "value": -1.61,
+      "raw": "-1.61%",
       "unit": "%",
-      "as_of": "14:30 KST",
+      "as_of": "14:33 KST",
       "basis": "24h 변화 · 실시간"
     },
     "eth_oi_24h": {
-      "value": -5.35,
-      "raw": "-5.35%",
+      "value": -5.61,
+      "raw": "-5.61%",
       "unit": "%",
-      "as_of": "14:30 KST",
+      "as_of": "14:33 KST",
       "basis": "24h 변화 · 실시간"
     },
     "cb_premium": {
-      "value": -0.0813,
-      "raw": "-0.0813%",
+      "value": -0.0822,
+      "raw": "-0.0822%",
       "unit": "%",
-      "as_of": "14:30 KST",
+      "as_of": "14:33 KST",
       "basis": "Coinbase vs Binance · 실시간"
     }
   },
