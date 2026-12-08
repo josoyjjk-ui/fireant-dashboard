@@ -92,8 +92,8 @@
     "dat_weekly_fetched_at_ms": 1796685317893,
     "btc_etf_source": "farside as_of=2026-12-04 -$535.7M | conf=confirmed | xcheck=OK(soso[table] 2026-12-04 -$535.6M ~ farside -$535.7M, d0.1, farside_missing=0) | fetched=2026-12-07T16:23:01.934386+09:00",
     "eth_etf_source": "farside as_of=2026-12-04 -$70M | conf=confirmed | xcheck=OK(soso[table] 2026-12-04 -$70M ~ farside -$70M, d0.0, farside_missing=0) | fetched=2026-12-07T19:23:04.915116+09:00",
-    "btc_etf_fetched_at_ms": 1796689384204,
-    "eth_etf_fetched_at_ms": 1796689384204,
+    "btc_etf_fetched_at_ms": 1796696585218,
+    "eth_etf_fetched_at_ms": 1796696585218,
     "btc_oi_24h_source": "Binance Futures openInterestHist BTCUSDT period=1h limit=24 @ 2026-12-07T14:31:05.596851+09:00",
     "eth_oi_24h_source": "Binance Futures openInterestHist ETHUSDT period=1h limit=24 @ 2026-12-07T14:31:05.596851+09:00",
     "btc_oi_24h_fetched_at_ms": 1796621465596,
@@ -114,10 +114,8 @@
       "2026-12-07": [
         "ETHA",
         "ETHB",
-        "FETH",
         "ETHW",
         "TETH",
-        "ETHV",
         "QETH",
         "EZET",
         "MSSE",
@@ -126,20 +124,18 @@
       ]
     },
     "eth_etf_fill_status": {
-      "2026-12-07": "ETHA: ishares 2026-12-07 NAV/발행좌수 없음; ETHB: ishares 2026-12-07 NAV/발행좌수 없음"
+      "2026-12-07": "ETHA: ishares 2026-12-08 발행좌수 미공시(T+1); ETHB: ishares 2026-12-08 발행좌수 미공시(T+1)"
     },
     "eth_etf_backoff": null,
     "btc_etf_filled": {},
     "btc_etf_missing_cols": {
       "2026-12-07": [
         "IBIT",
-        "FBTC",
         "BITB",
         "ARKB",
         "BTCO",
         "EZBC",
         "BRRR",
-        "HODL",
         "BTCW",
         "MSBT",
         "GBTC",
@@ -147,22 +143,20 @@
       ]
     },
     "btc_etf_fill_status": {
-      "2026-12-07": "IBIT: ishares 2026-12-07 NAV/발행좌수 없음"
+      "2026-12-07": "IBIT: ishares 2026-12-08 발행좌수 미공시(T+1)"
     },
     "btc_etf_backoff": null,
     "btc_etf_pending": {
       "date": "2026-12-07",
-      "value_m": 0.0,
-      "raw": "+$0M",
+      "value_m": 343.8,
+      "raw": "+$343.8M",
       "missing_cols": [
         "IBIT",
-        "FBTC",
         "BITB",
         "ARKB",
         "BTCO",
         "EZBC",
         "BRRR",
-        "HODL",
         "BTCW",
         "MSBT",
         "GBTC",
@@ -172,15 +166,13 @@
     "btc_etf_invalid_rows": {},
     "eth_etf_pending": {
       "date": "2026-12-07",
-      "value_m": 0.0,
-      "raw": "+$0M",
+      "value_m": -11.2,
+      "raw": "-$11.2M",
       "missing_cols": [
         "ETHA",
         "ETHB",
-        "FETH",
         "ETHW",
         "TETH",
-        "ETHV",
         "QETH",
         "EZET",
         "MSSE",
