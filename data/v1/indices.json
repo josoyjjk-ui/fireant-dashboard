@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-09T21:09:33+09:00",
-  "run_id": "1796818180",
-  "status": "ok",
+  "generated_at": "2026-12-09T21:11:57+09:00",
+  "run_id": "1796818340",
+  "status": "partial",
   "source": "Yahoo Finance + 네이버 금융",
   "indices": [
     {
@@ -63,7 +63,8 @@
       "change": 0.01100000000000012,
       "change_pct": 0.2274136861691156,
       "currency": "USD",
-      "market_time": 1796759995
+      "market_time": 1796759995,
+      "stale": true
     },
     {
       "name": "미 10년물",
@@ -94,48 +95,48 @@
       "symbol": "DX-Y.NYB",
       "group": "매크로",
       "unit": "",
-      "price": 104.718,
+      "price": 104.728,
       "prev_close": 104.74,
-      "change": -0.02199999999999136,
-      "change_pct": -0.02100439182737384,
+      "change": -0.012000000000000455,
+      "change_pct": -0.011456940996754303,
       "currency": "USD",
-      "market_time": 1796817576
+      "market_time": 1796817731
     },
     {
       "name": "VIX 변동성",
       "symbol": "^VIX",
       "group": "매크로",
       "unit": "",
-      "price": 22.75,
+      "price": 22.76,
       "prev_close": 21.83,
-      "change": 0.9200000000000017,
-      "change_pct": 4.2143838754008325,
+      "change": 0.9300000000000033,
+      "change_pct": 4.260192395785632,
       "currency": "USD",
-      "market_time": 1796817271
+      "market_time": 1796817421
     },
     {
       "name": "금",
       "symbol": "GC=F",
       "group": "원자재",
       "unit": "",
-      "price": 3802.0,
+      "price": 3802.2,
       "prev_close": 3797.1,
-      "change": 4.900000000000091,
-      "change_pct": 0.12904585078086148,
+      "change": 5.099999999999909,
+      "change_pct": 0.1343130283637489,
       "currency": "USD",
-      "market_time": 1796817569
+      "market_time": 1796817733
     },
     {
       "name": "WTI 유가",
       "symbol": "CL=F",
       "group": "원자재",
       "unit": "",
-      "price": 82.36,
+      "price": 82.32,
       "prev_close": 82.29,
-      "change": 0.06999999999999318,
-      "change_pct": 0.08506501397495829,
+      "change": 0.029999999999986926,
+      "change_pct": 0.03645643456068407,
       "currency": "USD",
-      "market_time": 1796817568
+      "market_time": 1796817730
     },
     {
       "name": "코스피",
@@ -162,5 +163,7 @@
       "market_time": "2026-12-09T20:15:00+09:00"
     }
   ],
-  "failures": []
+  "failures": [
+    "미 5년물(^FVX): <urlopen error _ssl.c:1063: The handshake operation timed ou"
+  ]
 }
