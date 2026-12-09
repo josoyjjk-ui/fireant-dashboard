@@ -90,41 +90,35 @@
     "timezone": "Asia/Seoul (UTC+9)",
     "dat_weekly_source": "SoSoValue sosovalue.com (실시간) as_of=2026-12-07",
     "dat_weekly_fetched_at_ms": 1796771807974,
-    "btc_etf_source": "farside as_of=2026-12-07 +$214M | conf=confirmed | xcheck=OK(soso[table] 2026-12-07 +$213.9M ~ farside +$214M, d0.1, farside_missing=0) | pending=2026-12-08(farside -$14.1M 미공시셀 8개[IBIT,FBTC,BITB,BTCO,EZBC,BRRR,HODL,BTCW], soso 동일 부분합, 0처리 불가: 뉴욕 장 미마감 행(2026-12-08 > 기대일 2026-12-07), 완결행 대기) | fetched=2026-12-09T09:23:04.660875+09:00",
-    "eth_etf_source": "farside as_of=2026-12-07 -$33.6M | conf=confirmed | xcheck=OK(soso[table] 2026-12-07 -$33.6M ~ farside -$33.6M, d0.0, farside_missing=0) | fetched=2026-12-08T19:23:03.569472+09:00",
-    "btc_etf_fetched_at_ms": 1796775784661,
-    "eth_etf_fetched_at_ms": 1796775784661,
+    "btc_etf_source": "sosovalue as_of=2026-12-08 +$282.3M | conf=confirmed | xcheck=OVERRIDE→soso[headline] 2026-12-08 +$282.3M (farside -$15.9M 부분합: 미공시셀 4개[IBIT,FBTC,BRRR,BTCW], d298.2) | fetched=2026-12-09T11:23:02.735443+09:00",
+    "eth_etf_source": "sosovalue as_of=2026-12-08 -$62.4M | conf=confirmed | xcheck=OVERRIDE→soso[headline] 2026-12-08 -$62.4M (farside -$22.6M 부분합: 미공시셀 3개[ETHA,ETHB,FETH], d39.8) | fetched=2026-12-09T11:23:02.735443+09:00",
+    "btc_etf_fetched_at_ms": 1796782982735,
+    "eth_etf_fetched_at_ms": 1796782982735,
     "btc_oi_24h_source": "Binance Futures openInterestHist BTCUSDT period=1h limit=24 @ 2026-12-08T15:01:44.395112+09:00",
     "eth_oi_24h_source": "Binance Futures openInterestHist ETHUSDT period=1h limit=24 @ 2026-12-08T15:01:44.395112+09:00",
     "btc_oi_24h_fetched_at_ms": 1796709704395,
     "eth_oi_24h_fetched_at_ms": 1796709704395,
     "dat_weekly_asof": "2026-12-07",
-    "btc_etf_asof": "2026-12-07",
-    "eth_etf_asof": "2026-12-07",
+    "btc_etf_asof": "2026-12-08",
+    "eth_etf_asof": "2026-12-08",
     "btc_etf_confidence": "confirmed",
     "eth_etf_confidence": "confirmed",
     "global_market_cap_asof_ms": 1796709374000,
     "btc_dominance_asof_ms": 1796709374000,
-    "btc_etf_fallback_from": [
-      "2026-12-08"
-    ],
-    "btc_etf_farside_missing": 0,
+    "btc_etf_fallback_from": [],
+    "btc_etf_farside_missing": 4,
     "eth_etf_fallback_from": [],
-    "eth_etf_farside_missing": 0,
+    "eth_etf_farside_missing": 3,
     "eth_etf_filled": {},
     "eth_etf_missing_cols": {
       "2026-12-08": [
         "ETHA",
         "ETHB",
-        "FETH",
-        "ETHW",
-        "ETHV",
-        "QETH",
-        "EZET"
+        "FETH"
       ]
     },
     "eth_etf_fill_status": {
-      "2026-12-08": "ETHA: ishares 2026-12-08 NAV/발행좌수 없음; ETHB: ishares 2026-12-08 NAV/발행좌수 없음"
+      "2026-12-08": "ETHA: ishares 2026-12-09 발행좌수 미공시(T+1); ETHB: ishares 2026-12-09 발행좌수 미공시(T+1)"
     },
     "eth_etf_backoff": null,
     "btc_etf_filled": {},
@@ -132,51 +126,47 @@
       "2026-12-08": [
         "IBIT",
         "FBTC",
-        "BITB",
-        "BTCO",
-        "EZBC",
         "BRRR",
-        "HODL",
         "BTCW"
       ]
     },
     "btc_etf_fill_status": {
-      "2026-12-08": "IBIT: ishares 2026-12-08 NAV/발행좌수 없음"
+      "2026-12-08": "IBIT: ishares 2026-12-09 발행좌수 미공시(T+1)"
     },
     "btc_etf_backoff": null,
-    "btc_etf_pending": {
+    "btc_etf_pending": null,
+    "btc_etf_invalid_rows": {},
+    "eth_etf_pending": null,
+    "eth_etf_invalid_rows": {},
+    "btc_etf_partial": {
       "date": "2026-12-08",
-      "value_m": -14.1,
-      "raw": "-$14.1M",
       "missing_cols": [
         "IBIT",
         "FBTC",
-        "BITB",
-        "BTCO",
-        "EZBC",
         "BRRR",
-        "HODL",
         "BTCW"
-      ]
+      ],
+      "missing": 4,
+      "value_m": 282.27,
+      "raw": "+$282.3M",
+      "zero_filled": false,
+      "farside_total_m": -15.9,
+      "label": "잠정 · IBIT,FBTC,BRRR,BTCW 미공시(SoSoValue 집계)"
     },
-    "btc_etf_invalid_rows": {},
-    "eth_etf_pending": {
+    "eth_etf_partial": {
       "date": "2026-12-08",
-      "value_m": -20.0,
-      "raw": "-$20M",
       "missing_cols": [
         "ETHA",
         "ETHB",
-        "FETH",
-        "ETHW",
-        "ETHV",
-        "QETH",
-        "EZET"
-      ]
+        "FETH"
+      ],
+      "missing": 3,
+      "value_m": -62.37,
+      "raw": "-$62.4M",
+      "zero_filled": false,
+      "farside_total_m": -22.6,
+      "label": "잠정 · ETHA,ETHB,FETH 미공시(SoSoValue 집계)"
     },
-    "eth_etf_invalid_rows": {},
-    "btc_etf_partial": null,
-    "eth_etf_partial": null,
     "etf_correction": {
       "at": "2026-12-08T15:02:00+09:00",
       "items": [
@@ -203,8 +193,8 @@
   "btc_dominance": "54.36%",
   "date": "2026.12.08 (화)",
   "dat_weekly": "$28.79M",
-  "btc_etf": "+$214M",
-  "eth_etf": "-$33.6M",
+  "btc_etf": "+$282.3M",
+  "eth_etf": "-$62.4M",
   "btc_oi_24h": "-1.31%",
   "eth_oi_24h": "-3.37%",
   "comment": "BTC는 $47,510, ETH는 $1,448.71에 거래 중이다. 공포탐욕지수는 7 (Extreme Fear) 수준이다."
