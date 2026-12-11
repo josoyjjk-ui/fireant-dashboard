@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-11T17:56:27+09:00",
-  "run_id": "1796979395",
-  "status": "ok",
+  "generated_at": "2026-12-11T17:59:01+09:00",
+  "run_id": "1796979563",
+  "status": "partial",
   "source": "Yahoo Finance + 네이버 금융",
   "indices": [
     {
@@ -94,24 +94,24 @@
       "symbol": "DX-Y.NYB",
       "group": "매크로",
       "unit": "",
-      "price": 105.115,
+      "price": 105.11,
       "prev_close": 105.67,
-      "change": -0.5550000000000068,
-      "change_pct": -0.5252200246049085,
+      "change": -0.5600000000000023,
+      "change_pct": -0.5299517365382816,
       "currency": "USD",
-      "market_time": 1796978790
+      "market_time": 1796978944
     },
     {
       "name": "VIX 변동성",
       "symbol": "^VIX",
       "group": "매크로",
       "unit": "",
-      "price": 27.31,
+      "price": 27.26,
       "prev_close": 26.23,
-      "change": 1.0799999999999983,
-      "change_pct": 4.117422798322525,
+      "change": 1.0300000000000011,
+      "change_pct": 3.9268013724742703,
       "currency": "USD",
-      "market_time": 1796978476
+      "market_time": 1796978641
     },
     {
       "name": "금",
@@ -123,19 +123,20 @@
       "change": -9.900000000000091,
       "change_pct": -0.2642960115329193,
       "currency": "USD",
-      "market_time": 1796978789
+      "market_time": 1796978789,
+      "stale": true
     },
     {
       "name": "WTI 유가",
       "symbol": "CL=F",
       "group": "원자재",
       "unit": "",
-      "price": 77.87,
+      "price": 77.85,
       "prev_close": 81.91,
-      "change": -4.039999999999992,
-      "change_pct": -4.932242705408366,
+      "change": -4.060000000000002,
+      "change_pct": -4.9566597485044595,
       "currency": "USD",
-      "market_time": 1796978791
+      "market_time": 1796978958
     },
     {
       "name": "코스피",
@@ -162,5 +163,7 @@
       "market_time": "2026-12-11T16:15:00+09:00"
     }
   ],
-  "failures": []
+  "failures": [
+    "금(GC=F): <urlopen error _ssl.c:1063: The handshake operation timed ou"
+  ]
 }
