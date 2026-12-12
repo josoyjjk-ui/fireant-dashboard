@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-13T03:23:57+09:00",
-  "run_id": "1797099844",
-  "status": "ok",
+  "generated_at": "2026-12-13T03:26:17+09:00",
+  "run_id": "1797099999",
+  "status": "partial",
   "source": "Yahoo Finance + 네이버 금융",
   "indices": [
     {
@@ -51,7 +51,8 @@
       "change": 0.004999999999999893,
       "change_pct": 0.11792452830188427,
       "currency": "USD",
-      "market_time": 1797019195
+      "market_time": 1797019195,
+      "stale": true
     },
     {
       "name": "미 5년물",
@@ -162,5 +163,7 @@
       "market_time": "2026-12-11T20:15:00+09:00"
     }
   ],
-  "failures": []
+  "failures": [
+    "미 3개월물(T-Bill)(^IRX): <urlopen error _ssl.c:1063: The handshake operation timed ou"
+  ]
 }
