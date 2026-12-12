@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-12T15:30:49+09:00",
-  "run_id": "1797057056",
-  "status": "ok",
+  "generated_at": "2026-12-12T15:33:11+09:00",
+  "run_id": "1797057214",
+  "status": "partial",
   "source": "Yahoo Finance + 네이버 금융",
   "indices": [
     {
@@ -123,7 +123,8 @@
       "change": -2.100000000000364,
       "change_pct": -0.056062790325173896,
       "currency": "USD",
-      "market_time": 1797026395
+      "market_time": 1797026395,
+      "stale": true
     },
     {
       "name": "WTI 유가",
@@ -162,5 +163,7 @@
       "market_time": "2026-12-11T20:15:00+09:00"
     }
   ],
-  "failures": []
+  "failures": [
+    "금(GC=F): <urlopen error _ssl.c:1063: The handshake operation timed ou"
+  ]
 }
