@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-14T16:08:14+09:00",
-  "run_id": "1797232102",
-  "status": "ok",
+  "generated_at": "2026-12-14T16:10:39+09:00",
+  "run_id": "1797232262",
+  "status": "partial",
   "source": "Yahoo Finance + 네이버 금융",
   "indices": [
     {
@@ -94,12 +94,12 @@
       "symbol": "DX-Y.NYB",
       "group": "매크로",
       "unit": "",
-      "price": 105.532,
+      "price": 105.527,
       "prev_close": 105.506,
-      "change": 0.02599999999999625,
-      "change_pct": 0.024643148256967614,
+      "change": 0.021000000000000796,
+      "change_pct": 0.019904081284477466,
       "currency": "USD",
-      "market_time": 1797231496
+      "market_time": 1797231643
     },
     {
       "name": "VIX 변동성",
@@ -118,12 +118,12 @@
       "symbol": "GC=F",
       "group": "원자재",
       "unit": "",
-      "price": 3730.9,
+      "price": 3729.1,
       "prev_close": 3743.7,
-      "change": -12.799999999999727,
-      "change_pct": -0.34190773833372673,
+      "change": -14.599999999999909,
+      "change_pct": -0.389988514036913,
       "currency": "USD",
-      "market_time": 1797231496
+      "market_time": 1797231645
     },
     {
       "name": "WTI 유가",
@@ -135,7 +135,8 @@
       "change": 0.7999999999999972,
       "change_pct": 1.0362694300518096,
       "currency": "USD",
-      "market_time": 1797231500
+      "market_time": 1797231500,
+      "stale": true
     },
     {
       "name": "코스피",
@@ -147,7 +148,7 @@
       "change": 66.92,
       "change_pct": 1.32,
       "currency": "KRW",
-      "market_time": "2026-12-14T16:08:00+09:00"
+      "market_time": "2026-12-14T16:10:00+09:00"
     },
     {
       "name": "코스닥",
@@ -159,8 +160,10 @@
       "change": 26.29,
       "change_pct": 3.71,
       "currency": "KRW",
-      "market_time": "2026-12-14T16:08:00+09:00"
+      "market_time": "2026-12-14T16:10:00+09:00"
     }
   ],
-  "failures": []
+  "failures": [
+    "WTI 유가(CL=F): <urlopen error _ssl.c:1063: The handshake operation timed ou"
+  ]
 }
