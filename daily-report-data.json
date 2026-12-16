@@ -92,8 +92,8 @@
     "dat_weekly_fetched_at_ms": 1797399054875,
     "btc_etf_source": "farside as_of=2026-12-15 -$250.8M | conf=confirmed | xcheck=ZERO_FILL farside 2026-12-15 -$250.8M 미공시셀 1개[ARKB]=0 반영 잠정 (soso[table] -$250.8M 동일 부분합) | fetched=2026-12-16T19:23:01.781051+09:00",
     "eth_etf_source": "farside as_of=2026-12-15 +$14M | conf=confirmed | xcheck=OK(soso[table] 2026-12-15 +$14M ~ farside +$14M, d0.0, farside_missing=0) | fetched=2026-12-16T19:23:01.781051+09:00",
-    "btc_etf_fetched_at_ms": 1797416581781,
-    "eth_etf_fetched_at_ms": 1797416581781,
+    "btc_etf_fetched_at_ms": 1797459783876,
+    "eth_etf_fetched_at_ms": 1797459783876,
     "btc_oi_24h_source": "Binance Futures openInterestHist BTCUSDT period=1h limit=24 @ 2026-12-16T14:30:39.529274+09:00",
     "eth_oi_24h_source": "Binance Futures openInterestHist ETHUSDT period=1h limit=24 @ 2026-12-16T14:30:39.529274+09:00",
     "btc_oi_24h_fetched_at_ms": 1797399039529,
@@ -110,20 +110,87 @@
     "eth_etf_fallback_from": [],
     "eth_etf_farside_missing": 0,
     "eth_etf_filled": {},
-    "eth_etf_missing_cols": {},
-    "eth_etf_fill_status": {},
+    "eth_etf_missing_cols": {
+      "2026-12-16": [
+        "ETHA",
+        "ETHB",
+        "FETH",
+        "ETHW",
+        "TETH",
+        "ETHV",
+        "QETH",
+        "EZET",
+        "MSSE",
+        "ETHE",
+        "ETH"
+      ]
+    },
+    "eth_etf_fill_status": {
+      "2026-12-16": "ETHA: ishares 2026-12-16 NAV/발행좌수 없음; ETHB: ishares 2026-12-16 NAV/발행좌수 없음"
+    },
     "eth_etf_backoff": null,
     "btc_etf_filled": {},
     "btc_etf_missing_cols": {
       "2026-12-15": [
         "ARKB"
+      ],
+      "2026-12-16": [
+        "IBIT",
+        "FBTC",
+        "BITB",
+        "ARKB",
+        "BTCO",
+        "EZBC",
+        "BRRR",
+        "HODL",
+        "BTCW",
+        "MSBT",
+        "GBTC",
+        "BTC"
       ]
     },
-    "btc_etf_fill_status": {},
+    "btc_etf_fill_status": {
+      "2026-12-16": "IBIT: ishares 2026-12-16 NAV/발행좌수 없음"
+    },
     "btc_etf_backoff": null,
-    "btc_etf_pending": null,
+    "btc_etf_pending": {
+      "date": "2026-12-16",
+      "value_m": 0.0,
+      "raw": "+$0M",
+      "missing_cols": [
+        "IBIT",
+        "FBTC",
+        "BITB",
+        "ARKB",
+        "BTCO",
+        "EZBC",
+        "BRRR",
+        "HODL",
+        "BTCW",
+        "MSBT",
+        "GBTC",
+        "BTC"
+      ]
+    },
     "btc_etf_invalid_rows": {},
-    "eth_etf_pending": null,
+    "eth_etf_pending": {
+      "date": "2026-12-16",
+      "value_m": 0.0,
+      "raw": "+$0M",
+      "missing_cols": [
+        "ETHA",
+        "ETHB",
+        "FETH",
+        "ETHW",
+        "TETH",
+        "ETHV",
+        "QETH",
+        "EZET",
+        "MSSE",
+        "ETHE",
+        "ETH"
+      ]
+    },
     "eth_etf_invalid_rows": {},
     "btc_etf_partial": {
       "date": "2026-12-15",
