@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-17T06:57:03+09:00",
-  "run_id": "1797458231",
-  "status": "ok",
+  "generated_at": "2026-12-17T06:59:26+09:00",
+  "run_id": "1797458389",
+  "status": "partial",
   "source": "Yahoo Finance + 네이버 금융",
   "indices": [
     {
@@ -27,7 +27,7 @@
       "change": 139.7479999999996,
       "change_pct": 0.5995516705099999,
       "currency": "USD",
-      "market_time": 1797458223
+      "market_time": 1797458364
     },
     {
       "name": "다우존스",
@@ -94,12 +94,12 @@
       "symbol": "DX-Y.NYB",
       "group": "매크로",
       "unit": "",
-      "price": 106.579,
+      "price": 106.582,
       "prev_close": 105.72,
-      "change": 0.8589999999999947,
-      "change_pct": 0.8125236473704074,
+      "change": 0.8619999999999948,
+      "change_pct": 0.8153613318198968,
       "currency": "USD",
-      "market_time": 1797457626
+      "market_time": 1797457768
     },
     {
       "name": "VIX 변동성",
@@ -111,31 +111,32 @@
       "change": -1.629999999999999,
       "change_pct": -6.417322834645665,
       "currency": "USD",
-      "market_time": 1797455701
+      "market_time": 1797455701,
+      "stale": true
     },
     {
       "name": "금",
       "symbol": "GC=F",
       "group": "원자재",
       "unit": "",
-      "price": 3679.1,
+      "price": 3678.4,
       "prev_close": 3738.1,
-      "change": -59.0,
-      "change_pct": -1.578341938417913,
+      "change": -59.69999999999982,
+      "change_pct": -1.5970680292126969,
       "currency": "USD",
-      "market_time": 1797457622
+      "market_time": 1797457777
     },
     {
       "name": "WTI 유가",
       "symbol": "CL=F",
       "group": "원자재",
       "unit": "",
-      "price": 78.78,
+      "price": 78.75,
       "prev_close": 76.08,
-      "change": 2.700000000000003,
-      "change_pct": 3.5488958990536315,
+      "change": 2.6700000000000017,
+      "change_pct": 3.509463722397479,
       "currency": "USD",
-      "market_time": 1797457618
+      "market_time": 1797457784
     },
     {
       "name": "코스피",
@@ -162,5 +163,7 @@
       "market_time": "2026-12-16T20:15:00+09:00"
     }
   ],
-  "failures": []
+  "failures": [
+    "VIX 변동성(^VIX): <urlopen error _ssl.c:1063: The handshake operation timed ou"
+  ]
 }
