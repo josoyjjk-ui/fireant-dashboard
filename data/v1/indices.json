@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-17T12:49:58+09:00",
-  "run_id": "1797479405",
-  "status": "ok",
+  "generated_at": "2026-12-17T12:52:22+09:00",
+  "run_id": "1797479565",
+  "status": "partial",
   "source": "Yahoo Finance + 네이버 금융",
   "indices": [
     {
@@ -75,7 +75,8 @@
       "change": 0.05599999999999916,
       "change_pct": 1.157263897499466,
       "currency": "USD",
-      "market_time": 1797451195
+      "market_time": 1797451195,
+      "stale": true
     },
     {
       "name": "미 30년물",
@@ -94,12 +95,12 @@
       "symbol": "DX-Y.NYB",
       "group": "매크로",
       "unit": "",
-      "price": 106.5,
+      "price": 106.494,
       "prev_close": 105.72,
-      "change": 0.7800000000000011,
-      "change_pct": 0.7377979568671975,
+      "change": 0.7740000000000009,
+      "change_pct": 0.7321225879682188,
       "currency": "USD",
-      "market_time": 1797478795
+      "market_time": 1797478961
     },
     {
       "name": "VIX 변동성",
@@ -118,12 +119,12 @@
       "symbol": "GC=F",
       "group": "원자재",
       "unit": "",
-      "price": 3691.8,
+      "price": 3692.5,
       "prev_close": 3738.1,
-      "change": -46.29999999999973,
-      "change_pct": -1.2385971482838802,
+      "change": -45.59999999999991,
+      "change_pct": -1.2198710574890963,
       "currency": "USD",
-      "market_time": 1797478786
+      "market_time": 1797478953
     },
     {
       "name": "WTI 유가",
@@ -135,32 +136,34 @@
       "change": 3.8100000000000023,
       "change_pct": 5.007886435331233,
       "currency": "USD",
-      "market_time": 1797478793
+      "market_time": 1797478927
     },
     {
       "name": "코스피",
       "symbol": "KOSPI",
       "group": "한국증시",
       "unit": "",
-      "price": 5107.56,
+      "price": 5106.02,
       "prev_close": 5039.6900000000005,
-      "change": 67.87,
-      "change_pct": 1.35,
+      "change": 66.33,
+      "change_pct": 1.32,
       "currency": "KRW",
-      "market_time": "2026-12-17T12:49:00+09:00"
+      "market_time": "2026-12-17T12:51:00+09:00"
     },
     {
       "name": "코스닥",
       "symbol": "KOSDAQ",
       "group": "한국증시",
       "unit": "",
-      "price": 736.81,
-      "prev_close": 732.52,
-      "change": 4.29,
-      "change_pct": 0.59,
+      "price": 736.69,
+      "prev_close": 732.5200000000001,
+      "change": 4.17,
+      "change_pct": 0.57,
       "currency": "KRW",
-      "market_time": "2026-12-17T12:49:00+09:00"
+      "market_time": "2026-12-17T12:52:00+09:00"
     }
   ],
-  "failures": []
+  "failures": [
+    "미 10년물(^TNX): <urlopen error _ssl.c:1063: The handshake operation timed ou"
+  ]
 }
