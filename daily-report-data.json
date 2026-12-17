@@ -90,10 +90,10 @@
     "timezone": "Asia/Seoul (UTC+9)",
     "dat_weekly_source": "SoSoValue sosovalue.com (실시간) as_of=2026-12-14",
     "dat_weekly_fetched_at_ms": 1797485456231,
-    "btc_etf_source": "farside as_of=2026-12-16 -$281.6M | conf=confirmed | xcheck=ZERO_FILL farside 2026-12-16 -$281.6M 미공시셀 1개[ARKB]=0 반영 잠정 (soso[table] -$281.6M 동일 부분합) | fetched=2026-12-17T19:23:00.121364+09:00",
+    "btc_etf_source": "farside as_of=2026-12-16 -$281.6M | conf=confirmed | xcheck=OK(soso[table] 2026-12-16 -$281.6M ~ farside -$281.6M, d0.0, farside_missing=0) | pending=2026-12-17(farside +$0M 미공시셀 12개[IBIT,FBTC,BITB,TBIT,BTCO,EZBC,BRRR,HODL,BTCW,MSBT,GBTC,BTC], soso 미반영, 0처리 불가: 뉴욕 장 미마감 행(2026-12-17 > 기대일 2026-12-16), 완결행 대기) | fetched=2026-12-17T21:22:50.149231+09:00",
     "eth_etf_source": "farside as_of=2026-12-16 -$12M | conf=confirmed | xcheck=OK(soso[table] 2026-12-16 -$12M ~ farside -$12M, d0.0, farside_missing=0) | fetched=2026-12-17T19:23:00.121364+09:00",
-    "btc_etf_fetched_at_ms": 1797502980121,
-    "eth_etf_fetched_at_ms": 1797502980121,
+    "btc_etf_fetched_at_ms": 1797510170149,
+    "eth_etf_fetched_at_ms": 1797510170149,
     "btc_oi_24h_source": "Binance Futures openInterestHist BTCUSDT period=1h limit=24 @ 2026-12-17T14:30:40.663861+09:00",
     "eth_oi_24h_source": "Binance Futures openInterestHist ETHUSDT period=1h limit=24 @ 2026-12-17T14:30:40.663861+09:00",
     "btc_oi_24h_fetched_at_ms": 1797485440663,
@@ -105,38 +105,93 @@
     "eth_etf_confidence": "confirmed",
     "global_market_cap_asof_ms": 1797485189000,
     "btc_dominance_asof_ms": 1797485189000,
-    "btc_etf_fallback_from": [],
-    "btc_etf_farside_missing": 1,
+    "btc_etf_fallback_from": [
+      "2026-12-17"
+    ],
+    "btc_etf_farside_missing": 0,
     "eth_etf_fallback_from": [],
     "eth_etf_farside_missing": 0,
     "eth_etf_filled": {},
-    "eth_etf_missing_cols": {},
-    "eth_etf_fill_status": {},
+    "eth_etf_missing_cols": {
+      "2026-12-17": [
+        "ETHA",
+        "ETHB",
+        "FETH",
+        "ETHW",
+        "TETH",
+        "ETHV",
+        "QETH",
+        "EZET",
+        "MSSE",
+        "ETHE",
+        "ETH"
+      ]
+    },
+    "eth_etf_fill_status": {
+      "2026-12-17": "ETHA: ishares 2026-12-17 NAV/발행좌수 없음; ETHB: ishares 2026-12-17 NAV/발행좌수 없음"
+    },
     "eth_etf_backoff": null,
     "btc_etf_filled": {},
     "btc_etf_missing_cols": {
-      "2026-12-16": [
-        "ARKB"
+      "2026-12-17": [
+        "IBIT",
+        "FBTC",
+        "BITB",
+        "TBIT",
+        "BTCO",
+        "EZBC",
+        "BRRR",
+        "HODL",
+        "BTCW",
+        "MSBT",
+        "GBTC",
+        "BTC"
       ]
     },
-    "btc_etf_fill_status": {},
-    "btc_etf_backoff": null,
-    "btc_etf_pending": null,
-    "btc_etf_invalid_rows": {},
-    "eth_etf_pending": null,
-    "eth_etf_invalid_rows": {},
-    "btc_etf_partial": {
-      "date": "2026-12-16",
-      "missing_cols": [
-        "ARKB"
-      ],
-      "missing": 1,
-      "value_m": -281.6,
-      "raw": "-$281.6M",
-      "zero_filled": true,
-      "farside_total_m": -281.6,
-      "label": "잠정 · ARKB 미공시분 0 반영"
+    "btc_etf_fill_status": {
+      "2026-12-17": "IBIT: ishares 2026-12-17 NAV/발행좌수 없음"
     },
+    "btc_etf_backoff": null,
+    "btc_etf_pending": {
+      "date": "2026-12-17",
+      "value_m": 0.0,
+      "raw": "+$0M",
+      "missing_cols": [
+        "IBIT",
+        "FBTC",
+        "BITB",
+        "TBIT",
+        "BTCO",
+        "EZBC",
+        "BRRR",
+        "HODL",
+        "BTCW",
+        "MSBT",
+        "GBTC",
+        "BTC"
+      ]
+    },
+    "btc_etf_invalid_rows": {},
+    "eth_etf_pending": {
+      "date": "2026-12-17",
+      "value_m": 0.0,
+      "raw": "+$0M",
+      "missing_cols": [
+        "ETHA",
+        "ETHB",
+        "FETH",
+        "ETHW",
+        "TETH",
+        "ETHV",
+        "QETH",
+        "EZET",
+        "MSSE",
+        "ETHE",
+        "ETH"
+      ]
+    },
+    "eth_etf_invalid_rows": {},
+    "btc_etf_partial": null,
     "eth_etf_partial": null,
     "etf_correction": null
   },
