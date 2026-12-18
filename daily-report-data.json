@@ -90,10 +90,10 @@
     "timezone": "Asia/Seoul (UTC+9)",
     "dat_weekly_source": "SoSoValue sosovalue.com (실시간) as_of=2026-12-14",
     "dat_weekly_fetched_at_ms": 1797549316539,
-    "btc_etf_source": "farside as_of=2026-12-16 -$281.6M | conf=confirmed | xcheck=OK(soso[table] 2026-12-16 -$281.6M ~ farside -$281.6M, d0.0, farside_missing=0) | pending=2026-12-17(farside +$0M 미공시셀 12개[IBIT,FBTC,BITB,TBIT,BTCO,EZBC,BRRR,HODL,BTCW,MSBT,GBTC,BTC], soso 0(미집계), 0처리 불가: 뉴욕 장 미마감 행(2026-12-17 > 기대일 2026-12-16), 완결행 대기) | fetched=2026-12-18T07:23:04.353274+09:00",
+    "btc_etf_source": "farside as_of=2026-12-16 -$281.6M | conf=confirmed | xcheck=OK(soso[table] 2026-12-16 -$281.6M ~ farside -$281.6M, d0.0, farside_missing=0) | pending=2026-12-17(farside -$15.1M 미공시셀 10개[IBIT,FBTC,BITB,TBIT,BTCO,EZBC,BRRR,HODL,BTCW,MSBT], soso 동일 부분합, 0처리 불가: 뉴욕 장 미마감 행(2026-12-17 > 기대일 2026-12-16), 완결행 대기) | fetched=2026-12-18T09:23:00.396969+09:00",
     "eth_etf_source": "farside as_of=2026-12-16 -$12M | conf=confirmed | xcheck=OK(soso[table] 2026-12-16 -$12M ~ farside -$12M, d0.0, farside_missing=0) | fetched=2026-12-17T19:23:00.121364+09:00",
-    "btc_etf_fetched_at_ms": 1797546184353,
-    "eth_etf_fetched_at_ms": 1797546184353,
+    "btc_etf_fetched_at_ms": 1797553380397,
+    "eth_etf_fetched_at_ms": 1797553380397,
     "btc_oi_24h_source": "Binance Futures openInterestHist BTCUSDT period=1h limit=24 @ 2026-12-17T21:27:58.933948+09:00",
     "eth_oi_24h_source": "Binance Futures openInterestHist ETHUSDT period=1h limit=24 @ 2026-12-17T21:27:58.933948+09:00",
     "btc_oi_24h_fetched_at_ms": 1797510478934,
@@ -122,9 +122,7 @@
         "ETHV",
         "QETH",
         "EZET",
-        "MSSE",
-        "ETHE",
-        "ETH"
+        "MSSE"
       ]
     },
     "eth_etf_fill_status": {
@@ -143,9 +141,7 @@
         "BRRR",
         "HODL",
         "BTCW",
-        "MSBT",
-        "GBTC",
-        "BTC"
+        "MSBT"
       ]
     },
     "btc_etf_fill_status": {
@@ -154,8 +150,8 @@
     "btc_etf_backoff": null,
     "btc_etf_pending": {
       "date": "2026-12-17",
-      "value_m": 0.0,
-      "raw": "+$0M",
+      "value_m": -15.1,
+      "raw": "-$15.1M",
       "missing_cols": [
         "IBIT",
         "FBTC",
@@ -166,9 +162,7 @@
         "BRRR",
         "HODL",
         "BTCW",
-        "MSBT",
-        "GBTC",
-        "BTC"
+        "MSBT"
       ]
     },
     "btc_etf_invalid_rows": {},
@@ -185,9 +179,7 @@
         "ETHV",
         "QETH",
         "EZET",
-        "MSSE",
-        "ETHE",
-        "ETH"
+        "MSSE"
       ]
     },
     "eth_etf_invalid_rows": {},
