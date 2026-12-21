@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-22T06:10:19+09:00",
-  "run_id": "1797887426",
-  "status": "ok",
+  "generated_at": "2026-12-22T06:12:42+09:00",
+  "run_id": "1797887584",
+  "status": "partial",
   "source": "Yahoo Finance + 네이버 금융",
   "indices": [
     {
@@ -15,7 +15,7 @@
       "change": 152.5599999999995,
       "change_pct": 2.119889948031007,
       "currency": "USD",
-      "market_time": 1797887418
+      "market_time": 1797887561
     },
     {
       "name": "나스닥",
@@ -27,7 +27,7 @@
       "change": 597.1029999999992,
       "change_pct": 2.445121207132786,
       "currency": "USD",
-      "market_time": 1797887418
+      "market_time": 1797887562
     },
     {
       "name": "다우존스",
@@ -39,7 +39,7 @@
       "change": 826.0400000000009,
       "change_pct": 1.6866981297547132,
       "currency": "USD",
-      "market_time": 1797887420
+      "market_time": 1797887562
     },
     {
       "name": "미 3개월물(T-Bill)",
@@ -51,7 +51,8 @@
       "change": 0.0129999999999999,
       "change_pct": 0.3030303030303007,
       "currency": "USD",
-      "market_time": 1797883192
+      "market_time": 1797883192,
+      "stale": true
     },
     {
       "name": "미 5년물",
@@ -94,48 +95,48 @@
       "symbol": "DX-Y.NYB",
       "group": "매크로",
       "unit": "",
-      "price": 106.197,
+      "price": 106.2,
       "prev_close": 106.292,
-      "change": -0.09499999999999886,
-      "change_pct": -0.08937643472697744,
+      "change": -0.09199999999999875,
+      "change_pct": -0.08655402099875696,
       "currency": "USD",
-      "market_time": 1797886821
+      "market_time": 1797886980
     },
     {
       "name": "VIX 변동성",
       "symbol": "^VIX",
       "group": "매크로",
       "unit": "",
-      "price": 16.9,
+      "price": 16.94,
       "prev_close": 17.39,
-      "change": -0.490000000000002,
-      "change_pct": -2.817711328349638,
+      "change": -0.4499999999999993,
+      "change_pct": -2.587694077055775,
       "currency": "USD",
-      "market_time": 1797886516
+      "market_time": 1797886666
     },
     {
       "name": "금",
       "symbol": "GC=F",
       "group": "원자재",
       "unit": "",
-      "price": 3634.5,
+      "price": 3636.3,
       "prev_close": 3677.9,
-      "change": -43.40000000000009,
-      "change_pct": -1.1800212077544276,
+      "change": -41.59999999999991,
+      "change_pct": -1.131080236004239,
       "currency": "USD",
-      "market_time": 1797886817
+      "market_time": 1797886980
     },
     {
       "name": "WTI 유가",
       "symbol": "CL=F",
       "group": "원자재",
       "unit": "",
-      "price": 81.71,
+      "price": 81.74,
       "prev_close": 80.69,
-      "change": 1.019999999999996,
-      "change_pct": 1.2640971619779353,
+      "change": 1.0499999999999972,
+      "change_pct": 1.3012764902714056,
       "currency": "USD",
-      "market_time": 1797886819
+      "market_time": 1797886977
     },
     {
       "name": "코스피",
@@ -162,5 +163,7 @@
       "market_time": "2026-12-21T20:15:00+09:00"
     }
   ],
-  "failures": []
+  "failures": [
+    "미 3개월물(T-Bill)(^IRX): <urlopen error _ssl.c:1063: The handshake operation timed ou"
+  ]
 }
