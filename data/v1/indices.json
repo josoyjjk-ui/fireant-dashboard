@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-23T00:29:14+09:00",
-  "run_id": "1797953362",
-  "status": "ok",
+  "generated_at": "2026-12-23T00:31:41+09:00",
+  "run_id": "1797953523",
+  "status": "partial",
   "source": "Yahoo Finance + 네이버 금융",
   "indices": [
     {
@@ -10,36 +10,36 @@
       "symbol": "^GSPC",
       "group": "주가지수",
       "unit": "",
-      "price": 7315.9,
+      "price": 7317.32,
       "prev_close": 7301.33,
-      "change": 14.569999999999709,
-      "change_pct": 0.1995526842369775,
+      "change": 15.989999999999782,
+      "change_pct": 0.21900119567256626,
       "currency": "USD",
-      "market_time": 1797953355
+      "market_time": 1797953502
     },
     {
       "name": "나스닥",
       "symbol": "^IXIC",
       "group": "주가지수",
       "unit": "",
-      "price": 24770.783,
+      "price": 24772.332,
       "prev_close": 24888.18,
-      "change": -117.39700000000084,
-      "change_pct": -0.4716978099644122,
+      "change": -115.84800000000178,
+      "change_pct": -0.4654739719818877,
       "currency": "USD",
-      "market_time": 1797953345
+      "market_time": 1797953498
     },
     {
       "name": "다우존스",
       "symbol": "^DJI",
       "group": "주가지수",
       "unit": "",
-      "price": 49837.46,
+      "price": 49826.29,
       "prev_close": 49574.63,
-      "change": 262.83000000000175,
-      "change_pct": 0.5301703714178033,
+      "change": 251.6600000000035,
+      "change_pct": 0.5076386853517687,
       "currency": "USD",
-      "market_time": 1797953356
+      "market_time": 1797953503
     },
     {
       "name": "미 3개월물(T-Bill)",
@@ -51,19 +51,19 @@
       "change": 0.027000000000000135,
       "change_pct": 0.6274692075296336,
       "currency": "USD",
-      "market_time": 1797952454
+      "market_time": 1797952604
     },
     {
       "name": "미 5년물",
       "symbol": "^FVX",
       "group": "미국채 금리",
       "unit": "%",
-      "price": 4.851,
+      "price": 4.853,
       "prev_close": 4.854,
-      "change": -0.0030000000000001137,
-      "change_pct": -0.06180469715698627,
+      "change": -0.001000000000000334,
+      "change_pct": -0.020601565719001524,
       "currency": "USD",
-      "market_time": 1797952454
+      "market_time": 1797952604
     },
     {
       "name": "미 10년물",
@@ -75,7 +75,7 @@
       "change": 0.001000000000000334,
       "change_pct": 0.01996007984032603,
       "currency": "USD",
-      "market_time": 1797952454
+      "market_time": 1797952604
     },
     {
       "name": "미 30년물",
@@ -87,55 +87,56 @@
       "change": 0.008000000000000007,
       "change_pct": 0.1481755880718653,
       "currency": "USD",
-      "market_time": 1797952454
+      "market_time": 1797952454,
+      "stale": true
     },
     {
       "name": "달러인덱스(DXY)",
       "symbol": "DX-Y.NYB",
       "group": "매크로",
       "unit": "",
-      "price": 106.053,
+      "price": 106.074,
       "prev_close": 106.16,
-      "change": -0.10699999999999932,
-      "change_pct": -0.10079125847776875,
+      "change": -0.08599999999999852,
+      "change_pct": -0.0810097965335329,
       "currency": "USD",
-      "market_time": 1797952759
+      "market_time": 1797952919
     },
     {
       "name": "VIX 변동성",
       "symbol": "^VIX",
       "group": "매크로",
       "unit": "",
-      "price": 17.77,
+      "price": 17.46,
       "prev_close": 17.0,
-      "change": 0.7699999999999996,
-      "change_pct": 4.52941176470588,
+      "change": 0.46000000000000085,
+      "change_pct": 2.7058823529411815,
       "currency": "USD",
-      "market_time": 1797952456
+      "market_time": 1797952621
     },
     {
       "name": "금",
       "symbol": "GC=F",
       "group": "원자재",
       "unit": "",
-      "price": 3627.2,
+      "price": 3626.9,
       "prev_close": 3635.9,
-      "change": -8.700000000000273,
-      "change_pct": -0.2392805082648113,
+      "change": -9.0,
+      "change_pct": -0.24753156027393494,
       "currency": "USD",
-      "market_time": 1797952755
+      "market_time": 1797952920
     },
     {
       "name": "WTI 유가",
       "symbol": "CL=F",
       "group": "원자재",
       "unit": "",
-      "price": 84.16,
+      "price": 84.25,
       "prev_close": 81.94,
-      "change": 2.219999999999999,
-      "change_pct": 2.7092994874298255,
+      "change": 2.3100000000000023,
+      "change_pct": 2.819135953136444,
       "currency": "USD",
-      "market_time": 1797952760
+      "market_time": 1797952923
     },
     {
       "name": "코스피",
@@ -162,5 +163,7 @@
       "market_time": "2026-12-22T20:15:00+09:00"
     }
   ],
-  "failures": []
+  "failures": [
+    "미 30년물(^TYX): <urlopen error _ssl.c:1063: The handshake operation timed ou"
+  ]
 }
