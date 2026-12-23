@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-23T15:09:37+09:00",
-  "run_id": "1798006184",
-  "status": "ok",
+  "generated_at": "2026-12-23T15:11:57+09:00",
+  "run_id": "1798006339",
+  "status": "partial",
   "source": "Yahoo Finance + 네이버 금융",
   "indices": [
     {
@@ -99,7 +99,8 @@
       "change": 0.21699999999999875,
       "change_pct": 0.20450668652046367,
       "currency": "USD",
-      "market_time": 1798005579
+      "market_time": 1798005579,
+      "stale": true
     },
     {
       "name": "VIX 변동성",
@@ -118,49 +119,51 @@
       "symbol": "GC=F",
       "group": "원자재",
       "unit": "",
-      "price": 3610.7,
+      "price": 3608.2,
       "prev_close": 3607.3,
-      "change": 3.399999999999636,
-      "change_pct": 0.09425331965735137,
+      "change": 0.8999999999996362,
+      "change_pct": 0.024949408144585593,
       "currency": "USD",
-      "market_time": 1798005581
+      "market_time": 1798005731
     },
     {
       "name": "WTI 유가",
       "symbol": "CL=F",
       "group": "원자재",
       "unit": "",
-      "price": 83.82,
+      "price": 83.79,
       "prev_close": 84.34,
-      "change": -0.5200000000000102,
-      "change_pct": -0.6165520512212594,
+      "change": -0.5499999999999972,
+      "change_pct": -0.6521223618686236,
       "currency": "USD",
-      "market_time": 1798005578
+      "market_time": 1798005726
     },
     {
       "name": "코스피",
       "symbol": "KOSPI",
       "group": "한국증시",
       "unit": "",
-      "price": 5230.51,
+      "price": 5225.33,
       "prev_close": 5173.41,
-      "change": 57.1,
-      "change_pct": 1.1,
+      "change": 51.92,
+      "change_pct": 1.0,
       "currency": "KRW",
-      "market_time": "2026-12-23T15:09:00+09:00"
+      "market_time": "2026-12-23T15:11:00+09:00"
     },
     {
       "name": "코스닥",
       "symbol": "KOSDAQ",
       "group": "한국증시",
       "unit": "",
-      "price": 743.04,
-      "prev_close": 741.81,
-      "change": 1.23,
-      "change_pct": 0.17,
+      "price": 741.2,
+      "prev_close": 738.13,
+      "change": 3.07,
+      "change_pct": 0.41,
       "currency": "KRW",
-      "market_time": "2026-12-23T15:08:00+09:00"
+      "market_time": "2026-12-23T15:12:00+09:00"
     }
   ],
-  "failures": []
+  "failures": [
+    "달러인덱스(DXY)(DX-Y.NYB): <urlopen error _ssl.c:1063: The handshake operation timed ou"
+  ]
 }
