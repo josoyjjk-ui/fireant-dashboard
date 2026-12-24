@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-24T17:34:22+09:00",
+ "generated_at": "2026-12-24T23:36:16+09:00",
  "schema": 1,
  "exchanges": {
   "upbit": {
    "name": "업비트",
    "ok": true,
    "error": null,
-   "listed": 29
+   "listed": 30
   },
   "bithumb": {
    "name": "빗썸",
    "ok": true,
    "error": null,
-   "listed": 0
+   "listed": 1
   },
   "coinone": {
    "name": "코인원",
@@ -48,11 +48,11 @@
  },
  "stats": {
   "overall": {
-   "total": 58,
+   "total": 59,
    "eligible": 28,
    "converted": 19,
    "rate": 0.6786,
-   "observing": 0,
+   "observing": 1,
    "out_of_range": 30,
    "days_avg": 9.5,
    "days_median": 2.0,
@@ -62,11 +62,11 @@
   "by_ex": {
    "upbit": {
     "same": {
-     "total": 30,
+     "total": 31,
      "eligible": 9,
      "converted": 5,
      "rate": 0.5556,
-     "observing": 0,
+     "observing": 1,
      "out_of_range": 21,
      "days_avg": 1.4,
      "days_median": 2.0,
@@ -74,11 +74,11 @@
      "days_max": 2
     },
     "any": {
-     "total": 30,
+     "total": 31,
      "eligible": 15,
      "converted": 10,
      "rate": 0.6667,
-     "observing": 0,
+     "observing": 1,
      "out_of_range": 15,
      "days_avg": 1.2,
      "days_median": 1.5,
@@ -88,11 +88,11 @@
    },
    "bithumb": {
     "same": {
-     "total": 1,
+     "total": 2,
      "eligible": 1,
      "converted": 1,
      "rate": 1.0,
-     "observing": 0,
+     "observing": 1,
      "out_of_range": 0,
      "days_avg": 0.0,
      "days_median": 0.0,
@@ -100,11 +100,11 @@
      "days_max": 0
     },
     "any": {
-     "total": 1,
+     "total": 2,
      "eligible": 1,
      "converted": 1,
      "rate": 1.0,
-     "observing": 0,
+     "observing": 1,
      "out_of_range": 0,
      "days_avg": 0.0,
      "days_median": 0.0,
@@ -201,6 +201,31 @@
   }
  },
  "events": [
+  {
+   "id": "XCN:2026-12-24",
+   "sym": "XCN",
+   "name": "오닉스코인",
+   "logo": "https://coin-images.coingecko.com/coins/images/24210/large/onyxlogo.jpg?1696523397",
+   "date": "2026-12-24",
+   "exchanges": [
+    {
+     "ex": "upbit",
+     "ex_name": "업비트",
+     "date": "2026-12-24",
+     "url": "https://www.upbit.com/service_center/notice?id=6942"
+    },
+    {
+     "ex": "bithumb",
+     "ex_name": "빗썸",
+     "date": "2026-12-24",
+     "url": "https://feed.bithumb.com/notice/1656404"
+    }
+   ],
+   "reason": "오닉스코인(XCN)에 대한 거래 유의 촉구를 안내드립니다. 2026년 12월 24일, 오닉스코인(XCN)에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "any_ex": {
+    "status": "관찰중"
+   }
+  },
   {
    "id": "APE:2026-12-03",
    "sym": "APE",
@@ -1573,6 +1598,42 @@
   }
  ],
  "alerts": [
+  {
+   "id": "upbit:XCN:2026-12-24",
+   "ex": "upbit",
+   "ex_name": "업비트",
+   "sym": "XCN",
+   "name": "오닉스코인",
+   "date": "2026-12-24",
+   "title": "오닉스코인(XCN) 유의 촉구 안내",
+   "url": "https://www.upbit.com/service_center/notice?id=6942",
+   "reason": "오닉스코인(XCN)에 대한 거래 유의 촉구를 안내드립니다. 2026년 12월 24일, 오닉스코인(XCN)에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/24210/large/onyxlogo.jpg?1696523397",
+   "same_ex": {
+    "status": "관찰중"
+   },
+   "any_ex": {
+    "status": "관찰중"
+   }
+  },
+  {
+   "id": "bithumb:XCN:2026-12-24",
+   "ex": "bithumb",
+   "ex_name": "빗썸",
+   "sym": "XCN",
+   "name": "오닉스코인",
+   "date": "2026-12-24",
+   "title": "오닉스코인(XCN) 유의촉구 안내",
+   "url": "https://feed.bithumb.com/notice/1656404",
+   "reason": "오닉스코인(XCN)과 관련된 보안 사고 발생 정황을 확인했습니다. 이로 인해 오닉스코인(XCN) 시세 변동성 증대가 우려되어 오닉스코인(XCN)에 대한 투자에 각별히 유의해 주시기를 바랍니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/24210/large/onyxlogo.jpg?1696523397",
+   "same_ex": {
+    "status": "관찰중"
+   },
+   "any_ex": {
+    "status": "관찰중"
+   }
+  },
   {
    "id": "upbit:APE:2026-12-03",
    "ex": "upbit",
@@ -4857,6 +4918,38 @@
    "body_fetched": true,
    "body_attempts": 0,
    "first_seen": "2026-12-03T15:33:11+09:00"
+  },
+  "https://www.upbit.com/service_center/notice?id=6942": {
+   "ex": "upbit",
+   "url": "https://www.upbit.com/service_center/notice?id=6942",
+   "title": "오닉스코인(XCN) 유의 촉구 안내",
+   "date": "2026-12-24",
+   "coins": [
+    {
+     "sym": "XCN",
+     "name": "오닉스코인"
+    }
+   ],
+   "reason": "오닉스코인(XCN)에 대한 거래 유의 촉구를 안내드립니다. 2026년 12월 24일, 오닉스코인(XCN)에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-24T23:36:16+09:00"
+  },
+  "https://feed.bithumb.com/notice/1656404": {
+   "ex": "bithumb",
+   "url": "https://feed.bithumb.com/notice/1656404",
+   "title": "오닉스코인(XCN) 유의촉구 안내",
+   "date": "2026-12-24",
+   "coins": [
+    {
+     "sym": "XCN",
+     "name": "오닉스코인"
+    }
+   ],
+   "reason": "오닉스코인(XCN)과 관련된 보안 사고 발생 정황을 확인했습니다. 이로 인해 오닉스코인(XCN) 시세 변동성 증대가 우려되어 오닉스코인(XCN)에 대한 투자에 각별히 유의해 주시기를 바랍니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-24T23:36:16+09:00"
   }
  }
 }
