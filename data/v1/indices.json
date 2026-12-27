@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-27T21:59:48+09:00",
-  "run_id": "1798376396",
-  "status": "ok",
+  "generated_at": "2026-12-27T22:02:12+09:00",
+  "run_id": "1798376555",
+  "status": "partial",
   "source": "Yahoo Finance + 네이버 금융",
   "indices": [
     {
@@ -99,7 +99,8 @@
       "change": -0.24600000000000932,
       "change_pct": -0.23126821472220488,
       "currency": "USD",
-      "market_time": 1798153474
+      "market_time": 1798153474,
+      "stale": true
     },
     {
       "name": "VIX 변동성",
@@ -162,5 +163,7 @@
       "market_time": "2026-12-24T20:15:00+09:00"
     }
   ],
-  "failures": []
+  "failures": [
+    "달러인덱스(DXY)(DX-Y.NYB): <urlopen error _ssl.c:1063: The handshake operation timed ou"
+  ]
 }
