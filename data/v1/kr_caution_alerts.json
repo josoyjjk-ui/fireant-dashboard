@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T15:49:03+09:00",
+ "generated_at": "2026-12-28T14:03:45+09:00",
  "schema": 1,
  "exchanges": {
   "upbit": {
@@ -30,7 +30,7 @@
    "name": "고팍스",
    "ok": true,
    "error": null,
-   "listed": 5
+   "listed": 6
   }
  },
  "params": {
@@ -54,7 +54,7 @@
    "rate": 0.6786,
    "observing": 1,
    "out_of_range": 30,
-   "days_avg": 9.5,
+   "days_avg": 9.6,
    "days_median": 2.0,
    "days_min": 0,
    "days_max": 137
@@ -166,11 +166,11 @@
    },
    "gopax": {
     "same": {
-     "total": 6,
+     "total": 7,
      "eligible": 6,
      "converted": 4,
      "rate": 0.6667,
-     "observing": 0,
+     "observing": 1,
      "out_of_range": 0,
      "days_avg": 1.2,
      "days_median": 1.5,
@@ -178,14 +178,14 @@
      "days_max": 2
     },
     "any": {
-     "total": 6,
-     "eligible": 6,
-     "converted": 4,
-     "rate": 0.6667,
+     "total": 7,
+     "eligible": 7,
+     "converted": 5,
+     "rate": 0.7143,
      "observing": 0,
      "out_of_range": 0,
      "days_avg": 1.2,
-     "days_median": 1.5,
+     "days_median": 1.0,
      "days_min": 0,
      "days_max": 2
     }
@@ -227,12 +227,18 @@
    }
   },
   {
-   "id": "APE:2026-12-03",
+   "id": "APE:2026-12-02",
    "sym": "APE",
    "name": "에이프코인",
    "logo": "https://coin-images.coingecko.com/coins/images/24383/large/APECOIN.png?1756551529",
-   "date": "2026-12-03",
+   "date": "2026-12-02",
    "exchanges": [
+    {
+     "ex": "gopax",
+     "ex_name": "고팍스",
+     "date": "2026-12-02",
+     "url": "https://www.gopax.co.kr/notice/2629"
+    },
     {
      "ex": "upbit",
      "ex_name": "업비트",
@@ -258,11 +264,11 @@
      "url": "https://feed.bithumb.com/notice/1656014"
     }
    ],
-   "reason": "에이프코인(APE)에 대한 거래 유의 촉구를 안내드립니다. 2026년 12월 3일, 에이프코인(APE)의 크로스체인 브리지에서 보안 문제가 발생한 것으로 의심되는 정황이 확인되었습니다.",
+   "reason": "에이프코인(APE)에 대해 아래와 같이 유의촉구를 안내 드립니다. 이에 에이프코인(APE)의 가격 변동성 확대 우려가 있으므로 투자 시 주의하여 주시기 바랍니다.",
    "any_ex": {
     "status": "지정",
     "date": "2026-12-03",
-    "days": 0,
+    "days": 1,
     "case_id": "upbit:APE:2026-12-03",
     "ex": "upbit"
    }
@@ -1734,6 +1740,28 @@
     "status": "지정",
     "date": "2026-12-03",
     "days": 0,
+    "case_id": "upbit:APE:2026-12-03",
+    "ex": "upbit"
+   }
+  },
+  {
+   "id": "gopax:APE:2026-12-02",
+   "ex": "gopax",
+   "ex_name": "고팍스",
+   "sym": "APE",
+   "name": "에이프코인",
+   "date": "2026-12-02",
+   "title": "[공지] 에이프코인(APE) 유의촉구 안내",
+   "url": "https://www.gopax.co.kr/notice/2629",
+   "reason": "에이프코인(APE)에 대해 아래와 같이 유의촉구를 안내 드립니다. 이에 에이프코인(APE)의 가격 변동성 확대 우려가 있으므로 투자 시 주의하여 주시기 바랍니다.",
+   "logo": "https://coin-images.coingecko.com/coins/images/24383/large/APECOIN.png?1756551529",
+   "same_ex": {
+    "status": "관찰중"
+   },
+   "any_ex": {
+    "status": "지정",
+    "date": "2026-12-03",
+    "days": 1,
     "case_id": "upbit:APE:2026-12-03",
     "ex": "upbit"
    }
@@ -4950,6 +4978,22 @@
    "body_fetched": true,
    "body_attempts": 0,
    "first_seen": "2026-12-24T23:36:16+09:00"
+  },
+  "https://www.gopax.co.kr/notice/2629": {
+   "ex": "gopax",
+   "url": "https://www.gopax.co.kr/notice/2629",
+   "title": "[공지] 에이프코인(APE) 유의촉구 안내",
+   "date": "2026-12-02",
+   "coins": [
+    {
+     "sym": "APE",
+     "name": "에이프코인"
+    }
+   ],
+   "reason": "에이프코인(APE)에 대해 아래와 같이 유의촉구를 안내 드립니다. 이에 에이프코인(APE)의 가격 변동성 확대 우려가 있으므로 투자 시 주의하여 주시기 바랍니다.",
+   "body_fetched": true,
+   "body_attempts": 0,
+   "first_seen": "2026-12-28T14:03:45+09:00"
   }
  }
 }
