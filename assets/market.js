@@ -93,7 +93,7 @@ async function load() {
     ].map(([l, v]) => `<div class="sc"><div class="l">${l}</div><div class="v mono">${v}</div></div>`).join("");
     ALL = d.markets || [];
     render();
-    $("age").textContent = "갱신 " + (d.generated_at || "").slice(11, 16);
+    $("age").textContent = "갱신 " + (d.core_as_of || d.generated_at || "").slice(11, 16);
   } catch (e) {
     if (!$("rows").children.length) $("rows").innerHTML = `<tr><td colspan="8" style="text-align:center;color:var(--down)">시세 일시 오류 (재시도 중) — ${esc(e.message)}</td></tr>`;
   }

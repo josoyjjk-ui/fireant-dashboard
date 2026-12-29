@@ -26,7 +26,7 @@ async function loadHome(){
       ["BTC 도미넌스",d.btc_dominance!=null?d.btc_dominance.toFixed(1)+"%":"—",""],
       ["총 시가총액",usd(d.total_mcap),""],
     ].map(([l,v,c])=>`<div class="s"><div class="l">${l}</div><div class="v mono ${c}">${v}</div></div>`).join("");
-    $("ageT").textContent="갱신 "+(d.generated_at||"").slice(11,16);
+    $("ageT").textContent="갱신 "+(d.core_as_of||d.generated_at||"").slice(11,16);
     renderMovers();
   }catch(e){if($("btcChg"))$("btcChg").textContent="재시도…";}
 }
