@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-31T14:29:57+09:00",
-  "run_id": "1798694998",
-  "data_date": "2026-12-30",
+  "generated_at": "2026-12-31T14:32:24+09:00",
+  "run_id": "1798695144",
+  "data_date": "2026-12-31",
   "status": "ok",
   "summary": {
     "crypto_prices": {
@@ -56,41 +56,27 @@
   },
   "metrics": {
     "btc_etf": {
-      "value": -12700000.0,
-      "raw": "-$12.7M",
+      "value": 53200000.0,
+      "raw": "+$53.2M",
       "unit": "USD",
-      "as_of": "2026-12-29 발표",
-      "basis": "2026-12-29 · 당일 순유입(Farside 교차검증) · 12/30 잠정 +$61.9M(IBIT,BRRR 미공시)",
-      "partial": false,
-      "pending": {
-        "date": "2026-12-30",
-        "value_m": 61.9,
-        "raw": "+$61.9M",
-        "missing_cols": [
-          "IBIT",
-          "BRRR"
-        ]
-      },
-      "missing_cols": [],
-      "zero_filled": false,
-      "partial_label": null
+      "as_of": "2026-12-30 발표",
+      "basis": "2026-12-30 · 잠정 · BRRR 미공시분 0 반영",
+      "partial": true,
+      "pending": null,
+      "missing_cols": [
+        "BRRR"
+      ],
+      "zero_filled": true,
+      "partial_label": "잠정 · BRRR 미공시분 0 반영"
     },
     "eth_etf": {
-      "value": -20000000.0,
-      "raw": "-$20M",
+      "value": 21900000.0,
+      "raw": "+$21.9M",
       "unit": "USD",
-      "as_of": "2026-12-29 발표",
-      "basis": "2026-12-29 · 당일 순유입(Farside 교차검증) · 12/30 잠정 +$7.3M(ETHA,ETHB 미공시)",
+      "as_of": "2026-12-30 발표",
+      "basis": "2026-12-30 · 당일 순유입(Farside 교차검증)",
       "partial": false,
-      "pending": {
-        "date": "2026-12-30",
-        "value_m": 7.3,
-        "raw": "+$7.3M",
-        "missing_cols": [
-          "ETHA",
-          "ETHB"
-        ]
-      },
+      "pending": null,
       "missing_cols": [],
       "zero_filled": false,
       "partial_label": null
@@ -103,24 +89,24 @@
       "basis": "2026-12-28 기준 · 주간"
     },
     "btc_oi_24h": {
-      "value": 7.05,
-      "raw": "+7.05%",
+      "value": 7.46,
+      "raw": "+7.46%",
       "unit": "%",
-      "as_of": "14:29 KST",
+      "as_of": "14:32 KST",
       "basis": "24h 변화 · 실시간"
     },
     "eth_oi_24h": {
-      "value": 7.66,
-      "raw": "+7.66%",
+      "value": 7.84,
+      "raw": "+7.84%",
       "unit": "%",
-      "as_of": "14:29 KST",
+      "as_of": "14:32 KST",
       "basis": "24h 변화 · 실시간"
     },
     "cb_premium": {
-      "value": -0.0928,
-      "raw": "-0.0928%",
+      "value": -0.1365,
+      "raw": "-0.1365%",
       "unit": "%",
-      "as_of": "14:29 KST",
+      "as_of": "14:32 KST",
       "basis": "Coinbase vs Binance · 실시간"
     }
   },
