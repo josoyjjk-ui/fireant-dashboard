@@ -90,10 +90,10 @@
     "timezone": "Asia/Seoul (UTC+9)",
     "dat_weekly_source": "SoSoValue sosovalue.com (실시간) as_of=2026-12-28",
     "dat_weekly_fetched_at_ms": 1798695055578,
-    "btc_etf_source": "farside as_of=2026-12-30 +$53.2M | conf=confirmed | xcheck=ZERO_FILL farside 2026-12-30 +$53.2M 미공시셀 1개[BRRR]=0 반영 잠정 (soso[headline] +$53.1M 동일 부분합) | fetched=2026-12-31T14:30:07.748265+09:00",
-    "eth_etf_source": "farside as_of=2026-12-30 +$21.9M | conf=confirmed | xcheck=OK(soso[table] 2026-12-30 +$22M ~ farside +$21.9M, d0.1, farside_missing=0) | fetched=2026-12-31T14:30:07.748265+09:00",
-    "btc_etf_fetched_at_ms": 1798695007748,
-    "eth_etf_fetched_at_ms": 1798695007748,
+    "btc_etf_source": "farside as_of=2026-12-30 +$53.2M | conf=confirmed | xcheck=OK(soso[headline] 2026-12-30 +$53.1M ~ farside +$53.2M, d0.1, farside_missing=0) | fetched=2026-12-31T14:59:10.098140+09:00",
+    "eth_etf_source": "farside as_of=2026-12-30 +$21.9M | conf=confirmed | xcheck=OK(soso[table] 2026-12-30 +$22M ~ farside +$21.9M, d0.1, farside_missing=0) | fetched=2026-12-31T14:59:10.098140+09:00",
+    "btc_etf_fetched_at_ms": 1798696750098,
+    "eth_etf_fetched_at_ms": 1798696750098,
     "btc_oi_24h_source": "Binance Futures openInterestHist BTCUSDT period=1h limit=24 @ 2026-12-31T14:30:41.860100+09:00",
     "eth_oi_24h_source": "Binance Futures openInterestHist ETHUSDT period=1h limit=24 @ 2026-12-31T14:30:41.860100+09:00",
     "btc_oi_24h_fetched_at_ms": 1798695041860,
@@ -106,7 +106,7 @@
     "global_market_cap_asof_ms": 1798694567000,
     "btc_dominance_asof_ms": 1798694567000,
     "btc_etf_fallback_from": [],
-    "btc_etf_farside_missing": 1,
+    "btc_etf_farside_missing": 0,
     "eth_etf_fallback_from": [],
     "eth_etf_farside_missing": 0,
     "eth_etf_filled": {},
@@ -114,29 +114,14 @@
     "eth_etf_fill_status": {},
     "eth_etf_backoff": null,
     "btc_etf_filled": {},
-    "btc_etf_missing_cols": {
-      "2026-12-30": [
-        "BRRR"
-      ]
-    },
+    "btc_etf_missing_cols": {},
     "btc_etf_fill_status": {},
     "btc_etf_backoff": null,
     "btc_etf_pending": null,
     "btc_etf_invalid_rows": {},
     "eth_etf_pending": null,
     "eth_etf_invalid_rows": {},
-    "btc_etf_partial": {
-      "date": "2026-12-30",
-      "missing_cols": [
-        "BRRR"
-      ],
-      "missing": 1,
-      "value_m": 53.2,
-      "raw": "+$53.2M",
-      "zero_filled": true,
-      "farside_total_m": 53.2,
-      "label": "잠정 · BRRR 미공시분 0 반영"
-    },
+    "btc_etf_partial": null,
     "eth_etf_partial": null,
     "etf_correction": null
   },
