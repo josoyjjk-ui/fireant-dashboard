@@ -90,10 +90,10 @@
     "timezone": "Asia/Seoul (UTC+9)",
     "dat_weekly_source": "SoSoValue sosovalue.com (실시간) as_of=2026-12-28",
     "dat_weekly_fetched_at_ms": 1798781470596,
-    "btc_etf_source": "farside as_of=2026-12-30 +$53.2M | conf=confirmed | xcheck=BACKOFF 직전 완결행 2026-12-30 (12/31 일부 발행사 미공시, 표기 '12/30 기준') | OK(soso[table] 2026-12-30 +$53.1M ~ farside +$53.2M, d0.1, farside_missing=0) | pending=2026-12-31(farside +$0M 미공시셀 8개[IBIT,FBTC,BITB,BTCO,EZBC,BRRR,HODL,BTCW], soso 0(미집계), 완결행 대기) | fetched=2027-01-01T14:31:10.686090+09:00",
-    "eth_etf_source": "farside as_of=2026-12-30 +$21.9M | conf=confirmed | xcheck=BACKOFF 직전 완결행 2026-12-30 (12/31 일부 발행사 미공시, 표기 '12/30 기준') | OK(soso[table] 2026-12-30 +$22M ~ farside +$21.9M, d0.1, farside_missing=0) | pending=2026-12-31(farside -$15.1M 미공시셀 7개[ETHA,ETHB,FETH,ETHW,ETHV,QETH,EZET], soso 동일 부분합, 완결행 대기) | fetched=2027-01-01T14:31:10.686090+09:00",
-    "btc_etf_fetched_at_ms": 1798781470686,
-    "eth_etf_fetched_at_ms": 1798781470686,
+    "btc_etf_source": "farside as_of=2026-12-30 +$53.2M | conf=confirmed | xcheck=OK(soso[table] 2026-12-30 +$53.1M ~ farside +$53.2M, d0.1, farside_missing=0) | pending=2026-12-31(farside +$0M 미공시셀 7개[IBIT,FBTC,BTCO,EZBC,BRRR,HODL,BTCW], soso 0(미집계), 0처리 불가: 미공시 셀 과다(7/12), 완결행 대기) | fetched=2027-01-01T16:23:00.446139+09:00",
+    "eth_etf_source": "farside as_of=2026-12-30 +$21.9M | conf=confirmed | xcheck=OK(soso[table] 2026-12-30 +$22M ~ farside +$21.9M, d0.1, farside_missing=0) | pending=2026-12-31(farside -$15.1M 미공시셀 6개[ETHA,ETHB,FETH,ETHV,QETH,EZET], soso 동일 부분합, 0처리 불가: 미공시 셀 과다(6/11), 완결행 대기) | fetched=2027-01-01T16:23:00.446139+09:00",
+    "btc_etf_fetched_at_ms": 1798788180446,
+    "eth_etf_fetched_at_ms": 1798788180446,
     "btc_oi_24h_source": "Binance Futures openInterestHist BTCUSDT period=1h limit=24 @ 2027-01-01T14:30:41.723867+09:00",
     "eth_oi_24h_source": "Binance Futures openInterestHist ETHUSDT period=1h limit=24 @ 2027-01-01T14:30:41.723867+09:00",
     "btc_oi_24h_fetched_at_ms": 1798781441724,
@@ -119,7 +119,6 @@
         "ETHA",
         "ETHB",
         "FETH",
-        "ETHW",
         "ETHV",
         "QETH",
         "EZET"
@@ -128,30 +127,12 @@
     "eth_etf_fill_status": {
       "2026-12-31": "ETHA: ishares 2027-01-04 발행좌수 미공시(T+1); ETHB: ishares 2027-01-04 발행좌수 미공시(T+1)"
     },
-    "eth_etf_backoff": {
-      "asof": "2026-12-30",
-      "expected": "2026-12-31",
-      "skipped": [
-        "2026-12-31"
-      ],
-      "missing_cols": [
-        "ETHA",
-        "ETHB",
-        "ETHV",
-        "ETHW",
-        "EZET",
-        "FETH",
-        "QETH"
-      ],
-      "label": "12/30 기준",
-      "note": "12/31 일부 발행사 미공시"
-    },
+    "eth_etf_backoff": null,
     "btc_etf_filled": {},
     "btc_etf_missing_cols": {
       "2026-12-31": [
         "IBIT",
         "FBTC",
-        "BITB",
         "BTCO",
         "EZBC",
         "BRRR",
@@ -162,25 +143,7 @@
     "btc_etf_fill_status": {
       "2026-12-31": "IBIT: ishares 2027-01-04 발행좌수 미공시(T+1)"
     },
-    "btc_etf_backoff": {
-      "asof": "2026-12-30",
-      "expected": "2026-12-31",
-      "skipped": [
-        "2026-12-31"
-      ],
-      "missing_cols": [
-        "BITB",
-        "BRRR",
-        "BTCO",
-        "BTCW",
-        "EZBC",
-        "FBTC",
-        "HODL",
-        "IBIT"
-      ],
-      "label": "12/30 기준",
-      "note": "12/31 일부 발행사 미공시"
-    },
+    "btc_etf_backoff": null,
     "btc_etf_pending": {
       "date": "2026-12-31",
       "value_m": 0.0,
@@ -188,7 +151,6 @@
       "missing_cols": [
         "IBIT",
         "FBTC",
-        "BITB",
         "BTCO",
         "EZBC",
         "BRRR",
@@ -205,7 +167,6 @@
         "ETHA",
         "ETHB",
         "FETH",
-        "ETHW",
         "ETHV",
         "QETH",
         "EZET"
