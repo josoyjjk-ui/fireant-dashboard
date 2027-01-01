@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2027-01-01T11:52:39+09:00",
-  "run_id": "1798771965",
-  "status": "ok",
+  "generated_at": "2027-01-01T11:55:02+09:00",
+  "run_id": "1798772124",
+  "status": "partial",
   "source": "Yahoo Finance + 네이버 금융",
   "indices": [
     {
@@ -111,7 +111,8 @@
       "change": 0.870000000000001,
       "change_pct": 5.172413793103455,
       "currency": "USD",
-      "market_time": 1798751701
+      "market_time": 1798751701,
+      "stale": true
     },
     {
       "name": "금",
@@ -162,5 +163,7 @@
       "market_time": "2026-12-30T20:15:00+09:00"
     }
   ],
-  "failures": []
+  "failures": [
+    "VIX 변동성(^VIX): <urlopen error _ssl.c:1063: The handshake operation timed ou"
+  ]
 }
