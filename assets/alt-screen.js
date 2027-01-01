@@ -2,7 +2,6 @@
 (function () {
   'use strict';
   var DATA_URL = '/data/v1/alt_screen.json';
-  var LOGIC_KEY = 'as_logic_seen';
   var GRADE_ORD = { A: 0, B: 1, C: 2 };
   var CAP_ORD = { '소각': 0, '분배': 1, '없음': 2 };
   var BEAR_ORD = { Y: 0, '부분': 1, N: 2 };
@@ -201,15 +200,6 @@
         render();
       });
     }
-    // 논리 섹션: 첫 방문만 펼침
-    var det = $('asLogic'), tg = $('asLogicTg');
-    try {
-      if (localStorage.getItem(LOGIC_KEY)) det.open = false;
-      localStorage.setItem(LOGIC_KEY, '1');
-    } catch (e) { /* noop */ }
-    function syncTg() { tg.textContent = det.open ? '접기' : '펼치기'; }
-    det.addEventListener('toggle', syncTg);
-    syncTg();
   }
 
   function load() {
