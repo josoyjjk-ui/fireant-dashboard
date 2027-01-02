@@ -1,8 +1,8 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2027-01-02T13:24:08+09:00",
-  "run_id": "1798863856",
-  "status": "ok",
+  "generated_at": "2027-01-02T13:26:32+09:00",
+  "run_id": "1798864014",
+  "status": "partial",
   "source": "Yahoo Finance + 네이버 금융",
   "indices": [
     {
@@ -15,7 +15,8 @@
       "change": -127.78999999999996,
       "change_pct": -1.7284334676873965,
       "currency": "USD",
-      "market_time": 1798752626
+      "market_time": 1798752626,
+      "stale": true
     },
     {
       "name": "나스닥",
@@ -162,5 +163,7 @@
       "market_time": "2026-12-30T20:15:00+09:00"
     }
   ],
-  "failures": []
+  "failures": [
+    "S&P 500(^GSPC): <urlopen error _ssl.c:1063: The handshake operation timed ou"
+  ]
 }
